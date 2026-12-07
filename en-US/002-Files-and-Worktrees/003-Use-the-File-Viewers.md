@@ -1,6 +1,11 @@
 # Use the file viewers
 
-Opening a file in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?context=tutorial&mode=preview) loads format-specific controls inside the viewer. The dark top bar acts on the **file** (switching files, downloading, closing), while controls inside the canvas act on the **document or media** itself.
+Opening a file in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?context=tutorial&mode=preview) loads format-specific controls inside the viewer. The dark top bar acts on the **file**, while controls inside the canvas act on the **document or media** itself.
+
+![File viewer top bar with navigation and file actions highlighted](images/file-preview.webp)
+
+- **1 (top-left)**: **Previous file** and **Next file** step through files in the current folder.
+- **2 (top-right, left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
 
 ## Read PDFs and inspect images
 
@@ -34,7 +39,5 @@ In the video player, double-click (or double-tap) the left or right side of the 
 - **Markdown, text, and code** open in the built-in text editor.
 - **Office documents** (such as `.docx`, `.xlsx`, and `.pptx`) open in the embedded Office editor.
 - **Layered images** (such as `.psd` and `.xcf`) open in the embedded Photopea editor.
-
-Use **Download** in the viewer's top bar anytime you want a local copy on your device.
 
 Next chapter: [Shared Web Browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview).

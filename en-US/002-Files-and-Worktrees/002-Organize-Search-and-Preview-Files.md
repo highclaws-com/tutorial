@@ -16,9 +16,11 @@ Select any file row to reveal the item toolbar:
 
 ## Search by keyword, meaning, or tag
 
-Click **Search local files** to open the search bar and filter chips, then press Enter to run your query:
+Click **Search local files** to open the search bar and filter chips, then press Enter to run your query.
 
 ![Search bar with keyword and semantic search shortcuts highlighted](images/search-modes.webp)
+
+In a new sandbox, your first search starts indexing your files. Indexing can take a while. If the first search returns no results, wait for indexing to finish, then run your search again.
 
 | Search syntax | Example | What it finds |
 |---|---|---|
@@ -33,7 +35,5 @@ Hover over the book icon beside a file to check its indexing state (**File index
 ## Preview and edit text files
 
 Double-click a file to open it. Text, code, and Markdown files open in the built-in editor. Click **Save** or press Ctrl+S (Command+S on Mac) before closing, or choose **Discard changes** if prompted about unsaved edits.
-
-![File viewer top bar with navigation and file actions highlighted](images/file-preview.webp)
 
 When your cursor is outside the editor, the Left and Right arrow keys step between files in the folder and Esc closes the viewer. If a file format has no built-in preview, click **Download file** to open it on your computer.
