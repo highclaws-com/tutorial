@@ -1,0 +1,23 @@
+# Connect an OpenAI-compatible endpoint
+
+If your team or provider hosts an OpenAI-compatible chat completions API, you can connect it directly.
+
+## Enter your endpoint details
+
+Open **Connect → AI Models → Connect** and select **OpenAI-compatible**:
+
+| Field | What to enter |
+|---|---|
+| **Base URL** | Public HTTPS endpoint address. Include `/v1` when required by your provider (for example `https://models.example.com/v1`). |
+| **Default Model ID** | Exact model identifier expected in API requests (for example `research-model`). |
+| **API Token** | Bearer key issued for that endpoint. |
+
+![OpenAI-compatible form filled with sample values and Test Connection highlighted](images/compatible-filled.webp)
+
+## Test and assign the endpoint
+
+Your endpoint must be reachable from the internet over HTTPS (private LAN addresses are rejected during testing) and should support tool calling and sufficient context length for assistant tasks.
+
+Click **Test Connection**, then click **Connect** once the check succeeds. [Assign the saved connection to an assistant](001-Use-an-Included-Model.md?context=tutorial&mode=preview) and send a test message on your Home Page to confirm it replies.
+
+Next chapter: [Connect Messaging Apps](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview).

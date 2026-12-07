@@ -1,0 +1,36 @@
+# Open your Home Page
+
+So far you have chatted beside tutorial files using **Send to AI**. For everyday work, your sandbox also has a private **Home Page** that brings your conversations, **Files**, and **Browser** together in one place.
+
+## Start a chat on your Home Page
+
+1. Open **Sandbox** in the console and click the **Sandbox home page** icon on your sandbox row.
+
+![Sandbox row with the Sandbox home page button highlighted](images/open-home-page.webp)
+
+2. If the welcome card appears, click **Let's go** to dismiss it (check **Don't show this again** to skip it next time).
+
+![Welcome card on the Home Page with Let's go highlighted](images/home-welcome.webp)
+
+3. Type a short request in the message box at the bottom and click **Send**:
+
+> I am going on a weekend road trip. Give me a three-item packing checklist for the essentials.
+
+![Home Page composer with the prompt and Send button highlighted](images/home-chat.webp)
+
+4. Send a quick follow-up in the same chat:
+
+> Put the most important item first.
+
+Click **Stop** at any time to interrupt a running reply.
+
+## Find and organize conversations
+
+![Completed Home Page reply with New chat highlighted](images/home-reply.webp)
+
+| Control | What it does |
+|---|---|
+| **New chat** / **Recent** | Start a fresh conversation, or click an earlier chat under **Recent** to pick up where you left off. |
+| **Pin** / **Delete** | Hover over a conversation and click the pin icon to keep it under **Pinned** (click again to unpin), or click the trash icon to delete it after confirmation. |
+| **Theme** / **Language** | Click the theme button (**Paper**, **Night**, or **Candy**) to change the Home Page look, or use the language selector beside it. |
+| **Refresh** (↻) | Reload the Home Page to see the latest changes after you or your assistant customize it. On narrow screens, open the sidebar with the menu button and tap outside to close it. |

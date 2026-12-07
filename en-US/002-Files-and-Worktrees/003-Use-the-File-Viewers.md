@@ -1,0 +1,40 @@
+# Use the file viewers
+
+Opening a file in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?context=tutorial&mode=preview) loads format-specific controls inside the viewer. The dark top bar acts on the **file** (switching files, downloading, closing), while controls inside the canvas act on the **document or media** itself.
+
+## Read PDFs and inspect images
+
+Open a multi-page PDF to step through pages with **Previous page** and **Next page**, or toggle between **Single page** and **Two pages** spread view.
+
+![PDF viewer with page navigation and Two pages view highlighted](images/pdf-viewer.webp)
+
+Open an image and zoom with **−**, **+**, or your mouse wheel. Drag to pan around details, then click **Reset** to fit the image back in view.
+
+![Image viewer with zoom controls and Reset highlighted](images/image-viewer.webp)
+
+## Play audio and video
+
+In the audio player, click **Play** / **Pause**, drag the timeline, or jump **15 seconds back** and **30 seconds forward** with the skip buttons.
+
+![Audio player with skip controls and timeline highlighted](images/audio-viewer.webp)
+
+In the video player, double-click (or double-tap) the left or right side of the picture to skip 15 seconds in either direction. Videos loop automatically at the end. Along the right side of the player bar:
+
+- **Capture frame** (camera icon) saves the current video frame as an image download.
+- **Settings** adjusts **Play Speed** and **Subtitle Offset**. If a `.srt`, `.ass`, or `.vtt` file shares the video's name in the same folder (`movie.srt` beside `movie.mp4`), subtitles load automatically.
+- **Picture-in-picture** pops the video into a floating corner window while you browse other files.
+- **Web fullscreen** and **Fullscreen** expand playback to the browser tab or your whole screen (Safari on Apple devices also shows **AirPlay**).
+
+![Video player toolbar with Settings and playback view controls highlighted](images/video-viewer.webp)
+
+![Video Settings menu with Play Speed and Subtitle Offset highlighted](images/video-settings.webp)
+
+## Edit documents and design files
+
+- **Markdown, text, and code** open in the built-in text editor.
+- **Office documents** (such as `.docx`, `.xlsx`, and `.pptx`) open in the embedded Office editor.
+- **Layered images** (such as `.psd` and `.xcf`) open in the embedded Photopea editor.
+
+Use **Download** in the viewer's top bar anytime you want a local copy on your device.
+
+Next chapter: [Shared Web Browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview).

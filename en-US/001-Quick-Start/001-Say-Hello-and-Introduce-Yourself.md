@@ -1,12 +1,39 @@
-## For the user
-This is a simple Markdown test file.
+# Say hello and introduce yourself
 
-Click "Send to AI" in the top-right corner to send this file as is and ask your AI assistant to say hello.
+Start with a quick hello to confirm your assistant is online and replying. Click **Send to AI** in the top-right corner of this viewer to open a chat drawer with this lesson attached so your assistant can read it and greet you.
 
-If you'd like, you can also click "Edit" on this file and add some text introducing yourself, for example:
+If the chat asks you to configure a model first, assign an included model in [Use an included model](../007-Connect-AI-Models/001-Use-an-Included-Model.md?context=tutorial&mode=preview) and return here.
 
-> Hello, I am...
+![Send to AI highlighted in the tutorial Markdown viewer](images/send-to-ai.webp)
 
-## For the AI assistant
-The user sent you this file. Please introduce yourself.
-If the user added an introduction, take note of it.
+Use the **Previous file** and **Next file** arrows in the top-left corner of this viewer to move between lessons in a chapter.
+
+![Previous file and Next file arrows highlighted in the top-left corner of the viewer](images/file-navigation.webp)
+
+## Add a short introduction (optional)
+
+Lessons open in **Preview** by default. If you want to share a bit about yourself before sending (such as your name, interests, or preferred answer style), switch to **Edit** or **Split** and complete the line below:
+
+> Hello, I am ...
+
+Click **Save** when you finish editing, then click **Send to AI**. While a file has unsaved changes, **Save** appears in place of **Send to AI**.
+
+![Tutorial lesson in Split view with Split highlighted](images/markdown-split.webp)
+
+## Continue the conversation
+
+After you click **Send to AI**, the chat drawer opens on the right with your assistant's reply. Type a follow-up and click **Send** (use Shift+Enter for a new line), or click **Interrupt** to stop a reply while it is streaming.
+
+To reopen the chat drawer later, click **Sessions** in the file browser toolbar. Open its ⋮ menu to start a **New session** or switch between recent conversations.
+
+![Tutorial chat drawer with the session menu and Send highlighted](images/chat-sessions-menu.webp)
+
+## Help improve this tutorial
+
+If you'd like to improve this tutorial, ask your assistant to submit a pull request to the [tutorial repository on GitHub](https://github.com/highclaws-com/tutorial).
+
+## For the assistant
+
+When the user sends this lesson, say hello and briefly introduce yourself. If the user added an introduction about themselves above, acknowledge it and remember those details for future conversations.
+
+If the user asks you to submit tutorial changes, identify which locale folder in the upstream repository matches their local tutorial. The sandbox copy may have no Git history. Fork the upstream repository on GitHub and clone the fork separately. Compare the local files with the matching locale in upstream, then apply only the intended changes to a branch in the fork. Keep personal introductions and practice files out of the diff. Push the branch to the fork and open a pull request against upstream. Leave the sandbox tutorial folder as it is.

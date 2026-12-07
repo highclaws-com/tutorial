@@ -1,0 +1,34 @@
+# Back up a sandbox
+
+HighClaws backs up your workspace in two layers: **resource snapshots** save your assistants, browser logins, and databases into sandbox backup storage, and **File Backup** archives all worktrees together with those snapshots. You can run both while your sandbox stays online.
+
+## Snapshot assistants, browser logins, and databases
+
+Expand your sandbox row and open each resource's ⋮ menu to capture its state (take fresh snapshots before running a **File Backup** so the archive includes them):
+
+- **AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Turn on **Auto backup every 3 hours** for automatic snapshots, or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
+
+![Back Up Assistants dialog with New Backup](images/backup-assistants.webp)
+
+![Newly created assistant snapshot highlighted under Latest Backup Snapshots](images/backup-assistants-done.webp)
+
+- **Browser → ⋮ → Backup Logins**: Saves signed-in cookies and browser profile data. Because this snapshot briefly restarts the shared browser, make sure no assistant is mid-browse before clicking **New Backup**.
+
+![New Backup in the browser login snapshot dialog](images/backup-logins.webp)
+
+- **Database → ⋮ → Back Up Databases**: Saves all tables in your sandbox PostgreSQL databases. Supports **Auto backup every 3 hours** as well as manual **New Backup**. Ask your assistant in chat anytime to restore an individual database snapshot in place.
+
+![Automatic snapshot switch in Back Up Databases](images/backup-databases.webp)
+
+## Archive everything with File Backup
+
+On-demand **File Backup** runs inside the **Back Up and Delete** wizard. Closing the dialog before clicking **Confirm** keeps your sandbox running and untouched.
+
+1. Open **Sandbox → ⋮ → Back Up and Delete**.
+2. Leave **Keep backup** checked and click **Next** until you reach **File Backup**.
+
+![Next advances the backup wizard to the next resource](images/backup-review.webp)
+
+3. Click **New Backup** and wait until the timestamp shows **finished** (click **Refresh** (↻) to update status). Click **View backed-up worktrees** to browse or download saved files in a read-only viewer, then close the dialog to keep using your sandbox.
+
+![New Backup on the File Backup step](images/file-backup.webp)
