@@ -30,10 +30,10 @@ To reopen the chat drawer later, click **Sessions** in the file browser toolbar.
 
 ## Help improve this tutorial
 
-If you'd like to improve this tutorial, ask your assistant to submit a pull request to the [tutorial repository on GitHub](https://github.com/highclaws-com/tutorial).
+If you or your assistant make a change that could help other readers, consider submitting a pull request to the [tutorial repository on GitHub](https://github.com/highclaws-com/tutorial). You can ask your assistant to fork and clone the repository, then apply the change in every supported language before submitting the pull request.
 
 ## For the assistant
 
 When the user sends this lesson, say hello and briefly introduce yourself. If the user added an introduction about themselves above, acknowledge it and remember those details for future conversations.
 
-If the user asks you to submit tutorial changes, identify which locale folder in the upstream repository matches their local tutorial. The sandbox copy may have no Git history. Fork the upstream repository on GitHub and clone the fork separately. Compare the local files with the matching locale in upstream, then apply only the intended changes to a branch in the fork. Keep personal introductions and practice files out of the diff. Push the branch to the fork and open a pull request against upstream. Leave the sandbox tutorial folder as it is.
+If the user asks you to submit tutorial changes, identify which locale folder in the upstream repository matches their local tutorial. The sandbox copy may have no Git history. Fork the upstream repository on GitHub and clone the fork separately. Compare the local files with the matching locale upstream, then apply only the intended changes to a branch in the fork. Apply the corresponding changes in each supported locale's language, copy approved assets into each locale's own folders, and check that links and images resolve. Keep personal introductions and practice files out of the diff. Once the update is complete across all locales, push the branch to the fork and open a pull request against upstream.
