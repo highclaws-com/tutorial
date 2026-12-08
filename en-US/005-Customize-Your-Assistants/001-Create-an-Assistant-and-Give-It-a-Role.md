@@ -5,9 +5,9 @@ You can run multiple assistants inside the same sandbox (for example, a general 
 ## Add a specialist assistant
 
 1. Open **Sandbox → ⋮ → Configure AI Assistants** and click the **+** card (**Add AI Assistant**).
-2. Enter a name using letters, digits, hyphens, or underscores (such as `Travel_Buddy`), pick a model connection (and override its model ID if needed), and click **Confirm**.
+2. Enter a name using letters, digits, hyphens, or underscores (such as `Travel_Buddy`), pick a model connection (and override its model ID if needed), and click **Confirm** (2).
 
-![Assistant cards with a model selected and Confirm below](images/add-assistant.webp)
+![Assistant cards with a model selected and Confirm (2) highlighted](images/add-assistant.webp)
 
 Use the left and right carousel arrows when you have several assistants, or click the remove icon on a custom assistant's card to delete it.
 
@@ -19,13 +19,13 @@ A persona prompt defines an assistant's role, tone, and default habits across ev
 
 ![AI Assistant row menu with Persona Prompt highlighted](images/persona-menu.webp)
 
-2. Pick a starter from the searchable preset picker or write your own instructions under **Current edit** (up to 800 words):
+2. Pick a starter from the searchable preset picker or write your own instructions in the prompt box (1) under **Current edit** (up to 800 words):
 
 > You help me plan trips and everyday outings. Suggest simple, practical options with estimated travel times, and mention anything I should book ahead.
 
-3. Check **Save as preset** if you want to reuse this persona later, then click **Confirm**.
+3. Check **Save as preset** if you want to reuse this persona later, then click **Confirm** (2).
 
-![Persona Prompt editor with instructions and Confirm highlighted](images/persona-editor.webp)
+![Persona Prompt editor with the instructions box (1) and Confirm (2) highlighted](images/persona-editor.webp)
 
 ## Scope permissions per assistant
 

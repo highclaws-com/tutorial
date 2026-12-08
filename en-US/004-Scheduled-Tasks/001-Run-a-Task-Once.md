@@ -1,6 +1,6 @@
 # Run a task once
 
-Scheduled tasks let your assistant run work at a future time even while your browser is closed. **Local delivery** means the assistant saves its output inside **Scheduled Tasks** in the console rather than sending a message to an external chat app.
+Scheduled tasks let you ask your assistant to handle something later—or on a set schedule—even while your browser is closed. By default, tasks use **local delivery**, which keeps the assistant's reply in the console's **Scheduled Tasks** panel instead of sending it to a messaging app.
 
 ## Schedule a one-time reminder
 
@@ -10,22 +10,22 @@ Scheduled tasks let your assistant run work at a future time even while your bro
 
 Wait until the assistant replies confirming that the scheduled task has been created—otherwise it may not appear in the list yet while the assistant is still working on it.
 
-2. In **Sandbox**, open **Sandbox → ⋮ → Scheduled Tasks → View & Manage**.
+2. In **Sandbox**, open **Sandbox → ⋮ → Scheduled Tasks** (1) **→ View & Manage** (2).
 
-![Scheduled Tasks submenu with View & Manage highlighted](images/scheduled-menu.webp)
+![Scheduled Tasks (1) and View & Manage (2) highlighted in the sandbox menu](images/scheduled-menu.webp)
 
 3. Select the assistant you messaged from the dropdown at the top of the panel.
 
 ![Scheduled Tasks top bar with the Default_Assistant dropdown highlighted](images/select-assistant.webp)
 
-4. Click **Refresh** and confirm **Evening reminder** appears with its upcoming time in the **Run** column.
+4. Confirm **Evening reminder** (1) appears with its upcoming time in the **Run** column (click **Refresh** (2) if it does not appear yet).
 
-![Scheduled task list showing Evening reminder and Refresh highlighted](images/one-time-task.webp)
+![Scheduled task list showing Evening reminder (1) and Refresh (2) highlighted](images/one-time-task.webp)
 
 ## Check the completed run
 
-Once two minutes pass, click **Refresh**. One-time tasks move out of the active list as soon as they finish, so turn on **Include Stopped Tasks** to see completed or paused jobs.
+Once two minutes pass, click **Refresh**. One-time tasks move out of the active list as soon as they finish, so turn on **Include Stopped Tasks** (1) to see completed or paused tasks.
 
-![Include Stopped Tasks enabled showing the Completed task](images/completed-task.webp)
+![Include Stopped Tasks (1) enabled showing the Completed state (2)](images/completed-task.webp)
 
-With **Include Stopped Tasks** enabled, **Evening reminder** shows **ran 1 time** and **Completed**. Click **Evening reminder** to read the dinner ideas under **Run Result**.
+With **Include Stopped Tasks** (1) enabled, **Evening reminder** shows **ran 1 time** and **Completed** (2). Click **Evening reminder** to read the dinner ideas under **Run Result**.

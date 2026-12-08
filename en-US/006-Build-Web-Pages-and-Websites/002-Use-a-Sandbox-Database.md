@@ -4,9 +4,9 @@ When a Home Page widget or website needs structured storage (such as a reading l
 
 ## Create a database
 
-Open **Sandbox → ⋮ → Data Space → Create Database**, enter a name such as `reading-list`, and confirm. Pick a clear name up front, because databases cannot be renamed later.
+Open **Sandbox → ⋮ → Data Space** (1) **→ Create Database** (2), enter a name such as `reading-list`, and confirm. Pick a clear name up front, because databases cannot be renamed later.
 
-![Data Space submenu with Create Database highlighted](images/create-database.webp)
+![Data Space (1) and Create Database (2) highlighted in the sandbox menu](images/create-database.webp)
 
 ## Hand the connection prompt to your assistant
 
@@ -23,7 +23,7 @@ Open **Sandbox → ⋮ → Data Space → Create Database**, enter a name such a
 
 *(The password in the screenshot below is masked; your pasted prompt includes the real password.)*
 
-![Home Page composer with database request and pasted connection prompt highlighted](images/database-prompt-in-chat.webp)
+![Home Page composer with the pasted database connection prompt highlighted](images/database-prompt-in-chat.webp)
 
 ## Check your tables and manage the database
 

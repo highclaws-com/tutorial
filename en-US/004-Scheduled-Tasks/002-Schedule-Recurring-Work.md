@@ -4,19 +4,19 @@ Once you have tried a [one-time task](001-Run-a-Task-Once.md?context=tutorial&mo
 
 ## Set your sandbox timezone first
 
-Open **Sandbox → ⋮ → Scheduled Tasks → Set Timezone**, pick your city or region, and click **Confirm**. Both scheduled tasks and the shared browser use this clock.
+Open **Sandbox → ⋮ → Scheduled Tasks → Set Timezone**, pick your city or region in **Select your timezone** (1), and click **Confirm** (2). Both scheduled tasks and the shared browser use this clock.
 
-![Set Timezone dialog with timezone selector and Confirm highlighted](images/timezone.webp)
+![Set Timezone dialog with the timezone selector (1) and Confirm (2) highlighted](images/timezone.webp)
 
 ## Create a repeating schedule
 
-Give the assistant a clear task name, schedule, and self-contained instructions (including any worktree folder paths it should read or update):
+Tell your assistant the task name, how often to run it, and everything it needs to know (such as which folder to read or save to):
 
 > Every Saturday at 9:00 a.m., run a task called Weekend ideas that suggests three weekend activities or recipes. Keep the result in Scheduled Tasks.
 
-Wait until the assistant replies confirming that the task is scheduled, then open **Sandbox → ⋮ → Scheduled Tasks → View & Manage** to verify it. Recurring tasks stay in the **Scheduled** state between runs and display both the next run time and the rule underneath (such as **At 09:00, only on Saturday**).
+Wait until the assistant replies confirming that the task is scheduled, then open **Sandbox → ⋮ → Scheduled Tasks → View & Manage** to verify it. Recurring tasks show the next run time and repeat schedule (1) (such as **At 09:00, only on Saturday**) and stay in the **Scheduled** state (2) between runs.
 
-![Recurring task row showing next run time and Scheduled state highlighted](images/recurring-schedule.webp)
+![Recurring task row showing the next run time and schedule (1) and Scheduled state (2) highlighted](images/recurring-schedule.webp)
 
 ## Deliver results automatically with a messaging app
 

@@ -4,12 +4,12 @@ Open **Sandbox → ⋮ → Scheduled Tasks → View & Manage**, select your assi
 
 ## Inspect run results and logs
 
-The history drawer opens with the task's **Prompt** or **Script**, followed by recorded executions. Unread activity shows a badge dot on both the task row and the sandbox's ⋮ menu.
+The history drawer opens with the task's **Prompt** or **Script**, followed by past runs. Unread activity shows a badge dot on both the task row and the sandbox's ⋮ menu.
 
-- **Run Result** displays the assistant's final output for that run.
-- **Detailed run parameters** expands the execution context, and **Thinking process** events let you inspect **Tool usage**, **Metadata**, **AI Reasoning**, or **Raw JSON** when recorded.
-- **Silent run** appears when a monitoring task runs on schedule, finds nothing new to report, and intentionally produces no notification.
-- **Failed runs** record the timestamp and error. Ask your assistant in chat to adjust the task, then verify the next run.
+- **Run Result** shows the assistant's reply from that run.
+- **Detailed run parameters** expands technical run details, and **Thinking process** lets you inspect **Tool usage**, **Metadata**, **AI Reasoning**, or **Raw JSON** when recorded.
+- **Silent run** appears when a check runs on schedule, finds nothing new to report, and skips sending a notification.
+- **Failed runs** record when the run happened and what went wrong. Ask your assistant in chat to adjust the task, then check the next run.
 
 ![Completed Evening reminder run result with Detailed run parameters highlighted](images/run-result.webp)
 
@@ -24,11 +24,11 @@ Open a task row's ⋮ menu (or use the read indicator beside the row) to manage 
 | Control | What it does |
 |---|---|
 | **Pause task** / **Resume task** | Stop or restart future scheduled runs. Turn on **Include Stopped Tasks** to see paused tasks. Completed one-time tasks cannot be resumed; ask your assistant for a new one instead. |
-| **Watch task** / **Unwatch task** | Start or stop recording new run events in this panel. Unwatching does **not** stop the schedule from running, and earlier logs remain available. |
-| **Mark as read** / **Mark as unread** | Click the circle beside a row to toggle its unread dot without opening the drawer, or click **Mark all as read** at the top to clear all unread badges for that assistant. |
+| **Watch task** / **Unwatch task** | Start or stop recording new run updates in this panel. Unwatching does **not** stop the schedule from running, and earlier logs stay available. |
+| **Mark as read** / **Mark as unread** | Click the circle beside a row (1) to toggle its unread dot without opening the drawer, or click **Mark all as read** (2) at the top to clear all unread badges for that assistant. |
 | **Delete task** | Permanently remove the schedule after confirming the task name. |
 
-![Task list with Mark as read and Mark all as read highlighted](images/task-unread.webp)
+![Task list with the row read toggle (1) and Mark all as read (2) highlighted](images/task-unread.webp)
 
 ![Task row menu offering Watch task after unwatching](images/watch-task.webp)
 

@@ -8,9 +8,9 @@ Your sandbox **Home Page** is editable. Ask your assistant to add custom section
 
 > Add a compact "Weekend trip" card to my Home Page with a button that opens `packing-list.md`. Keep chat, Files, and Browser working as usual.
 
-2. When the assistant finishes, click **Refresh** (↻) in the Home Page toolbar. Confirm the new card opens your packing list and that chat still works. Your custom layout stays intact even when you switch themes.
+2. When the assistant finishes, click **Refresh** (↻) in the Home Page toolbar. Confirm the new card's **Open packing list** button (1) opens your packing list and that chat still works. Your custom layout stays intact even when you switch themes.
 
-![Customized Home Page with Open packing list highlighted](images/custom-home-page.webp)
+![Customized Home Page with Open packing list (1) highlighted](images/custom-home-page.webp)
 
 ## Show the latest scheduled task result
 

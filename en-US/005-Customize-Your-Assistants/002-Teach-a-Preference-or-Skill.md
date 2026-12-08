@@ -4,9 +4,9 @@ Beyond a general persona prompt, you can teach each assistant two kinds of lasti
 
 ## Save a personal preference
 
-Each assistant keeps its own memory, so click the assistant avatar at the bottom-left of the message box (**Talking to**) on your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) and pick the right assistant before sending. The message box updates to show who you are messaging (such as **Message Travel_Buddy...**).
+Each assistant keeps its own memory, so click the assistant avatar (1) at the bottom-left of the message box (**Talking to**) on your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) and pick the right assistant (2) before sending. The message box updates to show who you are messaging (such as **Message Travel_Buddy...**).
 
-![Home Page with the Talking to selector highlighted](images/choose-assistant.webp)
+![Home Page with the assistant avatar (1) and Travel_Buddy option (2) highlighted](images/choose-assistant.webp)
 
 Send a short preference you want carried across future conversations:
 
