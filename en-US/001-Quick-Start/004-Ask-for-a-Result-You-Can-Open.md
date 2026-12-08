@@ -8,9 +8,9 @@ Save your packing list to a file in a worktree so you can reopen, edit, or downl
 
 > Save our weekend packing list as a plain packing note in `packing-list.md` inside `folder-1`.
 
-2. Click **Files** in the top-right corner of the Home Page, open `folder-1` (or whichever worktree the assistant named), and click `packing-list.md`.
+2. Click **Files** (1) in the top-right corner of the Home Page, open `folder-1` (or whichever worktree the assistant named), and click `packing-list.md` (2).
 
-![Home Page with Files and packing-list.md highlighted](images/home-files.webp)
+![Home Page with Files (1) and packing-list.md (2) highlighted](images/home-files.webp)
 
 Markdown files open in the full file viewer, while images preview directly in the drawer. Inside **Files**, use **Up** to go to the parent folder, **Refresh** (↻) to reload the list, or **Close** (×) to hide the drawer. Drag the drawer's left edge to resize it, or double-click the divider to reset its width.
 
@@ -22,9 +22,9 @@ Markdown files open in the full file viewer, while images preview directly in th
 
 ## Attach your own file
 
-Click the paperclip icon beside the message box (or drag a file onto the composer) and wait for the upload badge to finish. Click an attachment's name to preview it, or **Remove** (×) to clear it before sending.
+Click the paperclip icon (1) beside the message box (or drag a file onto the composer) and wait for the upload badge to finish. Click an attachment's name to preview it, or **Remove** (×) to clear it before sending.
 
-![Uploaded itinerary and the paperclip beside the message box](images/home-attachment.webp)
+![Home Page composer with the paperclip button (1) highlighted beside an uploaded itinerary](images/home-attachment.webp)
 
 > Read the attached itinerary and update `packing-list.md` for those stops.
 

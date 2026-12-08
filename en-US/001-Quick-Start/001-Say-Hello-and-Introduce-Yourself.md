@@ -22,11 +22,9 @@ Click **Save** when you finish editing, then click **Send to AI**. While a file 
 
 ## Continue the conversation
 
-After you click **Send to AI**, the chat drawer opens on the right with your assistant's reply. Type a follow-up and click **Send** (use Shift+Enter for a new line), or click **Interrupt** to stop a reply while it is streaming.
+After you click **Send to AI**, the chat drawer opens on the right with your assistant's reply (to reopen it later, click **Sessions** in the file browser toolbar). Open the drawer's ⋮ menu to start a **New session** (1) or switch between recent conversations, then type a follow-up and click **Send** (2) (use Shift+Enter for a new line, or click **Interrupt** to stop a reply while it is streaming).
 
-To reopen the chat drawer later, click **Sessions** in the file browser toolbar. Open its ⋮ menu to start a **New session** or switch between recent conversations.
-
-![Tutorial chat drawer with the session menu and Send highlighted](images/chat-sessions-menu.webp)
+![Tutorial chat drawer with New session (1) and Send (2) highlighted](images/chat-sessions-menu.webp)
 
 ## Help improve this tutorial
 

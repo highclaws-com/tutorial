@@ -8,11 +8,17 @@ Scheduled tasks let your assistant run work at a future time even while your bro
 
 > In two minutes, run a one-time task called Evening reminder with three quick ideas for a relaxing dinner tonight. Keep the result in Scheduled Tasks.
 
+Wait until the assistant replies confirming that the scheduled task has been created—otherwise it may not appear in the list yet while the assistant is still working on it.
+
 2. In **Sandbox**, open **Sandbox → ⋮ → Scheduled Tasks → View & Manage**.
 
 ![Scheduled Tasks submenu with View & Manage highlighted](images/scheduled-menu.webp)
 
-3. Select the assistant you messaged at the top of the panel, click **Refresh**, and confirm **Evening reminder** appears with its upcoming time in the **Run** column.
+3. Select the assistant you messaged from the dropdown at the top of the panel.
+
+![Scheduled Tasks top bar with the Default_Assistant dropdown highlighted](images/select-assistant.webp)
+
+4. Click **Refresh** and confirm **Evening reminder** appears with its upcoming time in the **Run** column.
 
 ![Scheduled task list showing Evening reminder and Refresh highlighted](images/one-time-task.webp)
 

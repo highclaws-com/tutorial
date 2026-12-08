@@ -12,11 +12,11 @@ So far you have chatted beside tutorial files using **Send to AI**. For everyday
 
 ![Welcome card on the Home Page with Let's go highlighted](images/home-welcome.webp)
 
-3. Type a short request in the message box at the bottom and click **Send**:
+3. Type a short request in the message box at the bottom (1) and click **Send** (2):
 
 > I am going on a weekend road trip. Give me a three-item packing checklist for the essentials.
 
-![Home Page composer with the prompt and Send button highlighted](images/home-chat.webp)
+![Home Page composer with the message box (1) and Send button (2) highlighted](images/home-chat.webp)
 
 4. Send a quick follow-up in the same chat:
 

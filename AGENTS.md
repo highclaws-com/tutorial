@@ -23,6 +23,7 @@ This guide covers creating, revising, and verifying tutorial documentation in th
 ## Screenshots and Highlights
 
 - For the initial revision, capture any new screenshots from the live local test UI in the locale under review. Follow the rollout instructions below when adapting approved changes to other locales.
+- Before taking new screenshots, rebuild and update the local test environment if UI or sandbox code changed so the running UI is up to date (see **Local Test Sandbox Setup** below).
 - Before capturing, disable animations/carets and hide transient UI noise (toasts, expiry banners, and unread badge dots). Never rely on a moving toast to prove a state change; capture a persistent UI state instead.
 - Use high-contrast outlines matched to the background (bright light outlines on dark headers, vivid outlines on light surfaces). When highlighting adjacent controls, draw separate non-overlapping outlines so icons and labels stay unobstructed.
 - When capturing viewer navigation controls (**Previous file** and **Next file**), open a middle lesson so both controls are active.
@@ -45,11 +46,13 @@ This guide covers creating, revising, and verifying tutorial documentation in th
 
 ## Local Test Sandbox Setup
 
-All sandbox commands run from the parent checkout using `./scripts/bootstrap.sh` (check `./scripts/bootstrap.sh --help` for current options).
+All local test environment commands run from the parent checkout using `./scripts/bootstrap.sh` (check `./scripts/bootstrap.sh --help` for current options).
 
 - **Reuse an existing sandbox first**: Check `docker ps --filter name=sandbox_env-1` and confirm `<parent_repo>/mnt/<node_id>/jfs/disks/` is mounted and readable before provisioning a new one.
 - **Provision a fresh sandbox**: Run `./scripts/bootstrap.sh --provision-local-sandbox` when no healthy local sandbox is running. Record the printed `node_id=<node_id>`, the hosts-update command (`sudo ./scripts/update_local_hosts.sh ...`), and the test access URLs.
-- **Local image builds**: If provisioning fails due to missing sandbox images, run `./scripts/bootstrap.sh --prebuild-local-sandbox`. If only one sandbox frontend/service changed locally, rebuild and recreate only that service rather than resetting the environment.
+- **Rebuild and update local images**: Before verifying UI changes or taking new screenshots, rebuild and refresh any changed services so the running UI matches the parent checkout:
+  - **Central Swarm UI and services** (for example, `ui_console`): Run `./scripts/bootstrap.sh setup --force-update` to rebuild and refresh central services in place.
+  - **Sandbox services and frontends**: Run `./scripts/bootstrap.sh --prebuild-local-sandbox` (also required if provisioning fails due to missing sandbox images), then recreate only the updated sandbox service—or run `--reset-local-sandbox` and `--provision-local-sandbox` when a full sandbox refresh is needed. Check before resetting if an active sandbox holds unsynced review work.
 - **Safe scope for quota and reset actions**:
   - `--reset-local-sandbox-quota`: Refreshes the local test user's free-trial quota and trial usage without tearing down running sandboxes. Safe when `--provision-local-sandbox` fails with a quota error and no billing-state test is in progress.
   - `--reset-local-subscription`: Deletes the local test user's subscription record. Use only when intentionally resetting billing state.

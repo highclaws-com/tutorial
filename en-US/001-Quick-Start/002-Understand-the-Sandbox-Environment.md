@@ -4,10 +4,10 @@ Your sandbox is your assistant's private cloud computer. To view it in the conso
 
 Expand your sandbox row to see the shared workspace inside it:
 
-- **Browser**: a live web browser you and your assistant can watch and control together in real time.
-- **Worktrees**: persistent shared project folders (stored under `/worktrees`) where you and your assistant keep notes, documents, and code.
+- **Browser** (1): a live web browser you and your assistant can watch and control together in real time.
+- **Worktrees** (2): persistent shared project folders (stored under `/worktrees`) where you and your assistant keep notes, documents, and code.
 
-![Expanded sandbox row showing Browser and Worktree entries highlighted](images/sandbox-overview.webp)
+![Expanded sandbox row showing Browser (1) and Worktree entries (2) highlighted](images/sandbox-overview.webp)
 
 ## Ask your assistant to inspect the sandbox
 

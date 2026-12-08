@@ -14,14 +14,21 @@ Give the assistant a clear task name, schedule, and self-contained instructions 
 
 > Every Saturday at 9:00 a.m., run a task called Weekend ideas that suggests three weekend activities or recipes. Keep the result in Scheduled Tasks.
 
-Open **Sandbox → ⋮ → Scheduled Tasks → View & Manage** to verify the schedule. Recurring tasks stay in the **Scheduled** state between runs and display both the next run time and the rule underneath (such as **At 09:00, only on Saturday**).
+Wait until the assistant replies confirming that the task is scheduled, then open **Sandbox → ⋮ → Scheduled Tasks → View & Manage** to verify it. Recurring tasks stay in the **Scheduled** state between runs and display both the next run time and the rule underneath (such as **At 09:00, only on Saturday**).
 
 ![Recurring task row showing next run time and Scheduled state highlighted](images/recurring-schedule.webp)
 
-## Deliver results to a messaging app (optional)
+## Deliver results automatically with a messaging app
 
-Keep **local delivery** while testing so you can inspect runs quietly in **View & Manage**. Once an assistant is connected to a [messaging app](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview) with a configured destination, you can ask it to deliver results straight to chat:
+Scheduled tasks cannot push results back to you in the web browser. If you keep results in **View & Manage**, they stay saved there until you open the panel and check them yourself.
+
+To have a scheduled task deliver results back to you automatically, you must first connect and assign at least one [messaging app](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview) with a configured destination. Once connected, you can ask the assistant to send results straight to chat:
 
 > Update the Weekend ideas task so each Saturday run sends its result to my Telegram chat.
 
 You can also ask from inside a messaging conversation to send future scheduled results back to that same chat.
+
+If you want to choose freely which channel receives scheduled updates, avoid restricting channels during setup:
+
+- In your messaging app's bot settings, make sure the bot is invited to the channels you plan to use and has permission to view channels and send messages there (for example, **View Channels** and **Send Messages** in Discord).
+- Under **Advanced options** in the connector form, leave **Allowed Channels** (Discord) or **Watched Channels** (Buzz) blank so the assistant can respond in any channel it joins. Setting **Home Channel** only picks a default destination and does not lock you to a single channel.
