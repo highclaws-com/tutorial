@@ -55,6 +55,7 @@ All local test environment commands run from the parent checkout using `./script
   - **Sandbox services and frontends**: Run `./scripts/bootstrap.sh --prebuild-local-sandbox` (also required if provisioning fails due to missing sandbox images), then recreate only the updated sandbox service—or run `--reset-local-sandbox` and `--provision-local-sandbox` when a full sandbox refresh is needed. Check before resetting if an active sandbox holds unsynced review work.
 - **Safe scope for quota and reset actions**:
   - `--reset-local-sandbox-quota`: Refreshes the local test user's free-trial quota and trial usage without tearing down running sandboxes. Safe when `--provision-local-sandbox` fails with a quota error and no billing-state test is in progress.
+  - `--set-local-trial-remaining [SECONDS]`: Sets the local test user's remaining trial time without touching the plan or running sandboxes. Safe when the trial runs out during review.
   - `--reset-local-subscription`: Deletes the local test user's subscription record. Use only when intentionally resetting billing state.
   - `--reset-local-sandbox`: Stops and removes all local sandbox compose stacks under `mnt/*` and resets local provisions and trial usage. Confirm with the requester before running if an existing sandbox holds active review work.
   - `--reset-all`: Destroys all Docker containers, Swarm state, volumes, networks, and `mnt/` on the host. Never run during routine tutorial work without explicit requester instruction.
