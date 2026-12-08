@@ -2,16 +2,16 @@
 
 Opening a file in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?context=tutorial&mode=preview) loads format-specific controls inside the viewer. The dark top bar acts on the **file**, while controls inside the canvas act on the **document or media** itself.
 
-![File viewer top bar with navigation and file actions highlighted](images/file-preview.webp)
+![File viewer top bar with navigation (1) and file actions (2) highlighted](images/file-preview.webp)
 
-- **1 (top-left)**: **Previous file** and **Next file** step through files in the current folder.
-- **2 (top-right, left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
+- **(1) Top-left**: **Previous file** and **Next file** step through files in the current folder.
+- **(2) Top-right (left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
 
 ## Read PDFs and inspect images
 
-Open a multi-page PDF to step through pages with **Previous page** and **Next page**, or toggle between **Single page** and **Two pages** spread view.
+Open a multi-page PDF to step through pages with **Previous page** and **Next page** (1), or toggle between **Single page** and **Two pages** (2) spread view.
 
-![PDF viewer with page navigation and Two pages view highlighted](images/pdf-viewer.webp)
+![PDF viewer with page navigation (1) and Two pages view (2) highlighted](images/pdf-viewer.webp)
 
 Open an image and zoom with **−**, **+**, or your mouse wheel. Drag to pan around details, then click **Reset** to fit the image back in view.
 
@@ -19,9 +19,9 @@ Open an image and zoom with **−**, **+**, or your mouse wheel. Drag to pan aro
 
 ## Play audio and video
 
-In the audio player, click **Play** / **Pause**, drag the timeline, or jump **15 seconds back** and **30 seconds forward** with the skip buttons.
+In the audio player, drag the timeline (1) to scrub through the track, or use the playback controls (2) to click **Play** / **Pause** and jump **15 seconds back** or **30 seconds forward**.
 
-![Audio player with skip controls and timeline highlighted](images/audio-viewer.webp)
+![Audio player with timeline (1) and playback and skip controls (2) highlighted](images/audio-viewer.webp)
 
 In the video player, double-click (or double-tap) the left or right side of the picture to skip 15 seconds in either direction. Videos loop automatically at the end. Along the right side of the player bar:
 
