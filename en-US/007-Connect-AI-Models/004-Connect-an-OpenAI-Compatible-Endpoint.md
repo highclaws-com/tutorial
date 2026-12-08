@@ -9,8 +9,8 @@ Open **Connect → AI Models → Connect** and select **OpenAI-compatible**:
 | Field | What to enter |
 |---|---|
 | **Base URL** | Public HTTPS endpoint address. Include `/v1` when required by your provider (for example `https://models.example.com/v1`). |
-| **Default Model ID** | Exact model identifier expected in API requests (for example `research-model`). |
 | **API Token** | Bearer key issued for that endpoint. |
+| **Default Model ID** | Exact model identifier expected in API requests (for example `research-model`). |
 
 ![OpenAI-compatible form filled with sample values and Test Connection highlighted](images/compatible-filled.webp)
 

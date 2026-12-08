@@ -17,7 +17,7 @@
 1. Download the [HighClaws desktop client](https://github.com/highclaws-com/cli/releases/latest) for your operating system and open `hc-gui` on that computer.
 2. Click **Open Browser**, sign in to your HighClaws account, click **Copy code** on the web page, paste it into **Login code**, and click **Login**.
 
-![Desktop client with the Login code field below Open Browser](images/hc-gui-login.webp)
+![Desktop client with Open Browser and the Login code field highlighted](images/hc-gui-login.webp)
 
 Use the language selector at the bottom of the sign-in window if you want to switch `hc-gui` into another language.
 
@@ -29,11 +29,13 @@ Use the language selector at the bottom of the sign-in window if you want to swi
 
 ![Desktop client device row with Connect highlighted](images/hc-gui-connect.webp)
 
-2. Once **Connecting...** changes to **Disconnect**, check **Safe Connect** in the console for a green status dot beside the same device. Keep `hc-gui` running (in the window or system tray) for as long as you want the tunnel active.
+2. Once **Connecting...** changes to **Disconnect** (1), the tunnel is up. Keep `hc-gui` running (in the window or system tray) for as long as you want the tunnel active; **Log out** (2) clears your desktop session.
 
-![Connected desktop client showing Disconnect highlighted](images/hc-gui-connected.webp)
+![Connected desktop client with Disconnect (1) and Log out (2) highlighted](images/hc-gui-connected.webp)
 
-![Safe Connect dialog showing the green connected dot beside the device](images/safe-connect-connected.webp)
+3. In the console's **Safe Connect** dialog, check that the same device (1) shows a green status dot (2).
+
+![Safe Connect dialog with the device name (1) and its green connected dot (2) highlighted](images/safe-connect-connected.webp)
 
 Once the tunnel is connected, you can let your assistant access local services on that computer:
 

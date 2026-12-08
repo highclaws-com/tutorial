@@ -15,7 +15,7 @@ Open **Connect → Password Vaults → Connect** and choose **Bitwarden**:
 | **Client ID** | Personal API client ID starting with `user.`. |
 | **Client Secret** | Matching personal API client secret. |
 | **Master Password** | Master password that unlocks this vault (click the eye icon to verify your paste). |
-| **Server URL** | Leave blank for US Bitwarden cloud, or enter your EU Bitwarden or self-hosted HTTPS vault URL. |
+| **Server URL** (under **Advanced options**) | Leave blank for US Bitwarden cloud, or enter your EU Bitwarden or self-hosted HTTPS vault URL. |
 
 ![Bitwarden form filled with sample values and Connect highlighted](images/bitwarden-filled.webp)
 

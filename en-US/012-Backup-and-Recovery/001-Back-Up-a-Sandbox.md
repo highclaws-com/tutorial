@@ -8,17 +8,17 @@ Expand your sandbox row and open each resource's ⋮ menu to capture its state (
 
 - **AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Turn on **Auto backup every 3 hours** for automatic snapshots, or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
 
-![Back Up Assistants dialog with New Backup](images/backup-assistants.webp)
+![Back Up Assistants dialog with New Backup highlighted](images/backup-assistants.webp)
 
 ![Newly created assistant snapshot highlighted under Latest Backup Snapshots](images/backup-assistants-done.webp)
 
 - **Browser → ⋮ → Backup Logins**: Saves signed-in cookies and browser profile data. Because this snapshot briefly restarts the shared browser, make sure no assistant is mid-browse before clicking **New Backup**.
 
-![New Backup in the browser login snapshot dialog](images/backup-logins.webp)
+![Backup Logins dialog with New Backup highlighted](images/backup-logins.webp)
 
-- **Database → ⋮ → Back Up Databases**: Saves all tables in your sandbox PostgreSQL databases. Supports **Auto backup every 3 hours** as well as manual **New Backup**. Ask your assistant in chat anytime to restore an individual database snapshot in place.
+- **Database → ⋮ → Back Up Databases**: Saves all tables in your sandbox PostgreSQL databases. Supports **Auto backup every 3 hours** (1) as well as manual **New Backup** (2). Ask your assistant in chat anytime to restore an individual database snapshot in place.
 
-![Automatic snapshot switch in Back Up Databases](images/backup-databases.webp)
+![Back Up Databases dialog with the auto backup switch (1) and New Backup (2) highlighted](images/backup-databases.webp)
 
 ## Archive everything with File Backup
 
@@ -27,8 +27,8 @@ On-demand **File Backup** runs inside the **Back Up and Delete** wizard. Closing
 1. Open **Sandbox → ⋮ → Back Up and Delete**.
 2. Leave **Keep backup** checked and click **Next** until you reach **File Backup**.
 
-![Next advances the backup wizard to the next resource](images/backup-review.webp)
+![Back Up and Delete wizard with Next highlighted](images/backup-review.webp)
 
 3. Click **New Backup** and wait until the timestamp shows **finished** (click **Refresh** (↻) to update status). Click **View backed-up worktrees** to browse or download saved files in a read-only viewer, then close the dialog to keep using your sandbox.
 
-![New Backup on the File Backup step](images/file-backup.webp)
+![File Backup step with New Backup highlighted](images/file-backup.webp)

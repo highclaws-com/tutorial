@@ -10,17 +10,17 @@ Open **Account → Change Plan** (or click **View Plans** whenever **Sandbox** p
 
 ![Disabled Subscribe Now button showing hover explanation](images/pricing-switch-disabled.webp)
 
-- **Choosing compute capacity**: On plans that support multiple sandboxes or larger machines, select your **Compute units** quantity in the confirmation dialog (or click **Change quantity** on your active plan). Each option lists its exact CPU, RAM, and storage allocation, and nothing is billed until you finish the payment page after clicking **Continue**.
+- **Choosing compute capacity**: On plans that support multiple sandboxes or larger machines, follow the confirmation dialog's prompt (1) and pick your **Compute units** quantity (2) (or click **Change quantity** on your active plan). Each option lists its exact CPU, RAM, and storage allocation. Click **Go Back** (3) to return to the plans, or **Continue** (4) to open the payment page; nothing is billed until you finish that page.
 
-![Quantity selector for compute units](images/pricing-quantity.webp)
+![Compute units dialog with the prompt (1), quantity selector (2), Go Back (3), and Continue (4) highlighted](images/pricing-quantity.webp)
 
 ## Redeem an invite code or join the waitlist
 
-- **During trial signup**: Check **I have an invite code** in the **Free Trial** dialog, enter your code, wait for the green validation message, and click **Continue** (or uncheck the box to proceed without one).
+- **During trial signup**: Check **I have an invite code** (1) in the **Free Trial** dialog, enter your code (2), wait for the green validation message (3), and click **Continue** (4) (or uncheck the box to proceed without one).
 - **On an active trial**: Open **Account** and click **Use Invite Code** on your trial card to preview the bonus hours and click **Redeem**.
 - **When capacity is full**: If all cluster slots are temporarily busy, click **Get notified** to get an email as soon as space opens (use **Stop notifications** anytime to leave the waitlist).
 
-![Invite code entry in the Free Trial dialog](images/pricing-invite-code.webp)
+![Free Trial dialog with I have an invite code (1), the code field (2), the validation message (3), and Continue (4) highlighted](images/pricing-invite-code.webp)
 
 ## Check billing history, auto-cancel, or cancel
 
@@ -36,4 +36,4 @@ To cancel, open **Account → Change Plan** and click **Cancel** on your current
 - **One-time and trial plans**: Because there is no renewal cycle, **Cancel immediately** stays preselected.
 - **Confirm or resume**: Click **Go Back** to keep your plan active, or **Cancel** to confirm. Eligible non-renewing subscriptions also show a **Resume** button before the period ends.
 
-![Cancel plan dialog with Go Back and Cancel highlighted](images/pricing-cancel.webp)
+![Cancel plan dialog with Go Back highlighted beside Cancel](images/pricing-cancel.webp)

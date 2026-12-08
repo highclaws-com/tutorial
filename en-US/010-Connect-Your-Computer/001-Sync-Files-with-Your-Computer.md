@@ -18,7 +18,7 @@ Choose the mode that fits your files and operating system:
 | **Intermediate Mode** | Larger media files on macOS (direct HTTP WebDAV, unencrypted) | Up to **2 GiB** per file | Works natively in macOS Finder (**Go → Connect to Server**). Windows blocks plain HTTP WebDAV by default without registry changes, so prefer **Simple** or **Advanced Mode** on Windows. |
 | **Advanced Mode** | Bulk folders, codebases, or resumable transfers (`rsync`) | Up to your sandbox storage quota | Copy the **Example Command** and run it in a terminal with `rsync` installed, such as a WSL shell on Windows. |
 
-![Intermediate Mode with the WebDAV address obscured](images/file-sync-intermediate.webp)
+![Intermediate Mode with the masked WebDAV Address highlighted](images/file-sync-intermediate.webp)
 
 ## Run an rsync transfer or rotate credentials
 

@@ -13,9 +13,9 @@ Every vault setup has two steps: **save** the vault connection in **Connect → 
 ## Grant a saved vault to an assistant
 
 1. After saving a Bitwarden or 1Password vault under **Connect → Password Vaults**, open **Sandbox → ⋮ → Grant Vault Access**. (If no vaults are saved yet, **Go to Connectors settings** opens **Password Vaults** for you.)
-2. Under the assistant that needs sign-in access, open **Select vaults**, check the vault, and click **Grant**. Several assistants can share a vault, or you can scope dedicated vaults to individual assistants.
+2. Under the assistant that needs sign-in access, open **Select vaults** (1), check the vault, and click **Grant** (2). Several assistants can share a vault, or you can scope dedicated vaults to individual assistants.
 
-![Grant Vault Access dialog with a vault selected and Grant highlighted](images/grant-vault-selected.webp)
+![Grant Vault Access dialog with the vault selector (1) and Grant (2) highlighted](images/grant-vault-selected.webp)
 
 ## Test safe browser sign-in and manage access
 

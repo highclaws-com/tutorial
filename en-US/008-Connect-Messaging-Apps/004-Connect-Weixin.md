@@ -10,9 +10,9 @@ Open **Connect → Messaging Apps → Connect**, choose **Weixin (微信)** in *
 
 ## Scan on your phone
 
-In Weixin on your phone, tap **+ → Scan**, point your camera at the QR code on your computer screen, and confirm on your phone. Keep the console dialog open until it closes automatically and adds the connection to **Messaging Apps**. If the QR code expires first, click **Connect** again for a fresh code (the sample QR code below is masked).
+In Weixin on your phone, tap **+ → Scan**, point your camera at the QR code (1) on your computer screen, and confirm on your phone. Keep the console dialog open (do not click **Cancel** (2)) until it closes automatically and adds the connection to **Messaging Apps**. If the QR code expires first, click **Connect** again for a fresh code (the sample QR code below is masked).
 
-![Bind Weixin QR dialog with Cancel highlighted](images/weixin-qr.webp)
+![Bind Weixin dialog with the masked QR code (1) and Cancel (2) highlighted](images/weixin-qr.webp)
 
 ## Assign and test
 

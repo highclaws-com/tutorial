@@ -28,9 +28,9 @@ Open **Connect → Messaging Apps → Connect**, pick your provider, fill in its
 
 ![Sandbox menu with Connect Messaging App highlighted](images/assign-menu.webp)
 
-2. Under the assistant that should receive messages, pick your saved connector in **Select Connector** and click **Confirm**.
+2. Under the assistant that should receive messages, pick your saved connector in **Select Connector** (1) and click **Confirm** (2).
 
-![Connect Messaging App dialog with connector selector and Confirm highlighted](images/assign-connector.webp)
+![Connect Messaging App dialog with the connector selector (1) and Confirm (2) highlighted](images/assign-connector.webp)
 
 One assistant can use multiple messaging apps at once, while each bot credential can belong to one active assistant at a time (to move a bot to another assistant in the same sandbox, remove it from the first and add it to the second before clicking **Confirm**).
 

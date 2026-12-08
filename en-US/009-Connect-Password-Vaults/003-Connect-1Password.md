@@ -12,9 +12,9 @@ Open **Connect → Password Vaults → Connect**, select **1Password**, paste th
 
 ![1Password form filled with sample token and Connect highlighted](images/1password-filled.webp)
 
-Your saved vault appears in **Password Vaults** with only the beginning and end of its token shown.
+Your saved vault (1) appears in **Password Vaults** with only the beginning and end of its token shown.
 
-![Saved 1Password entry highlighted in Password Vaults](images/1password-saved.webp)
+![Saved 1Password entry (1) highlighted in Password Vaults](images/1password-saved.webp)
 
 ## Grant access and test
 

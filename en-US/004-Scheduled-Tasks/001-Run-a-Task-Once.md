@@ -14,9 +14,9 @@ Wait until the assistant replies confirming that the scheduled task has been cre
 
 ![Scheduled Tasks (1) and View & Manage (2) highlighted in the sandbox menu](images/scheduled-menu.webp)
 
-3. Select the assistant you messaged from the dropdown at the top of the panel.
+3. Click the assistant avatar button with the two arrows (⇄) at the top right of the panel, and pick the assistant you messaged from the menu (such as **Default_Assistant**).
 
-![Scheduled Tasks top bar with the Default_Assistant dropdown highlighted](images/select-assistant.webp)
+![Scheduled Tasks header with the assistant avatar switch button highlighted and its menu listing Default_Assistant](images/select-assistant.webp)
 
 4. Confirm **Evening reminder** (1) appears with its upcoming time in the **Run** column (click **Refresh** (2) if it does not appear yet).
 
