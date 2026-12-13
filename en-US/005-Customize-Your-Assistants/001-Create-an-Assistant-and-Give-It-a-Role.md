@@ -19,14 +19,14 @@ A persona prompt defines an assistant's role, tone, and default habits across ev
 
 ![AI Assistant row menu with Persona Prompt highlighted](images/persona-menu.webp)
 
-2. Pick a starter from the searchable preset picker or write your own instructions in the prompt box (1) under **Current edit** (up to 800 words):
+2. Write your instructions in the prompt box (1) (up to 800 words):
 
 > You help me plan trips and everyday outings. Suggest simple, practical options with estimated travel times, and mention anything I should book ahead.
 
-3. Check **Save as preset** if you want to reuse this persona later, then click **Confirm** (2).
+3. Keep **Save as preset** checked to save this prompt, so next time you can pick it from **Persona Presets** and apply it to other assistants. Then click **Confirm** (2).
 
 ![Persona Prompt editor with the instructions box (1) and Confirm (2) highlighted](images/persona-editor.webp)
 
-## Scope permissions per assistant
+## Try your new assistant
 
-Open your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview), click the assistant avatar at the bottom-left of the message box (**Talking to**), pick `Travel_Buddy`, and send a quick test message. You can also assign [messaging apps](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview) and [password vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview) per assistant so each credential is granted only to the assistant that needs it.
+Open your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview), click the assistant avatar at the bottom-left of the message box (**Talking to**), pick `Travel_Buddy`, and send a quick test message. You can also link a [messaging app](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview) or [password vault](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview) to the assistant whose role fits it, such as a travel chat for `Travel_Buddy`. Each assistant keeps its own memory and conversations.
