@@ -2,7 +2,7 @@
 
 Start with a quick hello to confirm your assistant is online and replying. Click **Send to AI** in the top-right corner of this viewer to open a chat drawer with this lesson attached so your assistant can read it and greet you.
 
-If the chat asks you to configure a model first, assign an included model in [Use an included model](../007-Connect-AI-Models/001-Use-an-Included-Model.md?context=tutorial&mode=preview) and return here.
+If the chat asks you to configure a model first, open **Sandbox → ⋮ → Configure AI Assistants**, pick an included model (marked with a gift icon), click **Confirm**, and return here—or see [Connect AI Models](../007-Connect-AI-Models/001-Connect-a-Model-with-an-API-Key.md?context=tutorial&mode=preview) to connect your own provider.
 
 ![Send to AI highlighted in the tutorial Markdown viewer](images/send-to-ai.webp)
 

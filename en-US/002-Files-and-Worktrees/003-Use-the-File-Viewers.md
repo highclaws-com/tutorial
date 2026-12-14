@@ -34,9 +34,28 @@ In the video player, double-click (or double-tap) the left or right side of the 
 
 ![Video Settings menu with Play Speed and Subtitle Offset highlighted](images/video-settings.webp)
 
+## Preview Markdown and math formulas
+
+Markdown (`.md`) files open in **Preview**. Use the toggle in the top-right corner (1) to switch to **Edit** for the source text, or **Split** to see the source and preview side by side (click **Save** after editing).
+
+The preview also renders LaTeX math (2). Wrap inline math in single dollar signs (`$...$`) and put block equations between double dollar signs (`$$`). The standard `\(...\)` and `\[...\]` delimiters work too. Paste this into a `.md` file to try it:
+
+```markdown
+## Road trip fuel
+
+Each leg uses about $L = \frac{d}{e}$ liters,
+where $d$ is the distance and $e$ is the fuel economy.
+
+$$
+\text{Total cost} = p \sum_{i=1}^{n} \frac{d_i}{e_i}
+$$
+```
+
+![Markdown viewer in Split view with the Preview, Edit, and Split toggle (1) and the rendered inline and block math (2) highlighted](images/markdown-latex-split.webp)
+
 ## Edit documents and design files
 
-- **Markdown, text, and code** open in the built-in text editor.
+- **Text and code** open in the built-in text editor.
 - **Office documents** (such as `.docx`, `.xlsx`, and `.pptx`) open in the embedded Office editor.
 - **Layered images** (such as `.psd` and `.xcf`) open in the embedded Photopea editor.
 

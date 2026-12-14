@@ -26,6 +26,6 @@ If you see the pending-approval notice (1), finish confirming in the xAI tab and
 
 ## Test and assign the model
 
-Click **Test Connection**, then click **Connect** once it passes. Finally, [assign the saved model to your assistant](001-Use-an-Included-Model.md?context=tutorial&mode=preview) and send a test message on your Home Page. If you ever revoke access in your provider account later, create a fresh OAuth connection and reassign it.
+Click **Test Connection**, then click **Connect** once it passes. Finally, [assign the saved model to your assistant](001-Connect-a-Model-with-an-API-Key.md?context=tutorial&mode=preview) and send a test message on your Home Page. If you ever revoke access in your provider account later, create a fresh OAuth connection and reassign it.
 
 Done connecting a model? Continue to [Connect Messaging Apps](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview).

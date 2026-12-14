@@ -41,4 +41,4 @@ To update your published site later, describe the change on your Home Page and r
 
 Your site stays online whenever your sandbox is running. If a tunnel token is ever exposed, delete that tunnel in Cloudflare, create a fresh one, and send the new token to your assistant.
 
-Next chapter: [Connect AI Models](../007-Connect-AI-Models/001-Use-an-Included-Model.md?context=tutorial&mode=preview).
+Next chapter: [Connect AI Models](../007-Connect-AI-Models/001-Connect-a-Model-with-an-API-Key.md?context=tutorial&mode=preview).
