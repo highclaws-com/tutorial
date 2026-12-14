@@ -21,10 +21,15 @@ Open the console menu (**☰**) in the top-left corner anytime to switch between
 
 ## Restart a sandbox or its browser
 
-If an assistant becomes unresponsive, open **Sandbox → ⋮ → Restart Sandbox** and click **Confirm**. Your Home Page and assistants pause briefly during the restart while all worktrees, databases, and settings stay intact.
+Open **Sandbox → ⋮ → Restart Sandbox**.
 
 ![Sandbox menu with Restart Sandbox highlighted](images/restart-menu.webp)
 
-![Restart Sandbox confirmation dialog with Confirm highlighted](images/restart-confirm.webp)
+- If the whole sandbox is frozen, leave **Graceful restart** unchecked. This restarts the entire sandbox, including the browser and databases. A forced reset can lose unsaved work.
+- If only an assistant or the Home Page is stuck, check **Graceful restart** to keep the browser and databases running.
+
+Click **Confirm** and wait for the status to change from **Restarting** to **Ready**.
+
+![Restart Sandbox dialog with Graceful restart unchecked and Confirm highlighted](images/restart-confirm.webp)
 
 If only the shared browser needs a reset (or you want to free sandbox memory), use **Sandbox → ⋮ → Close Browser** or **Start Browser** without restarting the whole sandbox. When retiring a sandbox, use **Back Up and Delete** to snapshot what you want to keep first.
