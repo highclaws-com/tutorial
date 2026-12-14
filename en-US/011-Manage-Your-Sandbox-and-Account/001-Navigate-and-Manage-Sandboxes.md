@@ -28,7 +28,7 @@ Open **Sandbox → ⋮ → Restart Sandbox**.
 - If an assistant or the Home Page is stuck, leave **Force restart** unchecked. Only the assistants and Home Page restart; the browser and databases keep running.
 - If the whole sandbox is frozen, check **Force restart**. This restarts the entire sandbox, including the browser and databases, takes about 3 to 5 minutes, and may lose unsaved work.
 
-Click **Confirm** and wait for the status to change from **Restarting** to **Ready**.
+Click **Confirm** and wait for the status to return to **Ready**.
 
 ![Restart Sandbox dialog with Force restart checked, its warning, and Confirm highlighted](images/restart-confirm.webp)
 
