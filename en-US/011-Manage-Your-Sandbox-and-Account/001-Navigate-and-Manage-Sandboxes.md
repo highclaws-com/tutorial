@@ -25,11 +25,11 @@ Open **Sandbox → ⋮ → Restart Sandbox**.
 
 ![Sandbox menu with Restart Sandbox highlighted](images/restart-menu.webp)
 
-- If the whole sandbox is frozen, leave **Graceful restart** unchecked. This restarts the entire sandbox, including the browser and databases. A forced reset can lose unsaved work.
-- If only an assistant or the Home Page is stuck, check **Graceful restart** to keep the browser and databases running.
+- If an assistant or the Home Page is stuck, leave **Force restart** unchecked. Only the assistants and Home Page restart; the browser and databases keep running.
+- If the whole sandbox is frozen, check **Force restart**. This restarts the entire sandbox, including the browser and databases, takes about 3 to 5 minutes, and may lose unsaved work.
 
 Click **Confirm** and wait for the status to change from **Restarting** to **Ready**.
 
-![Restart Sandbox dialog with Graceful restart unchecked and Confirm highlighted](images/restart-confirm.webp)
+![Restart Sandbox dialog with Force restart checked, its warning, and Confirm highlighted](images/restart-confirm.webp)
 
 If only the shared browser needs a reset (or you want to free sandbox memory), use **Sandbox → ⋮ → Close Browser** or **Start Browser** without restarting the whole sandbox. When retiring a sandbox, use **Back Up and Delete** to snapshot what you want to keep first.
