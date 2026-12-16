@@ -6,7 +6,7 @@ HighClaws backs up your workspace in two layers: **resource snapshots** save you
 
 Expand your sandbox row and open each resource's ⋮ menu to capture its state (take fresh snapshots before running a **File Backup** so the archive includes them):
 
-- **AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Turn on **Auto backup every 3 hours** for automatic snapshots, or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
+- **AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Check **Auto backup** for automatic snapshots (every 6 hours by default; change the interval and how many snapshots to keep under **Advanced options**), or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
 
 ![Back Up Assistants dialog with New Backup highlighted](images/backup-assistants.webp)
 
@@ -16,7 +16,7 @@ Expand your sandbox row and open each resource's ⋮ menu to capture its state (
 
 ![Backup Logins dialog with New Backup highlighted](images/backup-logins.webp)
 
-- **Database → ⋮ → Back Up Databases**: Saves all tables in your sandbox PostgreSQL databases. Supports **Auto backup every 3 hours** (1) as well as manual **New Backup** (2). Ask your assistant in chat anytime to restore an individual database snapshot in place.
+- **Database → ⋮ → Back Up Databases**: Saves all tables in your sandbox PostgreSQL databases. Supports **Auto backup** (1) as well as manual **New Backup** (2). Ask your assistant in chat anytime to restore an individual database snapshot in place.
 
 ![Back Up Databases dialog with the auto backup switch (1) and New Backup (2) highlighted](images/backup-databases.webp)
 
