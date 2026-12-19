@@ -1,6 +1,6 @@
 # Use Remote Desktop
 
-Once your computer is linked through [Safe Connect](002-Connect-with-Safe-Connect.md?context=tutorial&mode=preview), you and your assistant can view and control your computer's desktop through your sandbox's built-in **Remote Desktop** gateway.
+Once your assistant can sign in to your computer over SSH through [Safe Connect](002-Connect-with-Safe-Connect.md?context=tutorial&mode=preview), you and your assistant can also view and control that computer's desktop through your sandbox's optional **Remote Desktop** gateway.
 
 ## Turn on Remote Desktop and pair your computer
 
@@ -12,7 +12,7 @@ Once your computer is linked through [Safe Connect](002-Connect-with-Safe-Connec
 
 ![Copy button beside the Remote Desktop setup prompt](images/remote-desktop-controls.webp)
 
-3. Make sure your computer's own screen-sharing or remote-desktop service is enabled (**Screen Sharing** on macOS, **Remote Desktop** on Windows, or an X11 VNC session on Linux) and follow your assistant's setup steps.
+3. Ask your assistant to set up the screen-sharing or remote-desktop connection on your computer. The assistant has the instructions needed for your operating system and may ask for your computer's user name or password before proceeding.
 4. Click **Control Panel** in the **Remote Desktop** dialog and select the connection your assistant created to verify you can see and operate your computer's screen in the browser.
 
 ## Turn off Remote Desktop when finished

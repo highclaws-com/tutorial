@@ -1,6 +1,6 @@
 # Connect with Safe Connect
 
-**Safe Connect** creates a private, encrypted outbound tunnel from your own computer to your sandbox. It lets your assistant reach services you choose on your machine without opening router ports or exposing your home network to the internet.
+**Safe Connect** is a private, encrypted connection between your computer and your sandbox. It lets your assistant use apps or sites you choose on your computer without opening ports or exposing your computer to the internet.
 
 ## Add your computer in the console
 
@@ -35,12 +35,67 @@ Use the language selector at the bottom of the sign-in window if you want to swi
 
 ![Safe Connect dialog with the connected device and its green status dot highlighted](images/safe-connect-device-connected.webp)
 
-Once the tunnel is connected, you can let your assistant access local services on that computer:
+`hc-gui` is only a thin connector: it keeps the tunnel open from its window or the system tray. The green dot means the tunnel is up. It doesn't mean your assistant can sign in to your computer yet, so set that up next.
 
-- **Remote Desktop**: Continue to [Use Remote Desktop](003-Use-Remote-Desktop.md?context=tutorial&mode=preview) to view and control your desktop from the browser.
-- **SSH access**: Enable your operating system's SSH server (**System Settings → General → Sharing → Remote Login** on macOS, or **OpenSSH Server** on Windows and Linux) and share only the user account you intend the assistant to use.
+## Let your assistant sign in with SSH
 
-## Disconnect, rotate keys, or remove a device
+Your assistant signs in to your computer through **SSH**, a standard way to use a computer remotely. SSH has to be turned on at the computer itself. Pick the way that suits you.
 
-- **Pause or quit from your computer**: Click **Disconnect** in `hc-gui` to close the tunnel, **Log out** to clear your desktop session, or right-click the **HighClaws** tray icon and choose **Quit** to exit completely.
-- **Rotate or revoke from the console**: In **Safe Connect**, click **Rotate key** (↻) to invalidate a device's current access code and disconnect any active session (reconnect in `hc-gui`, or run `hc safe-expose --reset` if using the CLI), or click the trash icon to delete the device entry.
+### First time? Ask your cloud assistant
+
+On your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview), send this prompt:
+
+> My computer is connected through Safe Connect. Help me turn on SSH on it, then check that you can sign in. If my SSH is not ready, please instruct me how to set it up locally.
+
+Until SSH is on, your assistant can only guide you; it can't change anything on your computer. It may ask for the user name and password of the account it should use.
+
+### Have an AI agent on that computer?
+
+Tell your cloud assistant. It can write one prompt for you to paste into the local agent, which then turns on SSH for you.
+
+### Set it up yourself (technical)
+
+Turn on SSH for your operating system:
+
+- **macOS**: Open **Apple menu → System Settings → General → Sharing** and turn on **Remote Login**.
+- **Debian or Ubuntu**: Run this command in a terminal:
+
+  ```sh
+  sudo apt install openssh-server
+  ```
+
+- **Windows**: Follow the [Windows SSH server steps](https://github.com/highclaws-com/cli#windows-ssh-server) in the CLI guide.
+
+If `hc-gui` is connected, that's all you need. If you prefer the command line, `hc safe-expose` replaces `hc-gui` and opens the same tunnel:
+
+1. If this device is connected in `hc-gui`, click **Disconnect** there first.
+2. In the console's **Safe Connect** dialog, click **Copy** beside your device.
+3. On your computer, run this command (`hc` comes in the same download as `hc-gui`):
+
+   ```sh
+   hc safe-expose
+   ```
+
+4. When it asks for **Endpoint**, paste the copied value and press Enter. Nothing appears as you paste.
+
+Keep the terminal open while you use the connection, and press Ctrl+C to close it.
+
+### Check that your assistant can sign in
+
+Whichever way you chose, finish by asking your cloud assistant:
+
+> Check that you can sign in to my computer over SSH.
+
+## See your screen with Remote Desktop (optional)
+
+Once your assistant can sign in, continue to [Use Remote Desktop](003-Use-Remote-Desktop.md?context=tutorial&mode=preview) to view and control your desktop from the browser.
+
+## Manage the connection
+
+| Control | What it does |
+|---|---|
+| **Disconnect** in `hc-gui` | Closes the tunnel. Click **Connect** to open it again. |
+| **Log out** in `hc-gui` | Signs you out of the app. It doesn't close an open tunnel, so click **Disconnect** first. |
+| **Quit** in the **HighClaws** tray icon's right-click menu | Closes the tunnel and exits `hc-gui`. |
+| **Rotate key** (↻) in **Safe Connect** | Closes the tunnel and stops the old key from working. To reconnect from the command line, click **Copy** again, run `hc safe-expose --reset`, and paste the new value. |
+| Trash icon in **Safe Connect** | Closes the tunnel and removes the device. |
