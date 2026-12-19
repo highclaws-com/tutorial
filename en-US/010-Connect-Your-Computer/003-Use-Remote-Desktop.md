@@ -15,6 +15,8 @@ Once your assistant can sign in to your computer over SSH through [Safe Connect]
 3. Ask your assistant to set up the screen-sharing or remote-desktop connection on your computer. The assistant has the instructions needed for your operating system and may ask for your computer's user name or password before proceeding.
 4. Click **Control Panel** in the **Remote Desktop** dialog and select the connection your assistant created to verify you can see and operate your computer's screen in the browser.
 
+![Remote Desktop page listing connections under Recent Connections and All Connections](images/remote-desktop-connections.webp)
+
 ## Turn off Remote Desktop when finished
 
 Because Remote Desktop streams your live computer screen and uses extra sandbox memory while running, close your desktop tab, confirm your assistant has finished its task, and switch off **Allow sandbox to proxy remote desktop** whenever you are done. Your saved connection definitions stay ready for next time.
