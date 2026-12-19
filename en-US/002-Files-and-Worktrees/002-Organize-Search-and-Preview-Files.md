@@ -10,24 +10,24 @@ Select any file row to reveal the item toolbar:
 - **Copy path** copies the assistant-readable path (for example `/worktrees/practice/notes.md`) so you can refer to the exact file in chat.
 - **Path tags** (2) attaches up to three comma-separated tags (each up to 12 lowercase letters, digits, or hyphens, such as `travel`). Because tags follow the file's path, re-apply tags if you later rename or move the file.
 
-![Selected packing list with Copy (1) and Path tags (2) highlighted](images/file-actions.webp)
+![Selected packing list with Copy (1) and Path tags (2) highlighted](images/selected-file-copy-and-path-tags.webp)
 
-In the **Path tags** dialog, enter your tags (1) and click **Save** (2).
+In the **Path tags** dialog, enter your tags and click **Save**.
 
-![Path tags dialog with the tag field (1) and Save (2) highlighted](images/path-tags.webp)
+![Path tags dialog with the tag field and Save highlighted](images/path-tags-field-and-save.webp)
 
 ## Search by keyword, meaning, or tag
 
-Click **Search local files** to open the search bar and filter chips—such as `/semantic` (1) and `/keywords` (2)—then press Enter to run your query.
+Click **Search local files** to open the search bar and filter chips—such as `/semantic` and `/keywords`—then press Enter to run your query.
 
-![Search bar with /semantic (1) and /keywords (2) shortcuts highlighted](images/search-modes.webp)
+![Search bar with the /semantic and /keywords shortcuts highlighted](images/search-semantic-and-keywords.webp)
 
 In a new sandbox, your first search starts indexing your files. Indexing can take a while. If the first search returns no results, wait for indexing to finish, then run your search again.
 
 | Search syntax | Example | What it finds |
 |---|---|---|
-| `/semantic` (1) | `/semantic weekend trip essentials` | Related concepts even when exact words differ. |
-| `/keywords` (2) | `/keywords rain jacket` | Exact words inside file names or text. |
+| `/semantic` | `/semantic weekend trip essentials` | Related concepts even when exact words differ. |
+| `/keywords` | `/keywords rain jacket` | Exact words inside file names or text. |
 | `[ext:...]` | `[ext:.md]` | Only files with that extension. |
 | `[filename:...]` | `[filename:packing-list.md]` | Files matching that name. |
 | `[tag]` | `[travel]` | Paths tagged with `travel`. |

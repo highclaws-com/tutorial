@@ -7,7 +7,7 @@ Expand your sandbox row to see the shared workspace inside it:
 - **Browser** (1): a live web browser you and your assistant can watch and control together in real time.
 - **Worktrees** (2): persistent shared project folders (stored under `/worktrees`) where you and your assistant keep notes, documents, and code.
 
-![Expanded sandbox row showing Browser (1) and Worktree entries (2) highlighted](images/sandbox-overview.webp)
+![Expanded sandbox row with Browser (1) and the Worktree entries (2) highlighted](images/sandbox-browser-and-worktrees.webp)
 
 ## Ask your assistant to inspect the sandbox
 

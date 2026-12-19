@@ -1,8 +1,8 @@
 # Back up a sandbox
 
-HighClaws backs up your workspace in two layers: **resource snapshots** save your assistants, browser logins, and databases into sandbox backup storage, and **File Backup** archives all worktrees together with those snapshots. You can run both while your sandbox stays online.
+HighClaws backs up your workspace in two layers: **resource snapshots** save your assistants and browser logins into sandbox backup storage, and **File Backup** archives all worktrees together with those snapshots. You can run both while your sandbox stays online.
 
-## Snapshot assistants, browser logins, and databases
+## Snapshot assistants and browser logins
 
 Expand your sandbox row and open each resource's ⋮ menu to capture its state (take fresh snapshots before running a **File Backup** so the archive includes them):
 
@@ -16,9 +16,7 @@ Expand your sandbox row and open each resource's ⋮ menu to capture its state (
 
 ![Backup Logins dialog with New Backup highlighted](images/backup-logins.webp)
 
-- **Database → ⋮ → Back Up Databases**: Saves all tables in your sandbox PostgreSQL databases. Supports **Auto backup** (1) as well as manual **New Backup** (2). Ask your assistant in chat anytime to restore an individual database snapshot in place.
-
-![Back Up Databases dialog with the auto backup switch (1) and New Backup (2) highlighted](images/backup-databases.webp)
+If your sandbox has a database, you can back it up the same way as your assistants, from **Database → ⋮ → Back Up Databases**.
 
 ## Archive everything with File Backup
 

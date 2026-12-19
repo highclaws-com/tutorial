@@ -1,22 +1,21 @@
 # Connect Photon for iMessage
 
-Connect a Photon Spectrum project so you can text your assistant over iMessage from an approved phone number.
+You need an iMessage-enabled phone number and a Photon Spectrum project. Photon supplies the iMessage line your assistant answers.
 
-## Enter your Photon project details
+## Find the two numbers and project credentials
 
-In the [Photon dashboard](https://app.photon.codes/), open your project, enable **Spectrum**, register your sender phone number, and note the assigned iMessage address or number. Then open **Connect → Messaging Apps → Connect** and choose **Photon (iMessage)** (expand **Advanced options** for sender allowlists or outbound settings):
+1. Open [Photon](https://app.photon.codes/). Create or select a project with **Spectrum** enabled.
+2. Register your own iMessage number as a Spectrum user. Record the line Photon assigns to that user. Your phone sends the message and the assigned line receives it.
+3. Find the **Spectrum project ID** (typically `sp-…`) and its **project secret**. The dashboard project ID is a separate value. If you only see the dashboard ID, ask the project owner for the Spectrum credentials and your assigned line.
 
-| Field | What to enter |
-|---|---|
-| **Project ID** | Your Photon Spectrum project ID. |
-| **Project Secret** | Secret for that same Spectrum project. |
-| **Let anyone use this bot** / **Allowed Users** | Uncheck to restrict senders using comma-separated international phone numbers (such as `+12025550123`). |
-| **Home Channel** / **Home Channel Name** | Optional recipient number or Photon group ID (and display label) for outbound messages. |
+## Connect and test
 
-![Photon connector form filled with sample values and Connect highlighted](images/photon-filled.webp)
+Open **Connect → Messaging Apps → Connect → Photon (iMessage)**. Enter the Spectrum ID in **Project ID** and its secret in **Project Secret**.
 
-## Assign and test
+Under **Advanced options**, clear **Let anyone use this bot**. In **Allowed Users**, enter your own registered number with `+` and country code, such as `+12025550123`. Omit spaces, parentheses and dashes. Leave **Home Channel** blank for a first test.
 
-[Save and assign the connector](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview), then send an iMessage from your allowed phone to the project's iMessage line. If it does not reply, double-check the `+countrycode` formatting in **Allowed Users** and confirm the Spectrum project is active.
+![Photon Project ID and Project Secret with the sender’s international number in Allowed Users](images/photon-spectrum-and-sender-number.webp)
 
-Done connecting a messaging app? Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).
+Click **Connect**, then [assign the saved connector to your assistant](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview). In Messages, start a new iMessage to the assigned line and send “Can you reply here?” If there is no reply, check that iMessage is sending from the registered phone number instead of an email address and that the number matches **Allowed Users**.
+
+Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).

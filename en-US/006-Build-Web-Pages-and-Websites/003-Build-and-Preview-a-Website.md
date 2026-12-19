@@ -14,6 +14,10 @@ When you want a standalone web page or site, ask your assistant to build it in a
 
 > Build a clean personal recipe page for Sunny Kitchen with a welcome banner, three favorite recipe cards, and a quick-tips section. Save it in my practice worktree and give me a temporary public preview link.
 
+If the assistant saved the page as `index.html`, open **Files** and look in the website folder in your worktree.
+
+![File browser with index.html outlined in the Name column](images/website-index-html-file.webp)
+
 2. Open the preview link in your regular browser to review the page or share it for quick feedback, and ask for copy, color, or layout tweaks until it looks right.
 
 ## Host a private site under your Home Page
@@ -32,8 +36,8 @@ Open the `/recipes/` link the assistant gives you in your regular browser to vie
 
 ## Debug layouts in the shared browser (optional)
 
-While building or adjusting a page, your assistant may run it on an internal port (such as `http://sandbox_env:8080/`) inside the [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) mostly to inspect and debug layouts. Users rarely need this view, though you can peek in anytime through **Browser** on your Home Page if you want to check progress.
+While building or adjusting a page, your assistant may run it on an internal port (for example, port `8080` in the screenshot) inside the [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) mostly to inspect and debug layouts. Users rarely need this view, though you can peek in anytime through **Browser** on your Home Page if you want to check progress.
 
-![Sample website previewed in the shared browser with local address highlighted](images/website-preview-browser.webp)
+![Agent Browser toolbar with the local preview address outlined](images/agent-browser-local-address.webp)
 
 If a temporary preview link or a private Home Page subroute is all you need, you can skip ahead to [Connect AI Models](../007-Connect-AI-Models/001-Connect-a-Model-with-an-API-Key.md?context=tutorial&mode=preview). To publish permanently at your own domain name, continue to the next lesson.

@@ -1,27 +1,25 @@
 # Connect Slack
 
-HighClaws provides a ready-to-paste Slack App Manifest so you can set up a Socket Mode Slack bot without configuring permissions by hand.
+You need permission to install apps in your Slack workspace. Keep Slack and HighClaws open in separate tabs. You’ll copy two different tokens from the same app.
 
-## Create the Slack app from the manifest
+## Create a Slack app for channel messages
 
-1. Open **Connect → Messaging Apps → Connect**, select **Slack**, and click the copy icon beside **Slack App Manifest**.
-2. Go to [Slack API Apps](https://api.slack.com/apps), click **Create New App → From an app manifest**, pick your Slack workspace, paste the manifest, and install the app to your workspace.
+The **Slack App Manifest** shown in HighClaws uses Slack’s older Assistant view. For a new app, use Slack’s **From scratch** option and choose **Agent** if Slack asks for a messaging experience.
 
-## Copy tokens and save the connector
+1. Open [Your Apps](https://api.slack.com/apps) and choose **Create New App → From scratch**. Name the bot, choose the workspace and click **Create App**.
+2. Go to **OAuth & Permissions → Scopes → Bot Token Scopes**. Add `chat:write` to reply, `app_mentions:read` for mentions, `channels:read`, `channels:history` and `users:read` for public channels and members. Add `groups:history` for private channels. For files, add `files:read` and `files:write`.
+3. Under **Socket Mode**, turn on **Enable Socket Mode**. Name the app-level token `bot-socket`, add `connections:write` and click **Generate**. Copy the `xapp-` token. If there’s no prompt, use **Basic Information → App-Level Tokens**.
+4. Under **Event Subscriptions**, turn on **Enable Events**. Under **Subscribe to bot events**, add `app_mention` and `message.channels`. Add `message.groups` for private channels. Click **Save Changes**.
+5. Open **Install App → Install to Workspace** and click **Allow**. Copy the **Bot User OAuth Token** starting with `xoxb-` from **OAuth & Permissions**. If Slack requests admin approval, wait for approval before continuing.
 
-Fill in the **Slack** connector form in HighClaws (expand **Advanced options** to restrict senders or set a default channel):
+## Match the tokens in HighClaws
 
-| Field | What to enter |
-|---|---|
-| **Bot Token** | **Bot User OAuth Token** (`xoxb-...`) from **OAuth & Permissions** in Slack. |
-| **App Token** | Generate an app-level token (`xapp-...`) with the `connections:write` scope under **Basic Information → App-Level Tokens**. |
-| **Let anyone use this bot** / **Allowed Users** | Uncheck to restrict senders, then enter comma-separated Slack member IDs (`U...` or `W...`, copied from a user's Slack profile menu). |
-| **Home Channel** / **Home Channel Name** | Optional Slack conversation ID (`C...`, `G...`, or `D...` from channel details) and friendly label for outbound messages. |
+Open **Connect → Messaging Apps → Connect → Slack**. Paste `xoxb-…` into **Bot Token** and `xapp-…` into **App Token**.
 
-![Slack connector form filled with sample values and Connect highlighted](images/slack-filled.webp)
+In Slack, open your profile and choose **⋮ → Copy member ID**. Under **Advanced options**, clear **Let anyone use this bot** and paste that `U…` or `W…` ID into **Allowed Users**. For scheduled posts, click the Slack channel name and copy its channel ID into **Home Channel**.
 
-## Test in a Slack channel
+![Slack connector with xoxb in Bot Token, xapp in App Token and a member ID in Allowed Users](images/slack-bot-app-tokens-and-member.webp)
 
-[Save and assign the connector](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview), invite the bot into a Slack channel (`/invite @your-bot`), and `@mention` it with a quick question. If there is no reply, verify Socket Mode is active, the app is installed in the workspace, the bot is in the channel, and your member ID is allowed.
+Click **Connect**, then [assign the saved connector to your assistant](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview). In Slack, invite the bot with `/invite @your-bot`, choosing its actual name. Mention it and ask “What is two plus two?” If it stays silent, check channel membership, Socket Mode and the channel event. Reinstall the Slack app after changing permissions or events.
 
-Done connecting a messaging app? Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).
+Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).

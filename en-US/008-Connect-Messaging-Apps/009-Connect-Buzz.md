@@ -1,23 +1,20 @@
 # Connect Buzz
 
-Connect your assistant to a Buzz community with a single invite link. HighClaws creates a dedicated Nostr identity and joins the community automatically when you save the connector.
+Ask a community administrator for a fresh Buzz invite for your assistant and access to a channel where you can test together. Saving the invite joins the community. Assigning the connector starts the assistant’s side of the conversation.
 
-## Paste a Buzz invite link and optional settings
+## Join with a dedicated identity
 
-Generate an invite link in your Buzz community, then open **Connect → Messaging Apps → Connect** and choose **Buzz** (expand **Advanced options** for custom keys, allowlists, or channel filters):
+1. Open **Connect → Messaging Apps → Connect → Buzz**. Paste the full HTTPS invitation into **Invite URL**. It should include `/invite/` followed by the invitation code.
+2. Expand **Advanced options**. Leave **Nostr Private Key** blank to create a new identity for the assistant. Only use an existing `nsec1…` key if it belongs to a dedicated bot.
+3. For private access, clear **Let anyone use this bot**. Paste your own public key (`npub…` or hexadecimal) into **Allowed Users**. Ask the community administrator for your public key if you cannot find it. Keep private keys out of this field.
+4. Leave **Watched Channels** empty to listen in all channels the bot has joined. To limit it, ask for channel IDs (UUIDs) and separate them with commas. **Home Channel** sets the destination for scheduled posts and defaults to the first explicitly listed channel.
 
-| Field | What to enter |
-|---|---|
-| **Invite URL** | Community invite link (looks like `https://example.communities.buzz.xyz/invite/...`). |
-| **Nostr Private Key** *(optional)* | Leave blank to generate a fresh Nostr identity automatically, or paste an existing `nsec1...` key dedicated to this assistant. |
-| **Let anyone use this bot** / **Allowed Users** | Uncheck to restrict senders using comma-separated `npub...` or hex public keys. |
-| **Watched Channels** *(optional)* | Comma-separated channel UUIDs (leave blank to watch every joined channel). |
-| **Home Channel** *(optional)* | Default channel UUID for outbound posts (defaults to the first watched channel when blank). |
+![Buzz Invite URL with a sample community invitation and Advanced options below](images/buzz-community-invite.webp)
 
-![Buzz connector form filled with a sample Invite URL and Connect highlighted](images/buzz-filled.webp)
+Review the Block Buzz terms linked in the form. Click **Connect**, then [assign the saved connector to your assistant](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview).
 
-## Assign and test
+## Check for a reply
 
-[Save and assign the connector](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview), then `@mention` the assistant inside a watched channel from an allowed account. If there is no reply, confirm the invite link has not expired and check any **Allowed Users** or **Watched Channels** filters.
+In a channel the bot has joined, type `@`, select the bot and ask “Can you see this channel?” An allowed sender can also send a direct message without a mention. If saving fails, check the invite with the administrator. If saving worked but the bot is silent, check **Linked Sandboxes**, the sender’s public key and the watched channel IDs.
 
-Next chapter: [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).
+Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).

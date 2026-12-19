@@ -6,7 +6,7 @@
 
 1. In **Sandbox**, open **Sandbox → ⋮ → Connect Computer → Safe Connect**.
 
-![Safe Connect in the Connect Computer submenu](images/safe-connect-menu.webp)
+![Connect Computer submenu with Safe Connect highlighted](images/connect-computer-safe-connect-menu.webp)
 
 2. Enter a device label (1–32 lowercase letters, digits, or hyphens, such as `my-laptop`) and click **Add**. Create a separate entry for each computer you connect. (If you skip creating one first, the `hc-gui` desktop app can also create a default entry from your computer's hostname.)
 
@@ -21,8 +21,6 @@
 
 Use the language selector at the bottom of the sign-in window if you want to switch `hc-gui` into another language.
 
-![Desktop client language picker highlighted](images/hc-gui-language.webp)
-
 ## Connect and verify the tunnel
 
 1. Find your sandbox and device in `hc-gui` and click **Connect** (use **Previous** / **Next** if you have many devices, or **Retry** if your network reconnected).
@@ -31,11 +29,11 @@ Use the language selector at the bottom of the sign-in window if you want to swi
 
 2. Once **Connecting...** changes to **Disconnect** (1), the tunnel is up. Keep `hc-gui` running (in the window or system tray) for as long as you want the tunnel active; **Log out** (2) clears your desktop session.
 
-![Connected desktop client with Disconnect (1) and Log out (2) highlighted](images/hc-gui-connected.webp)
+![Connected desktop client with Disconnect (1) and Log out (2) highlighted](images/hc-gui-disconnect-and-log-out.webp)
 
-3. In the console's **Safe Connect** dialog, check that the same device (1) shows a green status dot (2).
+3. In the console's **Safe Connect** dialog, check that the same device shows a green status dot.
 
-![Safe Connect dialog with the device name (1) and its green connected dot (2) highlighted](images/safe-connect-connected.webp)
+![Safe Connect dialog with the connected device and its green status dot highlighted](images/safe-connect-device-connected.webp)
 
 Once the tunnel is connected, you can let your assistant access local services on that computer:
 

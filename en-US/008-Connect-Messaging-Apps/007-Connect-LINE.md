@@ -1,26 +1,30 @@
 # Connect LINE
 
-Connect a LINE Official Account using the LINE Messaging API and a public HTTPS webhook pointing to your sandbox.
+LINE sends incoming messages to a public HTTPS address called a webhook. You’ll set up the account first, then get this address from your running sandbox.
 
-## Save your LINE channel credentials
+## Create the Messaging API channel
 
-Create a LINE Official Account with **Messaging API** enabled in the [LINE Developers Console](https://developers.line.biz/console/), then open **Connect → Messaging Apps → Connect** and choose **LINE** (expand **Advanced options** for allowlists or outbound delivery):
+1. Follow [LINE’s account setup guide](https://developers.line.biz/en/docs/messaging-api/getting-started/) to create a LINE Official Account or select one you manage in [LINE Official Account Manager](https://manager.line.biz/).
+2. In **Settings → Messaging API**, enable the Messaging API. Choose the provider that should own the channel carefully. LINE makes this choice permanent.
+3. Sign in to the [LINE Developers Console](https://developers.line.biz/console/) with the same account. Select that provider and open the newly created Messaging API channel.
+4. Under **Basic settings**, copy **Channel secret** and **Your user ID**. Under **Messaging API → Channel access token (long-lived)**, click **Issue** and copy the token.
 
-| Field | What to enter |
-|---|---|
-| **Channel Access Token** | Issue and copy from your channel's **Messaging API** tab. |
-| **Channel Secret** | Copy from **Basic settings** for the same channel. |
-| **Let anyone use this bot** / **Allowed Users** | Uncheck to restrict senders using comma-separated `U...` user IDs (your own ID appears at the bottom of **Basic settings**). |
-| **Home Channel** | Optional `U...` user ID for outbound delivery (that user must have added your Official Account). |
+## Save the credentials
 
-![LINE connector form filled with sample values and Connect highlighted](images/line-filled.webp)
+Open **Connect → Messaging Apps → Connect → LINE**. Paste the token into **Channel Access Token** and the secret into **Channel Secret**. Under **Advanced options**, clear **Let anyone use this bot** and enter your `U…` user ID in **Allowed Users**. Use the same ID for **Home Channel** if you want scheduled messages.
 
-## Publish the HTTPS webhook and test
+![LINE Channel Access Token, Channel Secret and Allowed Users with a sample LINE user ID](images/line-channel-credentials-and-user.webp)
 
-[Save and assign the connector](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview) first so your sandbox starts the local LINE webhook listener, then connect LINE to that listener:
+Click **Connect**, then [assign the saved connector to your assistant](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview).
 
-1. Ask your assistant on the Home Page to confirm the local port and path for the LINE webhook (by default, port `8646` at `/line/webhook`) and expose it over HTTPS: either with a temporary Cloudflare Quick Tunnel for testing, or a permanent Cloudflare Tunnel on your domain as shown in [Publish on your own domain](../006-Build-Web-Pages-and-Websites/004-Publish-on-Your-Own-Domain.md?context=tutorial&mode=preview).
-2. In the LINE Developers Console under **Messaging API → Webhook settings**, enter the full HTTPS webhook URL (for example `https://line.example.com/line/webhook`), turn on **Use webhook**, and click **Verify**.
-3. Turn off LINE's built-in auto-reply messages so you do not get duplicate answers, add your Official Account as a friend in LINE, and send a test message. ([LINE Messaging API docs](https://developers.line.biz/en/docs/messaging-api/getting-started/))
+## Give LINE the webhook address
 
-Done connecting a messaging app? Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).
+Ask the assigned assistant in HighClaws to help with the public address. For example:
+
+> Check whether my LINE webhook is listening on port 8646 at `/line/webhook`. Confirm the actual port and path, then create a temporary HTTPS tunnel to that listener only. Give me the full webhook URL and keep the tunnel running for my test.
+
+1. In **Messaging API → Webhook settings**, save the complete URL, for example `https://line.example.com/line/webhook`. Click **Verify** and turn on **Use webhook**. If verification fails, check the tunnel is running and the address includes the path exactly once.
+2. Turn off **Auto-reply messages** and **Greeting messages** in the Official Account settings. Scan the friend QR code on the **Messaging API** tab with LINE, add the account and send “Hello”.
+3. A temporary address stops working when its tunnel closes. For regular use, [publish on your own domain](../006-Build-Web-Pages-and-Websites/004-Publish-on-Your-Own-Domain.md?context=tutorial&mode=preview), update the webhook URL and verify again.
+
+Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).

@@ -22,10 +22,32 @@ Choose the mode that fits your files and operating system:
 
 ## Run an rsync transfer or rotate credentials
 
+Always use the copy buttons next to addresses, passwords, and **Example Command** so nothing gets cut off.
+
 ![Copy button beside the masked example command](images/file-sync-advanced.webp)
 
-Always use the copy buttons next to addresses, passwords, and **Example Command** so no characters are clipped:
+In **Advanced Mode**, copy the **Example Command**, paste it into your terminal, and press Enter. It saves your token for that terminal window and checks the connection by showing the worktree's name.
 
-- In **Advanced Mode**, the copied example command lists the remote worktree's contents first so you can verify connectivity safely.
-- To download that worktree into a local folder, add `-a` and a local destination path (for example `./practice-copy/`). Test with a single small file first and confirm it in the file browser before syncing a large directory.
-- Click **Rotate Token** (↻) anytime to issue a fresh password/token across both WebDAV and `rsync`, then update any mounted drives or scripts with the new credential.
+In the same window, try the commands below. Replace `<url>` with the address starting with `rsync://` in your **Example Command**, and keep each `/` as shown.
+
+**List the files in the worktree:**
+
+```bash
+rsync <url>/
+```
+
+**Download the whole worktree** into a `practice-copy` folder on your computer:
+
+```bash
+rsync -av <url>/ ./practice-copy/
+```
+
+**Upload one file** to the worktree:
+
+```bash
+rsync -av ./practice-copy/notes.md <url>/
+```
+
+Copying replaces files that have the same name, even newer ones, so try one small file first. For more commands, see the [official rsync documentation](https://rsync.samba.org/documentation.html).
+
+Click **Rotate Token** (↻) anytime to get a new password for both WebDAV and `rsync`. The old one stops working, so update any connected drives or scripts.

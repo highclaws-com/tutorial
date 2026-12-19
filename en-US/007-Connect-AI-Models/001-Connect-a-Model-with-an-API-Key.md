@@ -13,7 +13,7 @@ If you already have an API key from a model provider, save it in **Connect → A
 
 1. Open **Connect → AI Models → Connect** and choose your provider.
 
-![OpenRouter highlighted in the model provider list](images/model-provider-list.webp)
+![Provider menu with OpenRouter outlined at the top](images/provider-picker-openrouter.webp)
 
 2. Paste your provider key into **API Token** first, then open **Default Model ID** to pick from the models available to your key (or type the exact model ID manually).
 
@@ -31,14 +31,14 @@ If you already have an API key from a model provider, save it in **Connect → A
 
 Click **Test Connection** to verify both the key and the model ID before saving.
 
-![OpenRouter form filled with sample values and Test Connection highlighted](images/api-token-filled.webp)
+![OpenRouter form with a sample API Token, Default Model ID and Test Connection outlined](images/openrouter-test-connection.webp)
 
 If the test fails, the dialog displays the provider's exact error message:
 
 - **`HTTP 401` (unauthorized)**: The API key is mistyped, incomplete, or revoked.
 - **Model not found / permission error**: Double-check the model's exact prefix and casing, and confirm your key has access to that model.
 
-![Connection test error message highlighted in the dialog](images/api-token-test-failed.webp)
+![OpenRouter form with the HTTP 401 invalid API key message outlined](images/openrouter-invalid-key-error.webp)
 
 Once the test succeeds, the button changes to **Connect**. Click **Connect** to save the connection.
 
@@ -46,19 +46,19 @@ Once the test succeeds, the button changes to **Connect**. Click **Connect** to 
 
 1. In **Sandbox**, open **Sandbox → ⋮ → Configure AI Assistants** (or click the **AI Assistant** row directly when expanded).
 
-![Configure AI Assistants highlighted in the sandbox menu](images/configure-menu.webp)
+![Sandbox menu with Configure AI Assistants outlined](images/sandbox-configure-ai-assistants.webp)
 
-2. Open the model dropdown beside the assistant's name and pick your saved connection (use the search box to filter). The box badge shows how many sandboxes currently use each connection, and a gift icon marks plan-included models.
+2. Open the model dropdown below the assistant's name and pick your saved connection (use the search box to filter). The box badge shows how many sandboxes currently use each connection, and a gift icon marks plan-included models.
 
-![Model picker showing saved connections](images/model-options.webp)
+![Model picker with Travel-model and its sandbox usage count outlined](images/assistant-model-picker-travel.webp)
 
 3. In the model ID field below it, keep the connection's default model ID or enter another ID that connection supports, then click **Confirm**. (If you see **No AI models connected yet**, click **Go to Model settings** to open **Connect → AI Models**, add one, and return here.)
 
-![Configure AI Assistants dialog with Confirm highlighted](images/model-confirm.webp)
+![Configure AI Assistants dialog with Travel-model selected and Confirm outlined](images/assistant-model-confirm-selection.webp)
 
 4. A short **AI assistants configured successfully** message confirms the change. Expand the sandbox: the chosen model's icon now appears on the **AI Assistant** row (hover over it to check which assistant uses which model). Open your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) and send a quick message to confirm it replies.
 
-![Model icon on the AI Assistant row after configuring](images/model-applied.webp)
+![AI Assistant row with the OpenRouter icon outlined](images/assistant-openrouter-icon.webp)
 
 ## Manage saved model connections
 
@@ -67,8 +67,17 @@ Open **Connect → AI Models** (via the top-left console menu) to manage your sa
 - **Rename**: Click a connection's name, edit it, and press Enter.
 - **Delete**: Open the connection's ⋮ menu and choose **Delete**. You can delete a connection even while it is in use, and any sandboxes listed under **Linked Sandboxes** can still keep using it. To stop them from using it, note the affected sandboxes under **Linked Sandboxes**, open **Sandbox → ⋮ → Configure AI Assistants** for each one, clear the model (×), and click **Confirm**.
 - **Check usage**: Open **Account** to view plan model quota and token usage.
-- **Disconnect all in a sandbox**: **AI Assistant → ⋮ → Disconnect All** removes model assignments from every assistant in that sandbox.
 
-![Linked Sandboxes shows where the model connection is in use](images/saved-models.webp)
+![AI Models list with Travel outlined under Linked Sandboxes for Travel-model](images/model-linked-sandbox-travel.webp)
+
+## Disconnect all models in a sandbox
+
+Expand the sandbox and choose **AI Assistant → ⋮ → Disconnect All**.
+
+![AI Assistant menu with Disconnect All outlined](images/assistant-disconnect-all-menu.webp)
+
+Click **Confirm** to remove model assignments from every assistant in this sandbox, or **Cancel** to keep them.
+
+![Disconnect All dialog with Confirm outlined beside Cancel](images/disconnect-all-confirmation.webp)
 
 Done connecting a model? Continue to [Connect Messaging Apps](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview).

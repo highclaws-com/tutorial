@@ -6,17 +6,17 @@ So far you have chatted beside tutorial files using **Send to AI**. For everyday
 
 1. Open **Sandbox** in the console and click the **Sandbox home page** icon on your sandbox row.
 
-![Sandbox row with the Sandbox home page button highlighted](images/open-home-page.webp)
+![Sandbox row with the Sandbox home page icon highlighted](images/sandbox-home-page-icon.webp)
 
 2. If the welcome card appears, click **Let's go** to dismiss it (check **Don't show this again** to skip it next time).
 
-![Welcome card on the Home Page with Let's go highlighted](images/home-welcome.webp)
+![Welcome card on the Home Page with Let's go highlighted](images/home-welcome-lets-go.webp)
 
-3. Type a short request in the message box at the bottom (1) and click **Send** (2):
+3. Type a short request in the message box at the bottom and click **Send**:
 
 > I am going on a weekend road trip. Give me a three-item packing checklist for the essentials.
 
-![Home Page composer with the message box (1) and Send button (2) highlighted](images/home-chat.webp)
+![Home Page with the message box and Send button highlighted](images/home-message-box-and-send.webp)
 
 4. Send a quick follow-up in the same chat:
 
@@ -26,7 +26,7 @@ Click **Stop** at any time to interrupt a running reply.
 
 ## Find and organize conversations
 
-![Completed Home Page reply with New chat highlighted](images/home-reply.webp)
+![Completed Home Page reply with New chat highlighted](images/home-new-chat-button.webp)
 
 | Control | What it does |
 |---|---|

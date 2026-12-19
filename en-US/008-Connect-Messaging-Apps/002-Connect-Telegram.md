@@ -1,27 +1,23 @@
 # Connect Telegram
 
-Create a bot in BotFather, then connect it to the assistant you want to message in Telegram.
+## Create your bot in Telegram
 
-## Create a bot and get your numeric Telegram ID
+1. Open [@BotFather](https://t.me/BotFather), tap **Start** and send `/newbot`.
+2. Give the bot a display name and an available username ending in `bot`. Keep the link to your new bot and copy the HTTP API token privately.
+3. For a personal bot, message [@userinfobot](https://t.me/userinfobot) and copy your numeric user ID. Never send it your bot token.
 
-1. Open [@BotFather](https://t.me/BotFather) in Telegram, send `/newbot`, choose a display name and a unique username ending in `bot`, and copy the HTTP API token from the confirmation message.
-2. To restrict access to yourself, get your **numeric** Telegram user ID (for example by messaging [@userinfobot](https://t.me/userinfobot)). Always use digits: `123456789` works, while `@username` handles are rejected.
+## Connect your account
 
-## Save and assign the Telegram connector
+Open **Connect → Messaging Apps → Connect → Telegram**. Paste the full **Bot Token**, including the digits before the colon. Under **Advanced options**, clear **Let anyone use this bot** and enter your user ID in **Allowed Users**. Use digits only. The number at the start of the token identifies the bot.
 
-Open **Connect → Messaging Apps → Connect** and choose **Telegram** (expand **Advanced options** to restrict senders or set a default destination):
+For one allowed user, HighClaws uses that ID as **Home Channel** if left blank. If you allow several people, enter one numeric user ID here for scheduled messages. **Home Channel Name** is an optional label.
 
-| Field | What to enter |
-|---|---|
-| **Bot Token** | Token from BotFather (looks like `123456789:...`). |
-| **Let anyone use this bot** / **Allowed Users** | Uncheck **Let anyone use this bot** and enter comma-separated numeric user IDs to limit who can message the assistant. |
-| **Home Channel** | Optional numeric chat/user ID for scheduled messages (in a 1-on-1 chat, your user ID is also the chat ID; set explicitly when multiple users are allowed). |
-| **Home Channel Name** | Optional display label for that destination. |
+![Telegram Bot Token and one numeric Allowed Users ID with Let anyone use this bot cleared](images/telegram-private-user.webp)
 
-![Telegram connector form filled with sample values and Connect highlighted](images/telegram-filled.webp)
+Click **Connect**, then [assign the saved connector to your assistant](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview). Open the new bot’s link, tap **Start** and send “What day is it?”
 
-## Test in Telegram
+## Use the bot in a group
 
-[Save and assign the connector](001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview), open your new bot in Telegram, tap **Start**, and send a short message. To use it in a group, invite the bot and `@mention` it (or reply to one of its messages). If it does not respond in a group, check group membership, BotFather privacy settings, and **Allowed Users**.
+Invite the bot and reply directly to one of its messages. If it misses ordinary `@mentions`, open **@BotFather**, send `/mybots`, select your bot and choose **Bot Settings → Group Privacy → Turn off**. This lets the bot see all group messages. Remove it from the group and add it again for the setting to take effect. Mention the bot from an allowed account.
 
-Done connecting a messaging app? Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).
+Continue to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview).

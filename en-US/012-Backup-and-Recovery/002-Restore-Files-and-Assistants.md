@@ -4,49 +4,49 @@ Whether you need to recover a single accidentally edited note or move your entir
 
 ## Recover a single file
 
-To grab one file without replacing your sandbox, open **View backed-up worktrees** (from **File Backup** or an archived record under **All Records**), open the backed-up worktree (1), download the file from the read-only backup browser, and upload it back into your live worktree.
+To grab one file without replacing your sandbox, open **View backed-up worktrees** (from **File Backup** or an archived record under **All Records**), open the backed-up worktree, download the file from the read-only backup browser, and upload it back into your live worktree.
 
-![Read-only backup file browser with the backed-up worktree (1) highlighted](images/backed-up-worktrees.webp)
+![Read-only backup file browser with the backed-up worktree folder highlighted](images/read-only-backup-browser.webp)
 
 ## Archive a complete backup when deleting a sandbox
 
 1. Open **Sandbox → ⋮ → Back Up and Delete** and leave **Keep backup** checked.
 2. On **AI Assistant**, **Browser Logins**, and **Database** (shown only when the sandbox has a database), click **New Backup**, wait for the new snapshot to appear at the top of **Latest Backup Snapshots**, and click **Next**.
-3. On **File Backup**, click **New Backup** and wait until the timestamp shows **finished**. (**Confirm** stays disabled until **File Backup** is newer than the snapshots you just took.) Verify your files in **View backed-up worktrees** (1), then click **Confirm** (2).
+3. On **File Backup**, click **New Backup** and wait until the timestamp shows **finished**. (**Confirm** stays disabled until **File Backup** is newer than the snapshots you just took.) Verify your files in **View backed-up worktrees**, then click **Confirm**.
 
-![File Backup step with View backed-up worktrees (1) and Confirm (2) highlighted](images/delete-step-confirm.webp)
+![Finished File Backup step with View backed-up worktrees and Confirm highlighted](images/file-backup-ready-to-confirm.webp)
 
-4. Once deletion finishes, turn on **All Records** (1) at the top of **Sandbox** and expand the deleted entry to see its retained **File Backup** (2) marked **Backed Up**.
+4. Once deletion finishes, turn on **All Records** (1) at the top of **Sandbox** and expand the deleted entry to see its retained **File Backup** marked **Backed Up** (2).
 
-![All Records (1) enabled showing the retained File Backup (2) marked Backed Up](images/all-records-backup.webp)
+![All Records (1) turned on and the retained File Backup marked Backed Up (2)](images/all-records-file-backup-status.webp)
 
 ## Create a new sandbox from a retained backup
 
 1. On **Sandbox**, click **Create**, open **Use Backup Storage** (1), and pick your archived sandbox backup (use the clear icon if you decide to start blank instead).
 
-![Use Backup Storage dropdown (1) with the retained backup highlighted](images/restore-pick-backup.webp)
+![Create Sandbox dialog with the open Use Backup Storage dropdown (1) listing the retained backup](images/restore-select-backup-storage.webp)
 
-2. Enter a **Name** (1) and choose **Compute units** with enough storage for your archived files plus working room. **Initial AI Model** (2) disables automatically when restoring **AI Assistant** profiles. With your archive selected in **Use Backup Storage** (3), keep the snapshots you want restored checked under **Backups to restore at startup** (4), then click **Create** (5).
+2. Enter a **Name** (1) and choose **Compute units** with enough storage for your archived files plus working room. With your archive selected in **Use Backup Storage**, keep the snapshots you want restored checked under **Backups to restore at startup**. **Initial AI Model** turns off automatically when you restore **AI Assistant** profiles. Then click **Create** (2).
 
-![Create Sandbox dialog with Name (1), Initial AI Model (2), Use Backup Storage (3), Backups to restore at startup (4), and Create (5) highlighted](images/restore-create-dialog.webp)
+![Create Sandbox dialog with a backup selected and Name (1) and Create (2) highlighted](images/restore-sandbox-name-and-create.webp)
 
-3. While the new sandbox (1) shows **Provisioning** (2), its **File Backup** archive (3) changes to **Claimed** (4) so another sandbox cannot overwrite it. Wait for **Ready**.
+3. While the new sandbox shows **Creating** (1) and then **Installing**, its **File Backup** archive changes to **Claimed** (2) so another sandbox cannot overwrite it. Wait for **Ready**.
 
-![New sandbox row (1) with Provisioning status (2) and the File Backup record (3) with Claimed status (4) highlighted](images/restore-provisioning.webp)
+![New sandbox with Creating status (1) and the File Backup record with Claimed status (2) highlighted](images/restore-creating-and-claimed-status.webp)
 
 ## Verify your restored workspace and reconnect credentials
 
-1. Expand the **Ready** sandbox to confirm your worktrees and databases returned (such as the `practice` worktree (1) and `reading-list` with its `books` table).
+1. Expand the **Ready** sandbox to confirm your worktrees and databases returned (such as the `practice` worktree (1) and the `reading-list` database (2) with its `books` table).
 
-![Restored sandbox with the practice worktree (1) highlighted](images/restored-sandbox.webp)
+![Expanded Ready sandbox with the restored practice worktree (1) and reading-list database (2) highlighted](images/restored-worktree-and-database.webp)
 
-2. Reconnect your assistants' models. Restored assistants keep their names, personas, memories, skills, scheduled tasks, and chat history, but external credentials are detached for safety. Open **Sandbox → ⋮ → Configure AI Assistants**, pick an AI model in each assistant's **Select Model** box (1), and click **Confirm** (your saved connections remain ready in **Connect**).
+2. Reconnect your assistants' models. Restored assistants keep their names, personas, memories, skills, scheduled tasks, and chat history, but external credentials are detached for safety. Open **Sandbox → ⋮ → Configure AI Assistants**, pick an AI model in each assistant's **Select Model** box, and click **Confirm** (your saved connections remain ready in **Connect**).
+
+![Configure AI Assistants with both restored assistants' Select Model boxes highlighted](images/restored-assistants-select-model.webp)
+
 3. Reassign any [messaging apps](../008-Connect-Messaging-Apps/001-Save-and-Assign-a-Messaging-App.md?context=tutorial&mode=preview) and [password vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview) you used before.
+4. Open your new sandbox's [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) to see your earlier conversations under **Recent** in the sidebar, send a quick test message, and check **Scheduled Tasks → View & Manage** before relying on recurring jobs.
 
-![Configure AI Assistants with a restored assistant's Select Model box (1) highlighted](images/restored-assistants-need-model.webp)
-
-4. Open your new sandbox's [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) to see your earlier conversations under **Recent** (1) in the sidebar, send a quick test message, and check **Scheduled Tasks → View & Manage** before relying on recurring jobs.
-
-![Home Page sidebar with restored conversations under Recent (1) highlighted](images/restored-home-chats.webp)
+![Home Page sidebar with the restored conversations under Recent highlighted](images/restored-recent-chats-sidebar.webp)
 
 Once you have verified everything came back cleanly, you can remove any old unused backup archives under **All Records** via their ⋮ → **Delete** menu.

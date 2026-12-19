@@ -4,7 +4,7 @@ Start with a quick hello to confirm your assistant is online and replying. Click
 
 If the chat asks you to configure a model first, open **Sandbox → ⋮ → Configure AI Assistants**, pick an included model (marked with a gift icon), click **Confirm**, and return here—or see [Connect AI Models](../007-Connect-AI-Models/001-Connect-a-Model-with-an-API-Key.md?context=tutorial&mode=preview) to connect your own provider.
 
-![Send to AI highlighted in the tutorial Markdown viewer](images/send-to-ai.webp)
+![Send to AI highlighted in the tutorial Markdown viewer](images/lesson-send-to-ai.webp)
 
 Use the **Previous file** and **Next file** arrows in the top-left corner of this viewer to move between lessons in a chapter.
 
@@ -18,13 +18,13 @@ Lessons open in **Preview** by default. If you want to share a bit about yoursel
 
 Click **Save** when you finish editing, then click **Send to AI**. While a file has unsaved changes, **Save** appears in place of **Send to AI**.
 
-![Tutorial lesson in Split view with Split highlighted](images/markdown-split.webp)
+![Tutorial lesson in Split view with Split highlighted](images/lesson-split-view.webp)
 
 ## Continue the conversation
 
-After you click **Send to AI**, the chat drawer opens on the right with your assistant's reply (to reopen it later, click **Sessions** in the file browser toolbar). Open the drawer's ⋮ menu to start a **New session** (1) or switch between recent conversations, then type a follow-up and click **Send** (2) (use Shift+Enter for a new line, or click **Interrupt** to stop a reply while it is streaming).
+After you click **Send to AI**, the chat drawer opens on the right with your assistant's reply (to reopen it later, click **Sessions** in the file browser toolbar). Open the drawer's ⋮ menu to start a **New session** or switch between recent conversations, then type a follow-up and click **Send** (use Shift+Enter for a new line, or click **Interrupt** to stop a reply while it is streaming).
 
-![Tutorial chat drawer with New session (1) and Send (2) highlighted](images/chat-sessions-menu.webp)
+![Tutorial chat drawer with New session and Send highlighted](images/chat-drawer-new-session-and-send.webp)
 
 ## Help improve this tutorial
 

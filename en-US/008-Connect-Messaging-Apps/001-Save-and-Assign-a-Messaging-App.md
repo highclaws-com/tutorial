@@ -1,10 +1,10 @@
 # Save and assign a messaging app
 
-Connecting a messaging app lets you chat with your assistant from your phone or team workspace. Every messaging integration follows the same two-step pattern: **save** the connector under **Connect**, then **assign** it to an assistant in **Sandbox**.
+A connector saves the details HighClaws needs to reach your bot. You choose which assistant answers it in **Sandbox**. Have a **Ready** sandbox with a working assistant before you test.
 
-## Choose a messaging app guide
+## Choose a messaging app
 
-After reviewing the two-step workflow below, jump straight to the app you want to set up:
+Open the guide for your app in a second tab. It walks you through getting the details you need and sending your first message.
 
 - [Connect Telegram](002-Connect-Telegram.md?context=tutorial&mode=preview)
 - [Connect Discord](003-Connect-Discord.md?context=tutorial&mode=preview)
@@ -16,34 +16,28 @@ After reviewing the two-step workflow below, jump straight to the app you want t
 - [Connect Buzz](009-Connect-Buzz.md?context=tutorial&mode=preview)
 - Or skip ahead to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview)
 
-## Save a messaging connector
+## Save the connector
 
-Open **Connect → Messaging Apps → Connect**, pick your provider, fill in its credentials, and click **Connect**. Your saved entry appears in **Messaging Apps** with only the start and end of its **Token** visible. Click the connector's name to give it a clear label you will recognize later.
+1. Open **Connect → Messaging Apps** and click **Connect** beside **Refresh**.
+2. Choose **Provider** and follow your app’s guide. Keep tokens and secrets private. The form can show them as you type.
+3. Where available, expand **Advanced options**. **Let anyone use this bot** starts checked. For a private bot, clear it and enter your own ID in **Allowed Users**. Separate multiple IDs with commas and no spaces. **Home Channel** sets a destination for scheduled messages. It does not control access.
+4. Click **Connect**. For Weixin, finish the phone confirmation. When the new row appears, click its name, type a label such as `Travel-bot`, and press **Enter**.
 
-![Messaging Apps tab with Connect highlighted](images/open-messaging-apps.webp)
+![Messaging Apps showing Travel-bot with a redacted token and an empty Linked Sandboxes column](images/telegram-saved-before-assignment.webp)
 
 ## Assign the connector to an assistant
 
-1. Open **Sandbox → ⋮ → Connect Messaging App**.
+1. In **Sandbox**, open **⋮** on the row for the sandbox you want and choose **Connect Messaging App**.
+2. Under your assistant’s name, open **Select Connector** and check the saved name. Keep any other apps you want that assistant to use selected. Close the list and click **Confirm**.
 
-![Sandbox menu with Connect Messaging App highlighted](images/assign-menu.webp)
+![Connect Messaging App with Travel-bot selected under Travel assistant and Confirm below](images/assistant-with-telegram-selected.webp)
 
-2. Under the assistant that should receive messages, pick your saved connector in **Select Connector** (1) and click **Confirm** (2).
+Return to **Connect → Messaging Apps → Refresh**. Look for the sandbox name under **Linked Sandboxes**. To check which assistant has the bot, reopen **Connect Messaging App** in that sandbox. Send the test message in your app’s guide to check that the bot can reply.
 
-![Connect Messaging App dialog with the connector selector (1) and Confirm (2) highlighted](images/assign-connector.webp)
+## Move or remove a bot
 
-One assistant can use multiple messaging apps at once, while each bot credential can belong to one active assistant at a time (to move a bot to another assistant in the same sandbox, remove it from the first and add it to the second before clicking **Confirm**).
+An assistant can use different apps together, such as Telegram and Slack. Choose one bot per app for each assistant. Within your account, a bot can belong to only one assistant at a time, even across sandboxes.
 
-Once applied, **Linked Sandboxes** in **Connect → Messaging Apps** shows which sandbox uses that connector.
-
-![Messaging Apps list showing Linked Sandboxes highlighted](images/linked-sandboxes.webp)
-
-## Test, rename, or remove connectors
-
-Send a short hello to your bot in that app and check for a reply:
-
-- If the bot stays silent, verify its platform permissions, channel membership, and any **Allowed Users** / **Allowed Channels** restrictions.
-- **Home Channel** sets an optional default destination for outbound messages (such as scheduled task reports); it does not restrict who can message the bot.
-- To delete a connector, unassign it in **Sandbox → ⋮ → Connect Messaging App** first, then open its ⋮ menu in **Connect → Messaging Apps** and choose **Delete**.
-
-![Editable connector name in the Messaging Apps list](images/saved-connector.webp)
+- **Same sandbox** — In **Connect Messaging App**, uncheck the bot under the old assistant, select it under the new one, then click **Confirm** once.
+- **Different sandbox** — Uncheck the bot in the original sandbox and click **Confirm** before assigning it in the destination sandbox.
+- **Remove** — Uncheck the bot and click **Confirm** to disconnect it. To also erase the saved entry, open **Connect → Messaging Apps**, find its row and choose **⋮ → Delete → Confirm**. Renaming changes only the label. To replace credentials or access settings, disconnect and delete the old entry, then save and assign the replacement.

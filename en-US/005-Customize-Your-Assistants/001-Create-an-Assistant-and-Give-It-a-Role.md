@@ -5,9 +5,9 @@ You can run multiple assistants inside the same sandbox (for example, a general 
 ## Add a specialist assistant
 
 1. Open **Sandbox → ⋮ → Configure AI Assistants** and click the **+** card (**Add AI Assistant**).
-2. Enter a name using letters, digits, hyphens, or underscores (such as `Travel_Buddy`), pick a model connection (and override its model ID if needed), and click **Confirm** (2).
+2. Enter a name using letters, digits, hyphens, or underscores (such as `Travel_Buddy`), pick a model connection (and override its model ID if needed), and click **Confirm**.
 
-![Assistant cards with a model selected and Confirm (2) highlighted](images/add-assistant.webp)
+![Assistant cards with models selected and Confirm highlighted](images/configure-travel-buddy-and-confirm.webp)
 
 Use the left and right carousel arrows when you have several assistants, or click the remove icon on a custom assistant's card to delete it.
 
@@ -17,15 +17,15 @@ A persona prompt defines an assistant's role, tone, and default habits across ev
 
 1. Expand your sandbox, open **AI Assistant → ⋮ → Persona Prompt**, and pick your assistant.
 
-![AI Assistant row menu with Persona Prompt highlighted](images/persona-menu.webp)
+![AI Assistant row menu with Persona Prompt highlighted](images/assistant-menu-persona-prompt.webp)
 
-2. Write your instructions in the prompt box (1) (up to 800 words):
+2. Write your instructions in the prompt box (up to 800 words):
 
 > You help me plan trips and everyday outings. Suggest simple, practical options with estimated travel times, and mention anything I should book ahead.
 
-3. Keep **Save as preset** checked to save this prompt, so next time you can pick it from **Persona Presets** and apply it to other assistants. Then click **Confirm** (2).
+3. Keep **Save as preset** checked to save this prompt, so next time you can pick it from **Persona Presets** and apply it to other assistants. Then click **Confirm**.
 
-![Persona Prompt editor with the instructions box (1) and Confirm (2) highlighted](images/persona-editor.webp)
+![Persona Prompt editor for Travel_Buddy with the instructions box and Confirm highlighted](images/persona-prompt-for-travel-buddy.webp)
 
 ## Try your new assistant
 

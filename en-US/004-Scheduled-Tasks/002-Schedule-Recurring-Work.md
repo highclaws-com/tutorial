@@ -4,9 +4,9 @@ Once you have tried a [one-time task](001-Run-a-Task-Once.md?context=tutorial&mo
 
 ## Set your sandbox timezone first
 
-Open **Sandbox → ⋮ → Scheduled Tasks → Set Timezone**, pick your city or region in **Select your timezone** (1), and click **Confirm** (2). Both scheduled tasks and the shared browser use this clock.
+Open **Sandbox → ⋮ → Scheduled Tasks → Set Timezone**, pick your city or region under **Timezone**, and click **Confirm**. Both scheduled tasks and the shared browser use this clock.
 
-![Set Timezone dialog with the timezone selector (1) and Confirm (2) highlighted](images/timezone.webp)
+![Set Timezone dialog with the timezone selector and Confirm highlighted](images/set-timezone-select-and-confirm.webp)
 
 ## Create a repeating schedule
 
@@ -14,9 +14,9 @@ Tell your assistant the task name, how often to run it, and everything it needs 
 
 > Every Saturday at 9:00 a.m., run a task called Weekend ideas that suggests three weekend activities or recipes. Keep the result in Scheduled Tasks.
 
-Wait until the assistant replies confirming that the task is scheduled, then open **Sandbox → ⋮ → Scheduled Tasks → View & Manage** to verify it. Recurring tasks show the next run time and repeat schedule (1) (such as **At 09:00, only on Saturday**) and stay in the **Scheduled** state (2) between runs.
+Wait until the assistant replies confirming that the task is scheduled, then open **Sandbox → ⋮ → Scheduled Tasks → View & Manage** to verify it. Recurring tasks show the next run time and repeat schedule (such as **At 09:00, only on Saturday**) and stay in the **Scheduled** state between runs.
 
-![Recurring task row showing the next run time and schedule (1) and Scheduled state (2) highlighted](images/recurring-schedule.webp)
+![Weekend ideas row with its next run time, repeat schedule, and Scheduled state highlighted](images/weekend-ideas-next-run-and-state.webp)
 
 ## Deliver results automatically with a messaging app
 

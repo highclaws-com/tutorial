@@ -2,26 +2,26 @@
 
 Opening a file in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?context=tutorial&mode=preview) loads format-specific controls inside the viewer. The dark top bar acts on the **file**, while controls inside the canvas act on the **document or media** itself.
 
-![File viewer top bar with navigation (1) and file actions (2) highlighted](images/file-preview.webp)
+![File viewer top bar with the file navigation arrows and file actions highlighted](images/viewer-navigation-and-file-actions.webp)
 
-- **(1) Top-left**: **Previous file** and **Next file** step through files in the current folder.
-- **(2) Top-right (left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
+- **Top-left**: **Previous file** and **Next file** step through files in the current folder.
+- **Top-right (left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
 
 ## Read PDFs and inspect images
 
-Open a multi-page PDF to step through pages with **Previous page** and **Next page** (1), or toggle between **Single page** and **Two pages** (2) spread view.
+Open a multi-page PDF to step through pages with **Previous page** and **Next page**, or toggle between **Single page** and **Two pages** spread view.
 
-![PDF viewer with page navigation (1) and Two pages view (2) highlighted](images/pdf-viewer.webp)
+![PDF viewer with the page controls and the Single page and Two pages toggle highlighted](images/pdf-page-controls-and-two-pages.webp)
 
 Open an image and zoom with **−**, **+**, or your mouse wheel. Drag to pan around details, then click **Reset** to fit the image back in view.
 
-![Image viewer with zoom controls and Reset highlighted](images/image-viewer.webp)
+![Image viewer with zoom controls and Reset highlighted](images/image-zoom-controls.webp)
 
 ## Play audio and video
 
-In the audio player, drag the timeline (1) to scrub through the track, or use the playback controls (2) to click **Play** / **Pause** and jump **15 seconds back** or **30 seconds forward**.
+In the audio player, drag the timeline to scrub through the track, or use the playback controls to click **Play** / **Pause** and jump **15 seconds back** or **30 seconds forward**.
 
-![Audio player with timeline (1) and playback and skip controls (2) highlighted](images/audio-viewer.webp)
+![Audio player with the timeline and the playback and skip controls highlighted](images/audio-timeline-and-playback-controls.webp)
 
 In the video player, double-click (or double-tap) the left or right side of the picture to skip 15 seconds in either direction. Videos loop automatically at the end. Along the right side of the player bar:
 
@@ -30,15 +30,15 @@ In the video player, double-click (or double-tap) the left or right side of the 
 - **Picture-in-picture** pops the video into a floating corner window while you browse other files.
 - **Web fullscreen** and **Fullscreen** expand playback to the browser tab or your whole screen (Safari on Apple devices also shows **AirPlay**).
 
-![Video player toolbar with Settings and playback view controls highlighted](images/video-viewer.webp)
+![Video player with the Capture frame, Settings, and view controls highlighted](images/video-player-controls.webp)
 
-![Video Settings menu with Play Speed and Subtitle Offset highlighted](images/video-settings.webp)
+![Video Settings menu with Play Speed and Subtitle Offset highlighted](images/video-settings-speed-and-subtitle-offset.webp)
 
 ## Preview Markdown and math formulas
 
-Markdown (`.md`) files open in **Preview**. Use the toggle in the top-right corner (1) to switch to **Edit** for the source text, or **Split** to see the source and preview side by side (click **Save** after editing).
+Markdown (`.md`) files open in **Preview**. Use the toggle in the top-right corner to switch to **Edit** for the source text, or **Split** to see the source and preview side by side (click **Save** after editing).
 
-The preview also renders LaTeX math (2). Wrap inline math in single dollar signs (`$...$`) and put block equations between double dollar signs (`$$`). The standard `\(...\)` and `\[...\]` delimiters work too. Paste this into a `.md` file to try it:
+The preview also renders LaTeX math. Wrap inline math in single dollar signs (`$...$`) and put block equations between double dollar signs (`$$`). The standard `\(...\)` and `\[...\]` delimiters work too. Paste this into a `.md` file to try it:
 
 ```markdown
 ## Road trip fuel
@@ -51,7 +51,7 @@ $$
 $$
 ```
 
-![Markdown viewer in Split view with the Preview, Edit, and Split toggle (1) and the rendered inline and block math (2) highlighted](images/markdown-latex-split.webp)
+![Markdown viewer in Split view with rendered math and the Preview, Edit, and Split toggle highlighted](images/markdown-view-toggle-and-math.webp)
 
 ## Edit documents and design files
 
