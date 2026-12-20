@@ -67,7 +67,7 @@ Open **Connect → AI Models** (via the top-left console menu) to manage your sa
 
 **Rename**: Click a connection's name, edit it, and press Enter.
 
-**Delete**: Open the connection's ⋮ menu and choose **Delete**. You can delete a connection even while it is in use, and any sandboxes listed under **Linked Sandboxes** can still keep using it. To stop them from using it, note the affected sandboxes under **Linked Sandboxes**, open **Sandbox → ⋮ → Configure AI Assistants** for each one, clear the model (×), and click **Confirm**.
+**Delete**: You can delete a connection even while it is in use, and any sandboxes listed under **Linked Sandboxes** can still keep using it. If you want them to stop using it, note the affected sandboxes under **Linked Sandboxes** before deleting. Then open the connection's ⋮ menu and choose **Delete**; afterward, open **Sandbox → ⋮ → Configure AI Assistants** for each affected sandbox, clear the model (×), and click **Confirm**.
 
 **Check usage**: Open **Account** to view plan model quota and token usage.
 

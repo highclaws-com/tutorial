@@ -14,8 +14,10 @@ Open **Account** from the top-left console menu (**☰**) to check your overall 
 
 ![Model usage quota and Add Model Credits on the Account page](images/account-plan.webp)
 
-**Inspect token breakdown by model**: Click **Details** on **Plan model usage quota** (once usage is recorded) to see **Input tokens**, **Output tokens**, **Cache read**, and **Cache write** per model. Hover over the book icon for **Max context** or over the price tag for per-million-token rates.
-  ![Plan model usage quota and Details showing token breakdown by model](images/model-token-breakdown.webp)
+**Inspect token breakdown by model**: Click **Details** on **Plan model usage quota** (once usage is recorded) to see **Input tokens**, **Output tokens**, **Cache read**, and **Cache write** per model. Each model also shows its **Max context** (book icon) and its price per million tokens.
+
+![Plan model usage quota and Details showing token breakdown by model](images/model-token-breakdown.webp)
+
 **Top up model quota**: Click **Add Model Credits**, pick an amount, review the quote, and click **Checkout**. Added credits apply to the current billing period. Click **Refresh** on **Account** after checkout to see your updated balance.
 
 ![Checkout below the model credit quote](images/model-credits.webp)

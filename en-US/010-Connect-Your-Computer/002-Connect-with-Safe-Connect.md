@@ -27,7 +27,7 @@ Use the language selector at the bottom of the sign-in window if you want to swi
 
 ![Desktop client device row with Connect highlighted](images/hc-gui-connect.webp)
 
-2. Once **Connecting...** changes to **Disconnect** (1), the tunnel is up. Keep `hc-gui` running (in the window or system tray) for as long as you want the tunnel active; **Log out** (2) clears your desktop session.
+2. Once **Connecting...** changes to **Disconnect** (1), the tunnel is up. Keep `hc-gui` running (in the window or system tray) for as long as you want the tunnel active; **Log out** (2) signs you out of `hc-gui`.
 
 ![Connected desktop client with Disconnect (1) and Log out (2) highlighted](images/hc-gui-disconnect-and-log-out.webp)
 
@@ -64,5 +64,5 @@ Once your assistant can sign in, continue to [Use Remote Desktop](003-Use-Remote
 | **Disconnect** in `hc-gui` | Closes the tunnel. Click **Connect** to open it again. |
 | **Log out** in `hc-gui` | Signs you out of the app. It doesn't close an open tunnel, so click **Disconnect** first. |
 | **Quit** in the **HighClaws** tray icon's right-click menu | Closes the tunnel and exits `hc-gui`. |
-| **Rotate key** (↻) in **Safe Connect** | Closes the tunnel and stops the old key from working. To reconnect from the command line, click **Copy** again, run `hc safe-expose --reset`, and paste the new value. |
+| **Rotate Key** (↻) in **Safe Connect** | Closes the tunnel and stops the old key from working. To reconnect from the command line, click **Copy** again, run `hc safe-expose --reset`, and paste the new value. |
 | Trash icon in **Safe Connect** | Closes the tunnel and removes the device. |

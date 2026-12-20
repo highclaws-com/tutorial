@@ -4,7 +4,7 @@ Your workspace is backed up in two layers: **File Backup** archives all worktree
 
 ## Archive everything with File Backup
 
-On-demand **File Backup** runs inside the **Back Up and Delete** wizard. The wizard first moves through snapshots of your assistants, browser logins, and databases (if any), then **File Backup** saves all worktrees together with those snapshots. That is why it has several steps instead of one button. Closing the dialog before clicking **Confirm** keeps your sandbox running and untouched.
+To back up your files without deleting anything, open **Worktree → ⋮ → Back Up Files** and click **New Backup**. To archive the whole sandbox and then delete it, use the **Back Up and Delete** wizard. The wizard first moves through snapshots of your assistants, browser logins, and databases (if any), then **File Backup** saves all worktrees together with those snapshots. That is why it has several steps instead of one button. Closing the dialog before clicking **Confirm** keeps your sandbox running and untouched.
 
 1. Open **Sandbox → ⋮ → Back Up and Delete** and leave **Keep backup** checked.
 2. On **AI Assistant**, **Browser Logins**, and **Database** (shown only when the sandbox has a database), click **New Backup**, wait for the new snapshot to appear at the top of **Latest Backup Snapshots**, and click **Next**.

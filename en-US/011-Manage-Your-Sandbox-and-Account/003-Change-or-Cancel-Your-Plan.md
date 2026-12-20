@@ -6,7 +6,7 @@ Open **Account → Change Plan** (or click **View Plans** whenever **Sandbox** p
 
 ## Switch plans or adjust compute units
 
-**Switching from an active plan**: While a plan is active, buttons on other plan cards stay disabled (hover over a disabled button to read why, such as **Fully cancel your current plan before choosing this option.**). Cancel the current plan first when changing tiers.
+**Switching from an active plan**: You can go straight from **Free Trial** to **Standard** or **Yearly**, and switch between those two, without canceling first. For any other change, cancel your current plan first or wait for it to end. Hover over a disabled button to read why, such as **Fully cancel your current plan before choosing this option.**
 
 ![Disabled Try for one month button highlighted below its hover explanation](images/pricing-disabled-plan-button.webp)
 
@@ -18,7 +18,7 @@ Open **Account → Change Plan** (or click **View Plans** whenever **Sandbox** p
 
 **During trial signup**: Check **I have an invite code** (1) in the **Free Trial** dialog, enter your code, wait for the green validation message, and click **Continue** (2) (or uncheck the box to proceed without one).
 
-**On an active trial**: Open **Account** and click **Use Invite Code** on your trial card to preview the bonus hours and click **Redeem**.
+**On an active trial**: Open **Account**, click **Use Invite Code** on your trial card, enter your code, and click **Redeem** once it's accepted. Redeeming resets your free trial hours, and the added model credits expire with the trial plan.
 
 **When capacity is full**: If all cluster slots are temporarily busy, click **Get notified** to get an email as soon as space opens (use **Stop notifications** anytime to leave the waitlist).
 

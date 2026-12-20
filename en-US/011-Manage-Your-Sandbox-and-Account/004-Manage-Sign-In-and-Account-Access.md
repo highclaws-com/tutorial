@@ -22,7 +22,7 @@ Select **More actions** (⋮) → **Change Password**, enter your new password t
 
 ![Change Password button at the bottom of the form](images/change-password.webp)
 
-Selecting **Delete Account** opens a final confirmation. Click **Cancel** to keep your account safe, or **Confirm Delete** to permanently erase your account.
+Selecting **Delete Account** opens a final confirmation. Click **Cancel** to keep your account safe, or **Confirm Delete** to permanently erase your account. Deletion is blocked while any plan is active, including a free trial or a canceled plan that hasn't ended yet. Choose **Cancel immediately** when you [cancel your plan](003-Change-or-Cancel-Your-Plan.md?context=tutorial&mode=preview), or wait for it to end.
 
 ![Delete Account confirmation dialog with Cancel highlighted](images/delete-account.webp)
 

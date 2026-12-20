@@ -1,6 +1,6 @@
 # Save and grant a password vault
 
-Connecting a password vault lets an assistant sign in to websites inside the [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) without ever printing or exposing your passwords in chat. The vault also keeps other sensitive info, such as API keys, out of the assistant's environment, where it could leak. Before filling a login, the underlying agent harness checks that the live browser tab's origin matches the website URL saved on that vault item.
+Connecting a password vault lets an assistant sign in to websites inside the [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) without ever printing or exposing your passwords in chat. The vault also keeps other sensitive info, such as API keys, out of the assistant's environment, where it could leak. Before filling a login, the underlying agent harness checks that the live browser tab's origin matches the origin of the website URL saved on that vault item.
 
 ## Choose your vault provider
 
