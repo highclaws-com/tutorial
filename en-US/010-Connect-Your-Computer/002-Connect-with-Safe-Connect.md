@@ -1,6 +1,6 @@
 # Connect with Safe Connect
 
-**Safe Connect** is a private, encrypted connection between your computer and your sandbox. It lets your assistant use apps or sites you choose on your computer without opening ports or exposing your computer to the internet.
+**Safe Connect** gives your cloud assistant an encrypted connection to your local computer. It can replace a local AI, keeping your task context in one place in the cloud instead of syncing it across devices. The connection is private and anonymous.
 
 ## Add your computer in the console
 
@@ -39,50 +39,17 @@ Use the language selector at the bottom of the sign-in window if you want to swi
 
 ## Let your assistant sign in with SSH
 
-Your assistant signs in to your computer through **SSH**, a standard way to use a computer remotely. SSH has to be turned on at the computer itself. Pick the way that suits you.
+Your assistant signs in to your computer through **SSH**, a standard way to use a computer remotely. SSH has to be turned on at the computer itself. The easiest way is to ask your cloud assistant.
 
-### First time? Ask your cloud assistant
-
-On your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview), send this prompt:
+On your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview), send:
 
 > My computer is connected through Safe Connect. Help me turn on SSH on it, then check that you can sign in. If my SSH is not ready, please instruct me how to set it up locally.
 
-Until SSH is on, your assistant can only guide you; it can't change anything on your computer. It may ask for the user name and password of the account it should use.
+Your assistant may ask for the user name and password of the account it should use. Until SSH is on, it can only guide you. If you have a local AI agent on that computer, tell your cloud assistant; it can give you a prompt to paste into the local agent.
 
-### Have an AI agent on that computer?
+**Technical setup:** On macOS, turn on **Remote Login** in **System Settings → General → Sharing**. On Debian or Ubuntu, run `sudo apt install openssh-server`. On Windows, follow the [Windows SSH server steps](https://github.com/highclaws-com/cli#windows-ssh-server). If you prefer the CLI, disconnect `hc-gui`, copy the endpoint from **Safe Connect**, run `hc safe-expose`, and paste the endpoint when asked. Keep the terminal open while connected.
 
-Tell your cloud assistant. It can write one prompt for you to paste into the local agent, which then turns on SSH for you.
-
-### Set it up yourself (technical)
-
-Turn on SSH for your operating system:
-
-- **macOS**: Open **Apple menu → System Settings → General → Sharing** and turn on **Remote Login**.
-- **Debian or Ubuntu**: Run this command in a terminal:
-
-  ```sh
-  sudo apt install openssh-server
-  ```
-
-- **Windows**: Follow the [Windows SSH server steps](https://github.com/highclaws-com/cli#windows-ssh-server) in the CLI guide.
-
-If `hc-gui` is connected, that's all you need. If you prefer the command line, `hc safe-expose` replaces `hc-gui` and opens the same tunnel:
-
-1. If this device is connected in `hc-gui`, click **Disconnect** there first.
-2. In the console's **Safe Connect** dialog, click **Copy** beside your device.
-3. On your computer, run this command (`hc` comes in the same download as `hc-gui`):
-
-   ```sh
-   hc safe-expose
-   ```
-
-4. When it asks for **Endpoint**, paste the copied value and press Enter. Nothing appears as you paste.
-
-Keep the terminal open while you use the connection, and press Ctrl+C to close it.
-
-### Check that your assistant can sign in
-
-Whichever way you chose, finish by asking your cloud assistant:
+Then ask your cloud assistant:
 
 > Check that you can sign in to my computer over SSH.
 

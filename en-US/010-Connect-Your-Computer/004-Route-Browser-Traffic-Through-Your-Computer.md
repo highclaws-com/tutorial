@@ -2,15 +2,17 @@
 
 Some websites block cloud data-center IP addresses or show region-specific pages. **Egress Proxy** routes your sandbox's [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) out through your own computer's internet connection over an encrypted WireGuard tunnel.
 
+Choose one of the two setup methods below: ask your assistant, or set it up yourself.
+
 ## Ask your assistant to set up Egress Proxy
 
-Once Safe Connect is established and the assistant can sign in to your computer, ask your cloud assistant to configure Egress Proxy using your computer's internet connection. The assistant can open the **Egress Proxy** dialog, fill in the connection details, and run the required `hc proxy` command on your computer. If you have a local AI agent on that computer, the cloud assistant can give it the setup instructions and coordinate the connection.
+First, [connect your computer with Safe Connect](002-Connect-with-Safe-Connect.md?context=tutorial&mode=preview) and check that your assistant can sign in to it. Then send this prompt on your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview):
 
-Copy this prompt to your Home Page:
+> Set up Egress Proxy so the shared browser uses my connected computer's internet connection. Tell me if you need anything from me, then check that websites see my computer's IP address.
 
-> Set up Egress Proxy through my connected computer so the shared browser uses my computer's internet connection. Open the Egress Proxy dialog, use the `hc proxy` command from the HighClaws CLI instructions, and tell me if you need my local AI agent or any information from me.
+Your assistant starts the proxy on your computer and switches the shared browser over to it. It may first ask whether that computer has its own AI agent, or for a connection detail from the console. The shared browser restarts during the switch, so finish anything you have open there.
 
-When the assistant finishes, open a tab in the shared browser and visit an IP-check page. Turn off **Egress Switch** when you are done.
+Keep your computer on and online while you use Egress Proxy, or the shared browser can't load pages. When you're done, open **Browser → ⋮ → Egress Proxy** and turn off **Egress Switch**. Then stop the proxy on your computer: ask your assistant to stop it, or stop `hc proxy` yourself if you started it from a terminal.
 
 ## Set up Egress Proxy yourself
 
