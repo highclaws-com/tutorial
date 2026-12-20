@@ -8,7 +8,7 @@ The history drawer opens with the task's **Prompt** or **Script**, followed by p
 
 **Run Result** shows the assistant's reply from that run.
 
-**Detailed run parameters** expands technical run details, and **Thinking process** lets you inspect **Tool usage**, **Metadata**, **AI Reasoning**, or **Raw JSON** when recorded.
+**Detailed run parameters** expands technical run details, and **Thinking process** lets you inspect **Tool usage**, **Metadata**, **AI Reasoning**, or the complete run record when available.
 
 **Silent run** appears when a check runs on schedule, finds nothing new to report, and skips sending a notification.
 
