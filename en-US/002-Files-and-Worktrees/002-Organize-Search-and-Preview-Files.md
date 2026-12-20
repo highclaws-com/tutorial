@@ -6,9 +6,11 @@ Once you have files in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?con
 
 Select any file row to reveal the item toolbar:
 
-- **Download**, **Copy** (1), **Cut**, **Rename**, or **Delete** the selected file. After **Copy** or **Cut**, open the destination folder and click **Paste** (use `..` or **Go up** to leave an empty subfolder).
-- **Copy path** copies the assistant-readable path (for example `/worktrees/practice/notes.md`) so you can refer to the exact file in chat.
-- **Path tags** (2) attaches up to three comma-separated tags (each up to 12 lowercase letters, digits, or hyphens, such as `travel`). Because tags follow the file's path, re-apply tags if you later rename or move the file.
+**File actions**: Use **Download**, **Copy** (1), **Cut**, **Rename**, or **Delete** on the selected file. After **Copy** or **Cut**, open the destination folder and click **Paste** (use `..` or **Go up** to leave an empty subfolder).
+
+**Copy path** copies the assistant-readable path (for example `/worktrees/practice/notes.md`) so you can refer to the exact file in chat.
+
+**Path tags** (2) attaches up to three comma-separated tags (each up to 12 lowercase letters, digits, or hyphens, such as `travel`). Because tags follow the file's path, re-apply tags if you later rename or move the file.
 
 ![Selected packing list with Copy (1) and Path tags (2) highlighted](images/selected-file-copy-and-path-tags.webp)
 

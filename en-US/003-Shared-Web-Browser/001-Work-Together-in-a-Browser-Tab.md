@@ -16,6 +16,8 @@ Your sandbox includes a live web browser that you and your assistant share. Your
 
 ![Refresh (1) and New tab (2) highlighted in the browser drawer](images/home-browser-refresh-and-new-tab.webp)
 
-- **Refresh or hide the drawer**: Click **Refresh** (↻) (1) in the drawer header to update the tab list, or **Close** (×) in the header to hide the drawer while leaving all browser tabs running. Drag the drawer's left edge to widen the view (double-click the divider to reset).
-- **Switch, open, or close tabs**: Click **+** (2) to open a new tab, click a tab title to switch (scroll the tab strip if many tabs are open), or click **×** on a tab to close it.
-- **Step in when needed**: The live view accepts your clicks and keystrokes directly. Whenever a site asks for a verification code, CAPTCHA, or sign-in confirmation, let the assistant pause, finish that step in the shared tab, and tell the assistant to continue.
+**Refresh or hide the drawer**: Click **Refresh** (↻) (1) in the drawer header to update the tab list, or **Close** (×) in the header to hide the drawer while leaving all browser tabs running. Drag the drawer's left edge to widen the view (double-click the divider to reset).
+
+**Switch, open, or close tabs**: Click **+** (2) to open a new tab, click a tab title to switch (scroll the tab strip if many tabs are open), or click **×** on a tab to close it.
+
+**Step in when needed**: The live view accepts your clicks and keystrokes directly. Whenever a site asks for a verification code, CAPTCHA, or sign-in confirmation, let the assistant pause, finish that step in the shared tab, and tell the assistant to continue.

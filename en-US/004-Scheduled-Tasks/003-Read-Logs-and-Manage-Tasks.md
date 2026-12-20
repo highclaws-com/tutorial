@@ -6,10 +6,13 @@ Open **Sandbox → ⋮ → Scheduled Tasks → View & Manage**, select your assi
 
 The history drawer opens with the task's **Prompt** or **Script**, followed by past runs. Unread activity shows a badge dot on both the task row and the sandbox's ⋮ menu.
 
-- **Run Result** shows the assistant's reply from that run.
-- **Detailed run parameters** expands technical run details, and **Thinking process** lets you inspect **Tool usage**, **Metadata**, **AI Reasoning**, or **Raw JSON** when recorded.
-- **Silent run** appears when a check runs on schedule, finds nothing new to report, and skips sending a notification.
-- **Failed runs** record when the run happened and what went wrong. Ask your assistant in chat to adjust the task, then check the next run.
+**Run Result** shows the assistant's reply from that run.
+
+**Detailed run parameters** expands technical run details, and **Thinking process** lets you inspect **Tool usage**, **Metadata**, **AI Reasoning**, or **Raw JSON** when recorded.
+
+**Silent run** appears when a check runs on schedule, finds nothing new to report, and skips sending a notification.
+
+**Failed runs** record when the run happened and what went wrong. Ask your assistant in chat to adjust the task, then check the next run.
 
 ![Completed Evening reminder run result with Detailed run parameters highlighted](images/evening-reminder-run-result.webp)
 

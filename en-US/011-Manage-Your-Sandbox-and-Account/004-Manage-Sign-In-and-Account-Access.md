@@ -12,7 +12,7 @@ Select **More actions** (⋮) → **Change Email**, enter your new email address
 
 ## Link Google or GitHub sign-in
 
-Select **More actions** (⋮) → **Link Account**, then click **Continue with Google** or **Continue with GitHub** and approve the account you want to attach. Once linked, you can sign in with either method. (If a Google or GitHub account is already tied to a different HighClaws user, pick an unlinked account instead.)
+Select **More actions** (⋮) → **Link Account**, then click **Continue with Google** or **Continue with GitHub** and approve the account you want to attach. Once linked, you can sign in with either method.
 
 ![Google and GitHub sign-in options](images/link-account.webp)
 

@@ -2,7 +2,17 @@
 
 Some websites block cloud data-center IP addresses or show region-specific pages. **Egress Proxy** routes your sandbox's [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) out through your own computer's internet connection over an encrypted WireGuard tunnel.
 
-## Connect Egress Proxy with the CLI
+## Ask your assistant to set up Egress Proxy
+
+Once Safe Connect is established and the assistant can sign in to your computer, ask your cloud assistant to configure Egress Proxy using your computer's internet connection. The assistant can open the **Egress Proxy** dialog, fill in the connection details, and run the required `hc proxy` command on your computer. If you have a local AI agent on that computer, the cloud assistant can give it the setup instructions and coordinate the connection.
+
+Copy this prompt to your Home Page:
+
+> Set up Egress Proxy through my connected computer so the shared browser uses my computer's internet connection. Open the Egress Proxy dialog, use the `hc proxy` command from the HighClaws CLI instructions, and tell me if you need my local AI agent or any information from me.
+
+When the assistant finishes, open a tab in the shared browser and visit an IP-check page. Turn off **Egress Switch** when you are done.
+
+## Set up Egress Proxy yourself
 
 1. Install the `hc` command-line tool from [HighClaws CLI Releases](https://github.com/highclaws-com/cli/releases/latest) on the computer whose network connection you want to share.
 2. In **Sandbox**, expand your sandbox row and open **Browser → ⋮ → Egress Proxy**.

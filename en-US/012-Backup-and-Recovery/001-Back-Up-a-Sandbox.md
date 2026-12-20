@@ -6,13 +6,13 @@ HighClaws backs up your workspace in two layers: **resource snapshots** save you
 
 Expand your sandbox row and open each resource's ⋮ menu to capture its state (take fresh snapshots before running a **File Backup** so the archive includes them):
 
-- **AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Check **Auto backup** for automatic snapshots (every 6 hours by default; change the interval and how many snapshots to keep under **Advanced options**), or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
+**AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Check **Auto backup** for automatic snapshots (every 6 hours by default; change the interval and how many snapshots to keep under **Advanced options**), or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
 
 ![Back Up Assistants dialog with New Backup highlighted](images/backup-assistants.webp)
 
 ![Newly created assistant snapshot highlighted under Latest Backup Snapshots](images/backup-assistants-done.webp)
 
-- **Browser → ⋮ → Backup Logins**: Saves signed-in cookies and browser profile data. Because this snapshot briefly restarts the shared browser, make sure no assistant is mid-browse before clicking **New Backup**.
+**Browser → ⋮ → Backup Logins**: Saves signed-in cookies and browser profile data. Because this snapshot briefly restarts the shared browser, make sure no assistant is mid-browse before clicking **New Backup**.
 
 ![Backup Logins dialog with New Backup highlighted](images/backup-logins.webp)
 

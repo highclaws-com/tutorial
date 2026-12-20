@@ -4,8 +4,9 @@ Opening a file in a [worktree](001-Create-a-Worktree-and-Open-a-File.md?context=
 
 ![File viewer top bar with the file navigation arrows and file actions highlighted](images/viewer-navigation-and-file-actions.webp)
 
-- **Top-left**: **Previous file** and **Next file** step through files in the current folder.
-- **Top-right (left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
+**Top-left**: **Previous file** and **Next file** step through files in the current folder.
+
+**Top-right (left to right)**: **Refresh** reloads the file preview, **Download** saves a local copy to your device, **Fullscreen** expands the viewer to fill the window (and toggles back to **Windowed**), and **Close** exits the viewer.
 
 ## Read PDFs and inspect images
 
@@ -25,14 +26,21 @@ In the audio player, drag the timeline to scrub through the track, or use the pl
 
 In the video player, double-click (or double-tap) the left or right side of the picture to skip 15 seconds in either direction. Videos loop automatically at the end. Along the right side of the player bar:
 
-- **Capture frame** (camera icon) saves the current video frame as an image download.
-- **Settings** adjusts **Play Speed** and **Subtitle Offset**. If a `.srt`, `.ass`, or `.vtt` file shares the video's name in the same folder (`movie.srt` beside `movie.mp4`), subtitles load automatically.
-- **Picture-in-picture** pops the video into a floating corner window while you browse other files.
-- **Web fullscreen** and **Fullscreen** expand playback to the browser tab or your whole screen (Safari on Apple devices also shows **AirPlay**).
+**Capture frame** (camera icon) saves the current video frame as an image download.
+
+**Settings** adjusts **Play Speed** and **Subtitle Offset**. If a `.srt`, `.ass`, or `.vtt` file shares the video's name in the same folder (`movie.srt` beside `movie.mp4`), subtitles load automatically.
+
+**Picture-in-picture** pops the video into a floating corner window while you browse other files.
+
+**Web fullscreen** and **Fullscreen** expand playback to the browser tab or your whole screen (Safari on Apple devices also shows **AirPlay**).
 
 ![Video player with the Capture frame, Settings, and view controls highlighted](images/video-player-controls.webp)
 
 ![Video Settings menu with Play Speed and Subtitle Offset highlighted](images/video-settings-speed-and-subtitle-offset.webp)
+
+## Try the file viewers
+
+Open the small files in `sample-files/` in this chapter's worktree to try each viewer. The file browser can access and preview `.mp4` videos, `.docx` documents, `.pdf` files, `.mp3` audio, `.jpg` images, and `.xlsx` spreadsheets.
 
 ## Preview Markdown and math formulas
 
@@ -55,8 +63,10 @@ $$
 
 ## Edit documents and design files
 
-- **Text and code** open in the built-in text editor.
-- **Office documents** (such as `.docx`, `.xlsx`, and `.pptx`) open in the embedded Office editor.
-- **Layered images** (such as `.psd` and `.xcf`) open in the embedded Photopea editor.
+**Text and code** open in the built-in text editor.
+
+**Office documents** (such as `.docx`, `.xlsx`, and `.pptx`) open in the embedded Office editor.
+
+**Layered images** (such as `.psd` and `.xcf`) open in the embedded Photopea editor.
 
 Next chapter: [Shared Web Browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview).

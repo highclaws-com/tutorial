@@ -35,8 +35,9 @@ Click **Test Connection** to verify both the key and the model ID before saving.
 
 If the test fails, the dialog displays the provider's exact error message:
 
-- **`HTTP 401` (unauthorized)**: The API key is mistyped, incomplete, or revoked.
-- **Model not found / permission error**: Double-check the model's exact prefix and casing, and confirm your key has access to that model.
+**`HTTP 401` (unauthorized)**: The API key is mistyped, incomplete, or revoked.
+
+**Model not found / permission error**: Double-check the model's exact prefix and casing, and confirm your key has access to that model.
 
 ![OpenRouter form with the HTTP 401 invalid API key message outlined](images/openrouter-invalid-key-error.webp)
 
@@ -64,9 +65,11 @@ Once the test succeeds, the button changes to **Connect**. Click **Connect** to 
 
 Open **Connect → AI Models** (via the top-left console menu) to manage your saved model connections:
 
-- **Rename**: Click a connection's name, edit it, and press Enter.
-- **Delete**: Open the connection's ⋮ menu and choose **Delete**. You can delete a connection even while it is in use, and any sandboxes listed under **Linked Sandboxes** can still keep using it. To stop them from using it, note the affected sandboxes under **Linked Sandboxes**, open **Sandbox → ⋮ → Configure AI Assistants** for each one, clear the model (×), and click **Confirm**.
-- **Check usage**: Open **Account** to view plan model quota and token usage.
+**Rename**: Click a connection's name, edit it, and press Enter.
+
+**Delete**: Open the connection's ⋮ menu and choose **Delete**. You can delete a connection even while it is in use, and any sandboxes listed under **Linked Sandboxes** can still keep using it. To stop them from using it, note the affected sandboxes under **Linked Sandboxes**, open **Sandbox → ⋮ → Configure AI Assistants** for each one, clear the model (×), and click **Confirm**.
+
+**Check usage**: Open **Account** to view plan model quota and token usage.
 
 ![AI Models list with Travel outlined under Linked Sandboxes for Travel-model](images/model-linked-sandbox-travel.webp)
 

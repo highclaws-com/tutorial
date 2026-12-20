@@ -6,8 +6,9 @@ Once your site looks right in [Build and preview a website](003-Build-and-Previe
 
 If your domain is already active in Cloudflare, skip ahead to **Connect your domain with Cloudflare Tunnel**.
 
-- **Need a domain?** [Cloudflare Registrar](https://dash.cloudflare.com) (**Domain Registration → Register Domains**) sells domains at wholesale cost and adds them straight to Cloudflare with zero DNS setup. Budget registrars like [Porkbun](https://porkbun.com), [Spaceship](https://www.spaceship.com), and [Namecheap](https://www.namecheap.com) also work well. Always check the **renewal price** alongside first-year promos.
-- **Bought your domain elsewhere?** Sign in to [Cloudflare](https://dash.cloudflare.com), click **Add a domain**, enter your domain on the **Free** plan, and copy the **two Cloudflare nameservers** shown. Paste those two nameservers under **Custom nameservers** at your registrar, save, and wait until Cloudflare marks the domain **Active**.
+**Need a domain?** [Cloudflare Registrar](https://dash.cloudflare.com) (**Domain Registration → Register Domains**) sells domains at wholesale cost and adds them straight to Cloudflare with zero DNS setup. Budget registrars like [Porkbun](https://porkbun.com), [Spaceship](https://www.spaceship.com), and [Namecheap](https://www.namecheap.com) also work well. Always check the **renewal price** alongside first-year promos.
+
+**Bought your domain elsewhere?** Sign in to [Cloudflare](https://dash.cloudflare.com), click **Add a domain**, enter your domain on the **Free** plan, and copy the **two Cloudflare nameservers** shown. Paste those two nameservers under **Custom nameservers** at your registrar, save, and wait until Cloudflare marks the domain **Active**.
 
 ## Connect your domain with Cloudflare Tunnel
 

@@ -24,9 +24,11 @@ If the assistant saved the page as `index.html`, open **Files** and look in the 
 
 Hosting a site as a **subroute** under your sandbox Home Page (for example, `/recipes/` off your Home Page URL) gives you a permanent private address without buying a domain:
 
-- **Stable URL:** The link stays the same over time, unlike a temporary Quick Tunnel URL.
-- **No domain or Cloudflare setup:** You do not need to buy a domain name or configure Cloudflare.
-- **Signed-in access only:** Access is automatically restricted to your signed-in sandbox account, so it stays private and cannot be opened by outside visitors.
+**Stable URL:** The link stays the same over time, unlike a temporary Quick Tunnel URL.
+
+**No domain or Cloudflare setup:** You do not need to buy a domain name or configure Cloudflare.
+
+**Signed-in access only:** Access is automatically restricted to your signed-in sandbox account, so it stays private and cannot be opened by outside visitors.
 
 Send this prompt on your Home Page:
 

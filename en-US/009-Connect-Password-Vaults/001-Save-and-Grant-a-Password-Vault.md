@@ -25,5 +25,6 @@ Make sure the login item in your vault has a saved **Website URL**, then test it
 
 Watch the shared browser confirm the domain and fill the credentials directly into the page.
 
-- **Revoke an assistant's access**: Reopen **Sandbox → ⋮ → Grant Vault Access**, uncheck the vault under that assistant, and click **Grant**.
-- **Rename or delete a saved vault**: In **Connect → Password Vaults**, click a connection's name to rename it, or open its ⋮ menu and confirm **Delete**.
+**Revoke an assistant's access**: Reopen **Sandbox → ⋮ → Grant Vault Access**, uncheck the vault under that assistant, and click **Grant**.
+
+**Rename or delete a saved vault**: In **Connect → Password Vaults**, click a connection's name to rename it, or open its ⋮ menu and confirm **Delete**.
