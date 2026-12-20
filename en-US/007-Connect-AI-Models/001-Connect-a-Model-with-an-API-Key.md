@@ -57,7 +57,7 @@ Once the test succeeds, the button changes to **Connect**. Click **Connect** to 
 
 ![Configure AI Assistants dialog with Travel-model selected and Confirm outlined](images/assistant-model-confirm-selection.webp)
 
-4. A short **AI assistants configured successfully** message confirms the change. Expand the sandbox: the chosen model's icon now appears on the **AI Assistant** row (hover over it to check which assistant uses which model). Open your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) and send a quick message to confirm it replies.
+4. A short `AI assistants configured successfully` message confirms the change. Expand the sandbox: the chosen model's icon now appears on the **AI Assistant** row (hover over it to check which assistant uses which model). Open your [Home Page](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview) and send a quick message to confirm it replies.
 
 ![AI Assistant row with the OpenRouter icon outlined](images/assistant-openrouter-icon.webp)
 
@@ -74,6 +74,8 @@ Open **Connect → AI Models** (via the top-left console menu) to manage your sa
 ![AI Models list with Travel outlined under Linked Sandboxes for Travel-model](images/model-linked-sandbox-travel.webp)
 
 ## Disconnect all models in a sandbox
+
+If a model starts behaving unexpectedly, you can use this to disconnect every assistant in the sandbox from its model at once.
 
 Expand the sandbox and choose **AI Assistant → ⋮ → Disconnect All**.
 
