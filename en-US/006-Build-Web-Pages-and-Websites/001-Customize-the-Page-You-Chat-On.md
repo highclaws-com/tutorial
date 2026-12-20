@@ -19,3 +19,5 @@ You can also surface live outputs from [Scheduled Tasks](../004-Scheduled-Tasks/
 > Add a small status card on my Home Page showing the latest run result and timestamp from my `Evening reminder` scheduled task. Show "No runs yet" until its first run finishes.
 
 After the task runs, refresh your Home Page and compare the card against **Run Result** in **Scheduled Tasks → View & Manage**.
+
+The Home Page is yours to shape: you can customize it down to each pixel and however you like.

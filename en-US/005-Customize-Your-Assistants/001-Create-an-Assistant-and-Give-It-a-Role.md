@@ -11,9 +11,9 @@ You can run multiple assistants inside the same sandbox (for example, a general 
 
 Use the left and right carousel arrows when you have several assistants, or click the remove icon on a custom assistant's card to delete it.
 
-## Set a persona prompt
+## Set a persona prompt (optional)
 
-A persona prompt defines an assistant's role, tone, and default habits across every conversation:
+A persona prompt is optional. It defines an assistant's role, tone, and default habits across every conversation:
 
 1. Expand your sandbox, open **AI Assistant → ⋮ → Persona Prompt**, and pick your assistant.
 

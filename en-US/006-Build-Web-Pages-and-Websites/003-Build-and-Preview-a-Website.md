@@ -14,11 +14,11 @@ When you want a standalone web page or site, ask your assistant to build it in a
 
 > Build a clean personal recipe page for Sunny Kitchen with a welcome banner, three favorite recipe cards, and a quick-tips section. Save it in my practice worktree and give me a temporary public preview link.
 
-If the assistant saved the page as `index.html`, open **Files** and look in the website folder in your worktree.
+When the assistant finishes, the site files appear in your worktree.
 
-![File browser with index.html outlined in the Name column](images/website-index-html-file.webp)
+![File browser showing the website files in your worktree](images/website-index-html-file.webp)
 
-2. Open the preview link in your regular browser to review the page or share it for quick feedback, and ask for copy, color, or layout tweaks until it looks right.
+2. The cloud assistant sends you a preview link. Open it in your regular browser to review the page or share it for quick feedback, and ask for copy, color, or layout tweaks until it looks right.
 
 ## Host a private site under your Home Page
 
