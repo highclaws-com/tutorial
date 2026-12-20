@@ -1,24 +1,6 @@
 # Restore files and assistants
 
-Whether you need to recover a single accidentally edited note or move your entire workspace into a brand-new sandbox, you can restore from your saved backups in a few clicks.
-
-## Recover a single file
-
-To grab one file without replacing your sandbox, open **View backed-up worktrees** (from **File Backup** or an archived record under **All Records**), open the backed-up worktree, download the file from the read-only backup browser, and upload it back into your live worktree.
-
-![Read-only backup file browser with the backed-up worktree folder highlighted](images/read-only-backup-browser.webp)
-
-## Archive a complete backup when deleting a sandbox
-
-1. Open **Sandbox → ⋮ → Back Up and Delete** and leave **Keep backup** checked.
-2. On **AI Assistant**, **Browser Logins**, and **Database** (shown only when the sandbox has a database), click **New Backup**, wait for the new snapshot to appear at the top of **Latest Backup Snapshots**, and click **Next**.
-3. On **File Backup**, click **New Backup** and wait until the timestamp shows **finished**. (**Confirm** stays disabled until **File Backup** is newer than the snapshots you just took.) Verify your files in **View backed-up worktrees**, then click **Confirm**.
-
-![Finished File Backup step with View backed-up worktrees and Confirm highlighted](images/file-backup-ready-to-confirm.webp)
-
-4. Once deletion finishes, turn on **All Records** (1) at the top of **Sandbox** and expand the deleted entry to see its retained **File Backup** marked **Backed Up** (2).
-
-![All Records (1) turned on and the retained File Backup marked Backed Up (2)](images/all-records-file-backup-status.webp)
+Restore creates a new sandbox from a retained backup, bringing back the worktrees and snapshots you choose. Use it to recover your workspace after replacing or deleting a sandbox, then reconnect external accounts such as model and messaging apps.
 
 ## Create a new sandbox from a retained backup
 
@@ -50,3 +32,7 @@ To grab one file without replacing your sandbox, open **View backed-up worktrees
 ![Home Page sidebar with the restored conversations under Recent highlighted](images/restored-recent-chats-sidebar.webp)
 
 Once you have verified everything came back cleanly, you can remove any old unused backup archives under **All Records** via their ⋮ → **Delete** menu.
+
+## Reinstall system tools after restoring
+
+Only files stored in worktrees are kept in the backup. System tools and packages installed elsewhere in the sandbox are not restored, so ask your assistant to reinstall anything you need.

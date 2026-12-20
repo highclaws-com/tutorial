@@ -1,14 +1,37 @@
 # Back up a sandbox
 
-HighClaws backs up your workspace in two layers: **resource snapshots** save your assistants and browser logins into sandbox backup storage, and **File Backup** archives all worktrees together with those snapshots. You can run both while your sandbox stays online.
+Your workspace is backed up in two layers: **File Backup** archives all worktrees together with snapshots, and **resource snapshots** save your assistants and browser logins into sandbox backup storage. You can run both while your sandbox stays online.
 
-## Snapshot assistants and browser logins
+## Archive everything with File Backup
 
-Expand your sandbox row and open each resource's ⋮ menu to capture its state (take fresh snapshots before running a **File Backup** so the archive includes them):
+On-demand **File Backup** runs inside the **Back Up and Delete** wizard. The wizard first moves through snapshots of your assistants, browser logins, and databases (if any), then **File Backup** saves all worktrees together with those snapshots. That is why it has several steps instead of one button. Closing the dialog before clicking **Confirm** keeps your sandbox running and untouched.
+
+1. Open **Sandbox → ⋮ → Back Up and Delete** and leave **Keep backup** checked.
+2. On **AI Assistant**, **Browser Logins**, and **Database** (shown only when the sandbox has a database), click **New Backup**, wait for the new snapshot to appear at the top of **Latest Backup Snapshots**, and click **Next**.
+
+![Back Up and Delete wizard with Next highlighted](images/backup-review.webp)
+
+3. On **File Backup**, click **New Backup** and wait until the timestamp shows **finished**. (**Confirm** stays disabled until **File Backup** is newer than the snapshots you just took.) Use **View backed-up worktrees** to confirm your files are in the backup, then click **Confirm**.
+
+![File Backup step with New Backup highlighted](images/file-backup.webp)
+
+![Finished File Backup step with View backed-up worktrees and Confirm highlighted](images/file-backup-ready-to-confirm.webp)
+
+![Read-only backup file browser with the backed-up worktree folder highlighted](images/read-only-backup-browser.webp)
+
+4. Once deletion finishes, turn on **All Records** (1) at the top of **Sandbox** and expand the deleted entry to see its retained **File Backup** marked **Backed Up** (2).
+
+![All Records (1) turned on and the retained File Backup marked Backed Up (2)](images/all-records-file-backup-status.webp)
+
+## Snapshot assistants and browser logins (optional)
+
+You can skip this section if you only use **Back Up and Delete** to archive everything. Use it if you want to manually trigger a snapshot or adjust backup intervals and retention.
+
+Expand your sandbox row and open each resource's ⋮ menu to capture its state:
 
 **AI Assistant → ⋮ → Back Up Assistants**: Saves personas, memories, skills, scheduled tasks, chat history, and assistant settings. Check **Auto backup** for automatic snapshots (every 6 hours by default; change the interval and how many snapshots to keep under **Advanced options**), or click **New Backup** to capture one immediately under **Latest Backup Snapshots**.
 
-![Back Up Assistants dialog with New Backup highlighted](images/backup-assistants.webp)
+![Back Up Assistants dialog with the expanded Advanced options and New Backup highlighted](images/backup-assistants.webp)
 
 ![Newly created assistant snapshot highlighted under Latest Backup Snapshots](images/backup-assistants-done.webp)
 
@@ -17,16 +40,3 @@ Expand your sandbox row and open each resource's ⋮ menu to capture its state (
 ![Backup Logins dialog with New Backup highlighted](images/backup-logins.webp)
 
 If your sandbox has a database, you can back it up the same way as your assistants, from **Database → ⋮ → Back Up Databases**.
-
-## Archive everything with File Backup
-
-On-demand **File Backup** runs inside the **Back Up and Delete** wizard. Closing the dialog before clicking **Confirm** keeps your sandbox running and untouched.
-
-1. Open **Sandbox → ⋮ → Back Up and Delete**.
-2. Leave **Keep backup** checked and click **Next** until you reach **File Backup**.
-
-![Back Up and Delete wizard with Next highlighted](images/backup-review.webp)
-
-3. Click **New Backup** and wait until the timestamp shows **finished** (click **Refresh** (↻) to update status). Click **View backed-up worktrees** to browse or download saved files in a read-only viewer, then close the dialog to keep using your sandbox.
-
-![File Backup step with New Backup highlighted](images/file-backup.webp)

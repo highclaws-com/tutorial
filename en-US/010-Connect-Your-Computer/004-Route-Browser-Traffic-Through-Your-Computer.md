@@ -21,10 +21,10 @@ Keep your computer on and online while you use Egress Proxy, or the shared brows
 
 ![Browser row menu with Egress Proxy highlighted](images/browser-menu.webp)
 
-3. Run `hc proxy` in a terminal on your computer. When prompted, copy and paste **Server WireGuard Endpoint** and **Server WireGuard Public Key** from the console dialog into your terminal.
-4. `hc proxy` prints a **Client WireGuard Public Key**. Paste that key into **Client WireGuard Public Key** in the dialog, turn on **Egress Switch**, and wait for the status badge to show **Connected**.
+3. Run `hc proxy` in a terminal on your computer. When prompted, copy and paste **Server WireGuard Endpoint** and **Server WireGuard Public Key** from the console dialog into your terminal. If it also asks for a **WireGuard Preshared Key**, press Enter to skip this optional key.
+4. `hc proxy` prints a **Client WireGuard Public Key**. Paste that key into **Client WireGuard Public Key** in the dialog, turn on **Egress Switch**, and wait for the status badge to show **Connected**. You can leave **Advanced options** closed; it only holds the optional preshared key.
 
-![Browser Egress Proxy dialog with Egress Switch highlighted](images/egress-proxy.webp)
+![Browser Egress Proxy dialog with Egress Switch highlighted above the collapsed Advanced options](images/egress-proxy.webp)
 
 Open a tab in the shared browser and visit an IP-check page to confirm traffic now exits from your computer's network. When finished, turn off **Egress Switch** and stop `hc proxy` in your terminal.
 
