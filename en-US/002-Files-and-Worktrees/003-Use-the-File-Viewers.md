@@ -42,13 +42,13 @@ In the video player, double-click (or double-tap) the left or right side of the 
 
 Open these files in this chapter's worktree to try each viewer. The file browser can access and preview all seven types.
 
-- **MP4 video**: [sample-video.mp4](sample-files/sample-video.mp4)
-- **DOCX document**: [sample-document.docx](sample-files/sample-document.docx)
-- **PPTX presentation**: [sample-presentation.pptx](sample-files/sample-presentation.pptx)
-- **PDF file**: [sample-itinerary.pdf](sample-files/sample-itinerary.pdf)
-- **MP3 audio**: [sample-audio.mp3](sample-files/sample-audio.mp3)
-- **JPG image**: [sample-photo.jpg](sample-files/sample-photo.jpg)
-- **XLSX spreadsheet**: [sample-budget.xlsx](sample-files/sample-budget.xlsx)
+- **MP4 video**: [sample-video.mp4](sample-files/sample-video.mp4?context=tutorial&mode=preview)
+- **DOCX document**: [sample-document.docx](sample-files/sample-document.docx?context=tutorial&mode=preview)
+- **PPTX presentation**: [sample-presentation.pptx](sample-files/sample-presentation.pptx?context=tutorial&mode=preview)
+- **PDF file**: [sample-itinerary.pdf](sample-files/sample-itinerary.pdf?context=tutorial&mode=preview)
+- **MP3 audio**: [sample-audio.mp3](sample-files/sample-audio.mp3?context=tutorial&mode=preview)
+- **JPG image**: [sample-photo.jpg](sample-files/sample-photo.jpg?context=tutorial&mode=preview)
+- **XLSX spreadsheet**: [sample-budget.xlsx](sample-files/sample-budget.xlsx?context=tutorial&mode=preview)
 
 ## Preview Markdown and math formulas
 
