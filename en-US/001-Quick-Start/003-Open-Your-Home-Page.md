@@ -1,6 +1,6 @@
 # Open your Home Page
 
-So far you have chatted beside tutorial files using **Send to AI**. For everyday work, your sandbox also has a private **Home Page** that brings your conversations, **Files**, and **Browser** together in one place.
+So far you have chatted beside tutorial files using **Send to AI**. Your private **Home Page** is a quick-start place for new users to start chatting right away, even before a messaging app is connected. It brings your conversations, **Files**, and **Browser** together in a customizable personal site that you can later rewrite into a dashboard, workspace, or anything else that complements chat.
 
 ## Start a chat on your Home Page
 

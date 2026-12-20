@@ -20,7 +20,7 @@ In the **Path tags** dialog, enter your tags and click **Save**.
 
 ## Search by keyword, meaning, or tag
 
-Click **Search local files** to open the search bar and filter chips—such as `/semantic` and `/keywords`—then press Enter to run your query.
+Click **Search local files**, type what you are looking for, and press Enter. Search looks for both exact words and related meaning by default. You can also add shortcuts to narrow the search.
 
 ![Search bar with the /semantic and /keywords shortcuts highlighted](images/search-semantic-and-keywords.webp)
 
