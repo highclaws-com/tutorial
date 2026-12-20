@@ -1,5 +1,7 @@
 # Restart and check your sandbox
 
+Use these controls when your sandbox or browser stops responding. A common cause is running out of memory; the next section shows how to check CPU, memory, and storage.
+
 ## Restart a sandbox or its browser
 
 Open **Sandbox → ⋮ → Restart Sandbox**.
