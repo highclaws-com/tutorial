@@ -33,4 +33,4 @@ The same **Browser** row ⋮ menu also provides:
 - **Raw Stream**: Opens the live browser video feed directly without the viewer wrapper.
 - **Close All Tabs**: Closes every open tab in the shared browser after confirmation (check that your assistant is not mid-task first).
 
-Next chapter: [Manage Your Sandbox and Account](../011-Manage-Your-Sandbox-and-Account/001-Navigate-and-Manage-Sandboxes.md?context=tutorial&mode=preview).
+Next chapter: [Manage Your Sandbox and Account](../011-Manage-Your-Sandbox-and-Account/001-Restart-and-Check-Your-Sandbox.md?context=tutorial&mode=preview).

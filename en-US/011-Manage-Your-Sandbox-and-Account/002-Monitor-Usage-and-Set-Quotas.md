@@ -1,14 +1,6 @@
 # Monitor usage and set quotas
 
-Use **Resource monitor** to see how busy the sandbox is. Open **Sandbox Usage** to check model spending and set a quota for the current period.
-
-## Check live CPU, memory, and storage
-
-Open **Sandbox → ⋮ → Resource monitor** and switch between **10 min**, **1 hour**, **24 hours**, and **3 days**. Hover over the graph to read exact timestamps, click **Refresh** (↻) for the latest sample, or click the sandbox ID beside the time ranges to copy it. Worktree disk usage also appears directly on each expanded **Worktree** row.
-
-If CPU, memory, or storage pressure stays high, choose more **Compute units** under [Account → Change Plan](003-Change-or-Cancel-Your-Plan.md?context=tutorial&mode=preview), [back up the current sandbox](../012-Backup-and-Recovery/001-Back-Up-a-Sandbox.md?context=tutorial&mode=preview), and create a new sandbox with the larger allocation.
-
-![Resource monitor dialog with time window tabs highlighted](images/resource-monitor.webp)
+Open **Sandbox Usage** to check model spending and set a quota for the current period.
 
 ## Cap AI token spend for a single sandbox
 

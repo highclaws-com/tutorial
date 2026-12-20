@@ -22,7 +22,7 @@ So far you have chatted beside tutorial files using **Send to AI**. For everyday
 
 > Put the most important item first.
 
-Click **Stop** at any time to interrupt a running reply.
+Click **Stop** at any time to interrupt a running reply. If the Home Page or assistant gets stuck, see [Restart and check your sandbox](../011-Manage-Your-Sandbox-and-Account/001-Restart-and-Check-Your-Sandbox.md?context=tutorial&mode=preview).
 
 ## Find and organize conversations
 

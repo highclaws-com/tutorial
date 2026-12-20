@@ -40,7 +40,15 @@ In the video player, double-click (or double-tap) the left or right side of the 
 
 ## Try the file viewers
 
-Open the small files in `sample-files/` in this chapter's worktree to try each viewer. The file browser can access and preview `.mp4` videos, `.docx` documents, `.pdf` files, `.mp3` audio, `.jpg` images, and `.xlsx` spreadsheets.
+Open these files in this chapter's worktree to try each viewer. The file browser can access and preview all seven types.
+
+- **MP4 video**: [sample-video.mp4](sample-files/sample-video.mp4)
+- **DOCX document**: [sample-document.docx](sample-files/sample-document.docx)
+- **PPTX presentation**: [sample-presentation.pptx](sample-files/sample-presentation.pptx)
+- **PDF file**: [sample-itinerary.pdf](sample-files/sample-itinerary.pdf)
+- **MP3 audio**: [sample-audio.mp3](sample-files/sample-audio.mp3)
+- **JPG image**: [sample-photo.jpg](sample-files/sample-photo.jpg)
+- **XLSX spreadsheet**: [sample-budget.xlsx](sample-files/sample-budget.xlsx)
 
 ## Preview Markdown and math formulas
 
