@@ -6,14 +6,14 @@ A connector saves the details HighClaws needs to reach your bot. You choose whic
 
 Open the guide for your app in a second tab. It walks you through getting the details you need and sending your first message.
 
-- [Connect Telegram](002-Connect-Telegram.md?context=tutorial&mode=preview)
-- [Connect Discord](003-Connect-Discord.md?context=tutorial&mode=preview)
-- [Connect Weixin](004-Connect-Weixin.md?context=tutorial&mode=preview)
+- [Connect Discord](002-Connect-Discord.md?context=tutorial&mode=preview)
+- [Connect Buzz](003-Connect-Buzz.md?context=tutorial&mode=preview)
+- [Connect Telegram](004-Connect-Telegram.md?context=tutorial&mode=preview)
 - [Connect Slack](005-Connect-Slack.md?context=tutorial&mode=preview)
 - [Connect Lark or Feishu](006-Connect-Lark-or-Feishu.md?context=tutorial&mode=preview)
-- [Connect LINE](007-Connect-LINE.md?context=tutorial&mode=preview)
-- [Connect Photon for iMessage](008-Connect-Photon-for-iMessage.md?context=tutorial&mode=preview)
-- [Connect Buzz](009-Connect-Buzz.md?context=tutorial&mode=preview)
+- [Connect Weixin](007-Connect-Weixin.md?context=tutorial&mode=preview)
+- [Connect LINE](008-Connect-LINE.md?context=tutorial&mode=preview)
+- [Connect Photon for iMessage](009-Connect-Photon-for-iMessage.md?context=tutorial&mode=preview)
 - Or skip ahead to [Connect Password Vaults](../009-Connect-Password-Vaults/001-Save-and-Grant-a-Password-Vault.md?context=tutorial&mode=preview)
 
 ## Save the connector
@@ -32,12 +32,8 @@ Open the guide for your app in a second tab. It walks you through getting the de
 
 ![Connect Messaging App with Travel-bot selected under Travel assistant and Confirm below](images/assistant-with-telegram-selected.webp)
 
-Return to **Connect → Messaging Apps → Refresh**. Look for the sandbox name under **Linked Sandboxes**. To check which assistant has the bot, reopen **Connect Messaging App** in that sandbox. Send the test message in your app’s guide to check that the bot can reply.
+Return to your app and send the test message in its guide to confirm the bot replies.
 
 ## Move or remove a bot
 
-An assistant can use different apps together, such as Telegram and Slack. Choose one bot per app for each assistant. Within your account, a bot can belong to only one assistant at a time, even across sandboxes.
-
-- **Same sandbox** — In **Connect Messaging App**, uncheck the bot under the old assistant, select it under the new one, then click **Confirm** once.
-- **Different sandbox** — Uncheck the bot in the original sandbox and click **Confirm** before assigning it in the destination sandbox.
-- **Remove** — Uncheck the bot and click **Confirm** to disconnect it. To also erase the saved entry, open **Connect → Messaging Apps**, find its row and choose **⋮ → Delete → Confirm**. Renaming changes only the label. To replace credentials or access settings, disconnect and delete the old entry, then save and assign the replacement.
+A sandbox can use multiple bots across its assistants, but one bot can belong to only one assistant at a time, even across sandboxes. To move a bot, uncheck it from the old assistant, select it under the new one, and click **Confirm**. To remove it, uncheck it and click **Confirm**. To erase the saved entry too, open **Connect → Messaging Apps**, find its row, and choose **⋮ → Delete → Confirm**. Renaming changes only the label; to replace credentials or access settings, delete the old entry and save and assign a replacement.

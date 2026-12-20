@@ -1,5 +1,7 @@
 # Connect Buzz
 
+Download Buzz from its official site at [buzz.xyz](https://buzz.xyz/) if you do not have it yet. Buzz is open source and offers client apps for most platforms.
+
 Ask a community administrator for a fresh Buzz invite for your assistant and access to a channel where you can test together. Saving the invite joins the community. Assigning the connector starts the assistant’s side of the conversation.
 
 ## Join with a dedicated identity
