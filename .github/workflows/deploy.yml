@@ -22,7 +22,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
-      - run: npx --yes vitepress@1.6.4 build
+      - run: npm install --no-save vitepress@1.6.4
+      - run: npx vitepress build
         env:
           EDIT_LINK_PATTERN: https://github.com/${{ github.repository }}/edit/main/:path
       - uses: actions/upload-pages-artifact@v5
