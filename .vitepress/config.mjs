@@ -8,6 +8,10 @@ const list = (dir) => readdirSync(dir).filter((name) => /^\d/.test(name))
 export default {
   title: 'Tutorial',
   base: '/tutorial/',
+  head: [['script', {}, `
+    const theme = new URLSearchParams(location.search).get('theme')
+    if (theme) localStorage.setItem('vitepress-theme-appearance', theme)
+  `]],
   srcExclude: ['README.md', 'AGENTS.md'],
   themeConfig: {
     editLink: {
