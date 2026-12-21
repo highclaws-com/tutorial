@@ -39,3 +39,8 @@ Translate the newly added document into all supported locales in this order: `en
 ## Deployment
 
 Only the `deploy` branch will be reflected on the website. To publish any new tutorials or changes to the website, ensure they are merged or pushed to the `deploy` branch.
+
+[deploy.yml](./.github/workflows/deploy.yml) publishes the `deploy` branch to GitHub Pages. It needs this one-time setup in the repository settings:
+
+* **Settings → Pages → Build and deployment → Source**: choose **GitHub Actions**.
+* **Settings → Environments → github-pages → Deployment branches and tags**: add a rule for the `deploy` branch. By default, only the default branch can publish.
