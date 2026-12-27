@@ -24,6 +24,12 @@ Bisher hast du neben den Tutorial-Dateien über **An KI senden** gechattet. Dein
 
 Klicke jederzeit auf **Stopp**, um eine laufende Antwort abzubrechen. Falls die Startseite oder dein Assistent nicht mehr reagiert, schau unter [Sandbox neu starten und prüfen](../011-Sandbox-und-Konto-verwalten/001-Sandbox-neu-starten-und-prüfen.md?context=tutorial&mode=preview) nach.
 
+## Sprechen statt tippen
+
+Wenn ein Assistent ein Modell von [OpenAI Codex (OAuth)](../007-KI-Modelle-verbinden/002-Modell-mit-OAuth-verbinden.md?context=tutorial&mode=preview) nutzt, klicke im Nachrichtenfeld auf 🎙️, um GPT-Live anzurufen, das Vollduplex-Sprachmodell von OpenAI. Es hört zu und spricht gleichzeitig, sodass sich das Gespräch so natürlich anfühlt wie ein Telefonat. GPT-Live unterhält sich live mit dir und gibt Aufgaben an deinen Sandbox-Assistenten weiter. Während er arbeitet, kannst du einfach weiterreden. Klicke auf **Auflegen** (Hang up), um das Gespräch zu beenden.
+
+![Startseite während eines Sprachchats mit hervorgehobener Schaltfläche „Auflegen“ (Hang up)](images/home-voice-call.webp)
+
 ## Gespräche finden und organisieren
 
 ![Fertige Antwort auf der Startseite mit hervorgehobener Schaltfläche „Neuer Chat“ (New chat)](images/home-new-chat-button.webp)

@@ -11,6 +11,8 @@
 
 3. 验证通过后，打开**默认模型 ID**（Default Model ID），从返回的 `openai/...` 模型列表中任选一个。
 
+接入后，你还可以[用语音和助手对话](../001-快速上手/003-打开你的主页.md?context=tutorial&mode=preview)。
+
 ## xAI Grok
 
 1. 选择 **xAI Grok (OAuth)**，点击**打开登录页面**（Open the sign-in page），并记下下方显示的一次性设备代码。

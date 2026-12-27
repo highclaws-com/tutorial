@@ -11,6 +11,8 @@ Bei einigen Modell-Abos kannst du dich direkt mit deinem bestehenden Anbieterkon
 
 3. Sobald sie akzeptiert wurde, öffne **Standard-Modell-ID** (Default Model ID) und wähle eines der zurückgegebenen `openai/...`-Modelle aus.
 
+Mit dieser Verbindung kannst du auch [per Sprache mit deinem Assistenten reden](../001-Schnellstart/003-Deine-Startseite-öffnen.md?context=tutorial&mode=preview).
+
 ## xAI Grok
 
 1. Wähle **xAI Grok (OAuth)**, klicke auf **Anmeldeseite öffnen** (Open the sign-in page) und merke dir den darunter angezeigten Einmal-Gerätecode.

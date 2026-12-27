@@ -11,6 +11,8 @@ Some model subscriptions let you sign in with your existing provider account ins
 
 3. Once accepted, open **Default Model ID** and choose one of the returned `openai/...` models.
 
+This connection also lets you [talk to your assistant by voice](../001-Quick-Start/003-Open-Your-Home-Page.md?context=tutorial&mode=preview).
+
 ## xAI Grok
 
 1. Select **xAI Grok (OAuth)**, click **Open the sign-in page**, and note the one-time device code shown below it.

@@ -11,6 +11,8 @@ Algunas suscripciones de modelos te permiten iniciar sesión con tu cuenta exist
 
 3. Una vez aceptada, abre **ID del modelo predeterminado** (Default Model ID) y elige uno de los modelos `openai/...` devueltos.
 
+Esta conexión también te permite [hablar con tu asistente por voz](../001-Inicio-rápido/003-Abre-tu-página-de-inicio.md?context=tutorial&mode=preview).
+
 ## xAI Grok
 
 1. Selecciona **xAI Grok (OAuth)**, haz clic en **Abrir la página de inicio de sesión** (Open the sign-in page) y anota el código de dispositivo de un solo uso que aparece debajo.

@@ -24,6 +24,12 @@ Até agora você conversou ao lado dos arquivos do tutorial usando **Enviar para
 
 Clique em **Parar** a qualquer momento para interromper uma resposta em andamento. Se a página inicial ou o assistente travarem, consulte [Reinicie e verifique seu sandbox](../011-Gerencie-seu-sandbox-e-sua-conta/001-Reinicie-e-verifique-seu-sandbox.md?context=tutorial&mode=preview).
 
+## Fale em vez de digitar
+
+Se um assistente usa um modelo do [OpenAI Codex (OAuth)](../007-Conectar-modelos-de-IA/002-Conectar-um-modelo-com-OAuth.md?context=tutorial&mode=preview), clique em 🎙️ na caixa de mensagem para ligar para o GPT-Live, o modelo de voz full-duplex da OpenAI. Ele ouve e fala ao mesmo tempo, com a naturalidade de um telefonema. O GPT-Live conversa com você ao vivo e delega as tarefas ao assistente do seu sandbox; você pode continuar falando enquanto o assistente trabalha. Clique em **Desligar** (Hang up) para encerrar a chamada.
+
+![Página inicial durante uma conversa por voz com o botão Desligar (Hang up) destacado](images/home-voice-call.webp)
+
 ## Encontre e organize suas conversas
 
 ![Resposta concluída na página inicial com o botão Novo chat (New chat) destacado](images/home-new-chat-button.webp)

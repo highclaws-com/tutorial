@@ -11,6 +11,8 @@
 
 3. 인증이 완료되면 **기본 모델 ID**(Default Model ID)를 열어 불러온 `openai/...` 모델 중 하나를 선택합니다.
 
+이 연결을 사용하면 [어시스턴트와 음성으로 대화](../001-빠른-시작/003-홈페이지-열기.md?context=tutorial&mode=preview)할 수도 있습니다.
+
 ## xAI Grok
 
 1. **xAI Grok (OAuth)** 항목을 선택하고 **로그인 페이지 열기**(Open the sign-in page)를 클릭한 뒤 아래에 표시되는 일회용 기기 코드를 확인합니다.

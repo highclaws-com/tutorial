@@ -11,6 +11,8 @@ Algumas assinaturas de modelos permitem entrar com a sua conta existente do prov
 
 3. Depois que ela for aceita, abra **ID do modelo padrão** (Default Model ID) e escolha um dos modelos `openai/...` retornados.
 
+Esta conexão também permite [falar com seu assistente por voz](../001-Início-rápido/003-Abra-sua-página-inicial.md?context=tutorial&mode=preview).
+
 ## xAI Grok
 
 1. Selecione **xAI Grok (OAuth)**, clique em **Abrir a página de login** (Open the sign-in page) e anote o código de dispositivo de uso único exibido logo abaixo.

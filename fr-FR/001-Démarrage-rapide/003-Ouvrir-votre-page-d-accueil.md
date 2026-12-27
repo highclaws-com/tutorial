@@ -24,6 +24,12 @@ Jusqu'ici, vous avez discuté depuis les fichiers du tutoriel grâce à **Envoye
 
 Cliquez sur **Arrêter** à tout moment pour interrompre une réponse en cours. Si la page d'accueil ou votre assistant ne répond plus, consultez [Redémarrer et vérifier votre sandbox](../011-Gérer-votre-sandbox-et-votre-compte/001-Redémarrer-et-vérifier-votre-sandbox.md?context=tutorial&mode=preview).
 
+## Parler au lieu d'écrire
+
+Si un assistant utilise un modèle [OpenAI Codex (OAuth)](../007-Connecter-des-modèles-IA/002-Connecter-un-modèle-avec-OAuth.md?context=tutorial&mode=preview), cliquez sur 🎙️ dans la zone de message pour appeler GPT-Live, le modèle vocal full-duplex d'OpenAI. Il écoute et parle en même temps, aussi naturellement qu'au téléphone. GPT-Live discute avec vous en direct et confie les tâches à l'assistant de votre sandbox ; vous pouvez continuer à parler pendant que l'assistant travaille. Cliquez sur **Raccrocher** (Hang up) pour terminer l'appel.
+
+![Page d'accueil pendant une conversation vocale avec le bouton Raccrocher (Hang up) mis en évidence](images/home-voice-call.webp)
+
 ## Retrouver et organiser vos conversations
 
 ![Réponse terminée sur la page d'accueil avec le bouton Nouvelle discussion (New chat) mis en évidence](images/home-new-chat-button.webp)

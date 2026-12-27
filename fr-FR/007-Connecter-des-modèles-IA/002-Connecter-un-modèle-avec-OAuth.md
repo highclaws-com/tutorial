@@ -11,6 +11,8 @@ Certains abonnements de modèles vous permettent de vous connecter avec votre co
 
 3. Une fois l'URL acceptée, ouvrez **ID du modèle par défaut** (Default Model ID) et choisissez l'un des modèles `openai/...` proposés.
 
+Cette connexion vous permet aussi de [parler à votre assistant de vive voix](../001-Démarrage-rapide/003-Ouvrir-votre-page-d-accueil.md?context=tutorial&mode=preview).
+
 ## xAI Grok
 
 1. Sélectionnez **xAI Grok (OAuth)**, cliquez sur **Ouvrir la page de connexion** (Open the sign-in page) et notez le code d'appareil à usage unique affiché juste en dessous.

@@ -11,6 +11,8 @@
 
 3. 通過驗證後，開啟**預設模型 ID**（Default Model ID），從回傳的 `openai/...` 模型中選擇一個。
 
+連接後，你還可以[用語音和助手對話](../001-快速開始/003-開啟你的首頁.md?context=tutorial&mode=preview)。
+
 ## xAI Grok
 
 1. 選取 **xAI Grok (OAuth)**，點擊**開啟登入頁面**（Open the sign-in page），並記下下方顯示的一次性裝置代碼。
