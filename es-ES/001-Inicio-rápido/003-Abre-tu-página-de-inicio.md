@@ -26,9 +26,9 @@ Haz clic en **Detener** en cualquier momento para interrumpir una respuesta en c
 
 ## Habla en lugar de escribir
 
-Si un asistente usa un modelo de [OpenAI Codex (OAuth)](../007-Conectar-modelos-de-IA/002-Conectar-un-modelo-con-OAuth.md?context=tutorial&mode=preview), haz clic en 🎙️ en el cuadro de mensaje para llamar a GPT-Live, el modelo de voz full-duplex de OpenAI. Escucha y habla al mismo tiempo, con la naturalidad de una llamada telefónica. GPT-Live conversa contigo en directo y delega las tareas en el asistente de tu sandbox; puedes seguir hablando mientras el asistente trabaja. Haz clic en **Colgar** (Hang up) para terminar la llamada.
+Si un asistente usa un modelo de [OpenAI Codex (OAuth)](../007-Conectar-modelos-de-IA/002-Conectar-un-modelo-con-OAuth.md?context=tutorial&mode=preview), haz clic en 🎙️ en el cuadro de mensaje para llamar a GPT-Live, el modelo de voz full-duplex de OpenAI. Escucha y habla al mismo tiempo, con la naturalidad de una llamada telefónica. GPT-Live conversa contigo en directo y delega las tareas en el asistente de tu sandbox; puedes seguir hablando mientras el asistente trabaja. Haz clic en **Terminar voz** (End voice) para terminar la llamada.
 
-![Página de inicio durante una conversación de voz con el botón Colgar (Hang up) resaltado](images/home-voice-call.webp)
+![Página de inicio durante una conversación de voz con el botón Terminar voz (End voice) resaltado](images/home-voice-call.webp)
 
 ## Busca y organiza tus conversaciones
 

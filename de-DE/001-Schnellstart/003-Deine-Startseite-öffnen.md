@@ -26,9 +26,9 @@ Klicke jederzeit auf **Stopp**, um eine laufende Antwort abzubrechen. Falls die 
 
 ## Sprechen statt tippen
 
-Wenn ein Assistent ein Modell von [OpenAI Codex (OAuth)](../007-KI-Modelle-verbinden/002-Modell-mit-OAuth-verbinden.md?context=tutorial&mode=preview) nutzt, klicke im Nachrichtenfeld auf 🎙️, um GPT-Live anzurufen, das Vollduplex-Sprachmodell von OpenAI. Es hört zu und spricht gleichzeitig, sodass sich das Gespräch so natürlich anfühlt wie ein Telefonat. GPT-Live unterhält sich live mit dir und gibt Aufgaben an deinen Sandbox-Assistenten weiter. Während er arbeitet, kannst du einfach weiterreden. Klicke auf **Auflegen** (Hang up), um das Gespräch zu beenden.
+Wenn ein Assistent ein Modell von [OpenAI Codex (OAuth)](../007-KI-Modelle-verbinden/002-Modell-mit-OAuth-verbinden.md?context=tutorial&mode=preview) nutzt, klicke im Nachrichtenfeld auf 🎙️, um GPT-Live anzurufen, das Vollduplex-Sprachmodell von OpenAI. Es hört zu und spricht gleichzeitig, sodass sich das Gespräch so natürlich anfühlt wie ein Telefonat. GPT-Live unterhält sich live mit dir und gibt Aufgaben an deinen Sandbox-Assistenten weiter. Während er arbeitet, kannst du einfach weiterreden. Klicke auf **Sprachchat beenden** (End voice), um das Gespräch zu beenden.
 
-![Startseite während eines Sprachchats mit hervorgehobener Schaltfläche „Auflegen“ (Hang up)](images/home-voice-call.webp)
+![Startseite während eines Sprachchats mit hervorgehobener Schaltfläche „Sprachchat beenden“ (End voice)](images/home-voice-call.webp)
 
 ## Gespräche finden und organisieren
 

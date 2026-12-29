@@ -26,9 +26,9 @@ Click **Stop** at any time to interrupt a running reply. If the Home Page or ass
 
 ## Talk instead of typing
 
-If an assistant uses an [OpenAI Codex (OAuth)](../007-Connect-AI-Models/002-Connect-a-Model-with-OAuth.md?context=tutorial&mode=preview) model, click 🎙️ in the message box to call GPT-Live, OpenAI's full-duplex voice model. It listens and speaks at the same time, so talking feels as natural as a phone call. GPT-Live chats with you live and delegates tasks to your sandbox assistant, and you can keep talking while the assistant works. Click **Hang up** to end the call.
+If an assistant uses an [OpenAI Codex (OAuth)](../007-Connect-AI-Models/002-Connect-a-Model-with-OAuth.md?context=tutorial&mode=preview) model, click 🎙️ in the message box to call GPT-Live, OpenAI's full-duplex voice model. It listens and speaks at the same time, so talking feels as natural as a phone call. GPT-Live chats with you live and delegates tasks to your sandbox assistant, and you can keep talking while the assistant works. Click **End voice** to end the call.
 
-![Home Page during a voice call with Hang up highlighted](images/home-voice-call.webp)
+![Home Page during a voice call with End voice highlighted](images/home-voice-call.webp)
 
 ## Find and organize conversations
 
