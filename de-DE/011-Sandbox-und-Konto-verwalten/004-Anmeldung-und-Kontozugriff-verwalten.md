@@ -26,4 +26,4 @@ Wenn du **Konto löschen** (Delete Account) auswählst, öffnet sich eine letzte
 
 ![Bestätigungsdialog „Konto löschen“ (Delete Account) mit hervorgehobenem Button „Abbrechen“ (Cancel)](images/delete-account.webp)
 
-Nächstes Kapitel: [Sicherung und Wiederherstellung](../012-Sicherung-und-Wiederherstellung/001-Sandbox-sichern.md?context=tutorial&mode=preview).
+Nächstes Kapitel: [Sicherung, Wiederherstellung und Pflege](../012-Sicherung-Wiederherstellung-und-Pflege/001-Sandbox-sichern.md?context=tutorial&mode=preview).

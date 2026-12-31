@@ -21,6 +21,6 @@ Wenn nur der gemeinsame Browser neu gestartet werden muss (oder du Arbeitsspeich
 
 Öffne **Sandbox → ⋮ → Ressourcenmonitor** (Resource monitor) und wechsle zwischen **10 Min.** (10 min), **1 Std.** (1 hour), **24 Std.** (24 hours) und **3 Tage** (3 days). Fahre mit dem Mauszeiger über das Diagramm, um genaue Zeitstempel abzulesen, klicke auf **Aktualisieren** (Refresh, ↻) für den neuesten Messwert oder klicke auf die Sandbox-ID neben den Zeiträumen, um sie zu kopieren. Die Festplattenbelegung der Worktrees erscheint zudem direkt in jeder aufgeklappten **Worktree**-Zeile.
 
-Bleibt die Auslastung von CPU, Arbeitsspeicher oder Speicherplatz dauerhaft hoch, wähle unter [Konto → Plan ändern](003-Deinen-Plan-ändern-oder-kündigen.md?context=tutorial&mode=preview) mehr **Recheneinheiten** (Compute units), [sichere die aktuelle Sandbox](../012-Sicherung-und-Wiederherstellung/001-Sandbox-sichern.md?context=tutorial&mode=preview) und erstelle eine neue Sandbox mit der größeren Kapazität.
+Bleibt die Auslastung von CPU, Arbeitsspeicher oder Speicherplatz dauerhaft hoch, wähle unter [Konto → Plan ändern](003-Deinen-Plan-ändern-oder-kündigen.md?context=tutorial&mode=preview) mehr **Recheneinheiten** (Compute units), [sichere die aktuelle Sandbox](../012-Sicherung-Wiederherstellung-und-Pflege/001-Sandbox-sichern.md?context=tutorial&mode=preview) und erstelle eine neue Sandbox mit der größeren Kapazität.
 
 ![Dialog „Ressourcenmonitor“ (Resource monitor) mit hervorgehobenen Zeitraum-Tabs](images/resource-monitor.webp)

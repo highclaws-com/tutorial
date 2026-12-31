@@ -26,4 +26,4 @@ Seleccionar **Eliminar cuenta** (Delete Account) abre una confirmación final. H
 
 ![Cuadro de diálogo de confirmación Eliminar cuenta (Delete Account) con Cancelar (Cancel) resaltado](images/delete-account.webp)
 
-Siguiente capítulo: [Copias de seguridad y recuperación](../012-Copias-de-seguridad-y-recuperación/001-Haz-una-copia-de-seguridad-de-un-sandbox.md?context=tutorial&mode=preview).
+Siguiente capítulo: [Copias de seguridad, recuperación y mantenimiento](../012-Copias-de-seguridad-recuperación-y-mantenimiento/001-Haz-una-copia-de-seguridad-de-un-sandbox.md?context=tutorial&mode=preview).

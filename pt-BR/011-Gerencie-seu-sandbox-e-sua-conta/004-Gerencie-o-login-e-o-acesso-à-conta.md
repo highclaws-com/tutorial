@@ -26,4 +26,4 @@ Selecionar **Excluir conta** (Delete Account) abre uma confirmação final. Cliq
 
 ![Caixa de diálogo de confirmação Excluir conta (Delete Account) com Cancelar (Cancel) destacado](images/delete-account.webp)
 
-Próximo capítulo: [Backup e recuperação](../012-Backup-e-recuperação/001-Faça-backup-de-um-sandbox.md?context=tutorial&mode=preview).
+Próximo capítulo: [Backup, recuperação e manutenção](../012-Backup-recuperação-e-manutenção/001-Faça-backup-de-um-sandbox.md?context=tutorial&mode=preview).

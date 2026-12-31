@@ -26,4 +26,4 @@ Sélectionner **Supprimer le compte** (Delete Account) ouvre une ultime confirma
 
 ![Fenêtre de confirmation Supprimer le compte (Delete Account) avec le bouton Annuler (Cancel) mis en évidence](images/delete-account.webp)
 
-Chapitre suivant : [Sauvegarde et restauration](../012-Sauvegarde-et-restauration/001-Sauvegarder-une-sandbox.md?context=tutorial&mode=preview).
+Chapitre suivant : [Sauvegarde, restauration et maintenance](../012-Sauvegarde-restauration-et-maintenance/001-Sauvegarder-une-sandbox.md?context=tutorial&mode=preview).

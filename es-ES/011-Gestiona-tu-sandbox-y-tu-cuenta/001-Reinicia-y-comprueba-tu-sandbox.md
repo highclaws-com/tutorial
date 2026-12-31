@@ -21,6 +21,6 @@ Si solo necesitas reiniciar el navegador compartido (o quieres liberar memoria d
 
 Abre **Sandbox → ⋮ → Monitor de recursos** (Resource monitor) y cambia entre **10 min**, **1 hora** (1 hour), **24 horas** (24 hours) y **3 días** (3 days). Pasa el cursor por encima de la gráfica para ver marcas de tiempo exactas, haz clic en **Actualizar** (Refresh, ↻) para obtener la lectura más reciente o haz clic en el ID del sandbox junto a los intervalos de tiempo para copiarlo. El uso de disco de cada worktree también aparece directamente en cada fila **Worktree** desplegada.
 
-Si la carga de CPU, memoria o almacenamiento sigue siendo alta, elige más **Unidades de cómputo** (Compute units) en [Cuenta → Cambiar plan](003-Cambia-o-cancela-tu-plan.md?context=tutorial&mode=preview), [haz una copia de seguridad del sandbox actual](../012-Copias-de-seguridad-y-recuperación/001-Haz-una-copia-de-seguridad-de-un-sandbox.md?context=tutorial&mode=preview) y crea un nuevo sandbox con mayor capacidad.
+Si la carga de CPU, memoria o almacenamiento sigue siendo alta, elige más **Unidades de cómputo** (Compute units) en [Cuenta → Cambiar plan](003-Cambia-o-cancela-tu-plan.md?context=tutorial&mode=preview), [haz una copia de seguridad del sandbox actual](../012-Copias-de-seguridad-recuperación-y-mantenimiento/001-Haz-una-copia-de-seguridad-de-un-sandbox.md?context=tutorial&mode=preview) y crea un nuevo sandbox con mayor capacidad.
 
 ![Cuadro de diálogo Monitor de recursos (Resource monitor) con las pestañas de intervalo de tiempo resaltadas](images/resource-monitor.webp)

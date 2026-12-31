@@ -26,4 +26,4 @@ Selecting **Delete Account** opens a final confirmation. Click **Cancel** to kee
 
 ![Delete Account confirmation dialog with Cancel highlighted](images/delete-account.webp)
 
-Next chapter: [Backup and Recovery](../012-Backup-and-Recovery/001-Back-Up-a-Sandbox.md?context=tutorial&mode=preview).
+Next chapter: [Backup, Recovery, and Upkeep](../012-Backup-Recovery-and-Upkeep/001-Back-Up-a-Sandbox.md?context=tutorial&mode=preview).
