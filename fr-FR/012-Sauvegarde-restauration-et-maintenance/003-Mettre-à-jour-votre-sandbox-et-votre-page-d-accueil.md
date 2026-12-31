@@ -43,4 +43,4 @@ Lorsque vous [personnalisez votre page d'accueil](../006-Créer-des-pages-et-sit
 
 Si vous préférez abandonner votre version et revenir à la page d'accueil officielle, envoyez plutôt ceci. Ensuite, chaque nouvelle sandbox affichera la dernière version officielle :
 
-> Reviens à la page d'accueil officielle dans `/home/agent/home-ui-default/`. Ne supprime pas ma copie personnalisée, au cas où je voudrais la reprendre.
+> Remets ma page d'accueil sur la version officielle dans `/home/agent/home-ui-default/`. Ne supprime pas ma copie personnalisée, au cas où je voudrais la reprendre.

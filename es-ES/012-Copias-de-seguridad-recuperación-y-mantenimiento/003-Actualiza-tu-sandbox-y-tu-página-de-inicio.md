@@ -25,7 +25,7 @@ Tras el cambio, tus asistentes siguen funcionando como antes, pero algunas herra
 
 > Compara tu archivo Hermes `config.yaml` con `config.bundled.yaml` en la misma carpeta. Dime brevemente qué ha cambiado en el paquete más reciente y qué merece la pena actualizar. ¿Me sugieres actualizar? No cambies nada todavía.
 
-2. Si nada de la lista te resulta útil, quédate aquí. Si no, pide al asistente que añada lo que sugirió o indica solo los elementos que quieras:
+2. Si nada de la lista te resulta útil, puedes detenerte aquí. Si no, pide al asistente que añada lo que sugirió o indica solo los elementos que quieras:
 
 > Añade lo que sugeriste. Guarda primero una copia de `config.yaml`, conserva mis propios cambios y no toques la configuración del modelo, el proveedor ni la zona horaria. Haz lo mismo para cada uno de los demás asistentes de este sandbox. Luego dime qué cambiaste y pregúntame antes de reiniciar el sandbox.
 
@@ -37,7 +37,7 @@ Tras el cambio, tus asistentes siguen funcionando como antes, pero algunas herra
 
 Puedes saltarte esto si nunca modificaste tu página de inicio, porque un sandbox nuevo ya incluye la última versión.
 
-Cuando [personalizas tu página de inicio](../006-Crea-páginas-y-sitios-web/001-Personaliza-la-página-donde-chateas.md?context=tutorial&mode=preview), tu asistente edita una copia que te pertenece. Después de pasar a un nuevo sandbox, sigues viendo tu copia y no el último original. Esto también es intencionado. Reemplazar tu copia borraría tu diseño y las secciones que añadiste, así que nunca lo hacemos. En su lugar, colocamos el último original en `/home/agent/home-ui-default/`. Tu versión puede quedarse atrás respecto a ella, pero siempre que quieras incorporar funciones nuevas de nuestra página de inicio oficial, solo pídeselo a tu asistente:
+Cuando [personalizas tu página de inicio](../006-Crea-páginas-y-sitios-web/001-Personaliza-la-página-donde-chateas.md?context=tutorial&mode=preview), tu asistente edita una copia que te pertenece. Después de pasar a un nuevo sandbox, sigues viendo tu copia y no el último original. Esto también es intencionado. Reemplazar tu copia borraría tu diseño y las secciones que añadiste, así que nunca lo hacemos. En su lugar, colocamos el último original en `/home/agent/home-ui-default/`. Tu versión puede quedarse atrás respecto a él, pero siempre que quieras incorporar funciones nuevas de nuestra página de inicio oficial, solo pídeselo a tu asistente:
 
 > Compara mi página de inicio con el último original en `/home/agent/home-ui-default/`. Dime qué funciones nuevas merece la pena añadir y luego añade las que yo elija. Conserva mi diseño y las secciones que añadí.
 

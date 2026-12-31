@@ -23,11 +23,11 @@ Depois da mudança, seus assistentes funcionam como antes, mas algumas ferrament
 
 1. Abra sua [página inicial](../001-Início-rápido/003-Abra-sua-página-inicial.md?context=tutorial&mode=preview) e peça conselho a um dos seus assistentes:
 
-> Compare seu arquivo Hermes `config.yaml` com `config.bundled.yaml` na mesma pasta. Diga-me brevemente o que mudou no pacote mais recente e o que vale a pena atualizar. Você sugere que eu atualize? Não mude nada ainda.
+> Compare seu arquivo Hermes `config.yaml` com `config.bundled.yaml` na mesma pasta. Me diga brevemente o que mudou no pacote mais recente e o que vale a pena atualizar. Você sugere que eu atualize? Não mude nada ainda.
 
 2. Se nada na lista for útil para você, pare por aqui. Caso contrário, peça ao assistente para adicionar o que ele sugeriu, ou cite apenas os itens desejados:
 
-> Adicione o que você sugeriu. Salve uma cópia de `config.yaml` primeiro, mantenha minhas próprias alterações e não mexa nas configurações de modelo, provedor ou fuso horário. Faça o mesmo para todos os outros assistentes neste sandbox. Depois diga-me o que você alterou e pergunte antes de reiniciar o sandbox.
+> Adicione o que você sugeriu. Salve uma cópia de `config.yaml` primeiro, mantenha minhas próprias alterações e não mexa nas configurações de modelo, provedor ou fuso horário. Faça o mesmo para todos os outros assistentes neste sandbox. Depois me diga o que você alterou e pergunte antes de reiniciar o sandbox.
 
 ![Assistente listando o que adicionou e o que manteve, e perguntando antes de reiniciar](images/settings-updated-reply.webp)
 
@@ -39,7 +39,7 @@ Você pode pular esta parte se nunca alterou sua página inicial, pois um novo s
 
 Quando você [personaliza sua página inicial](../006-Crie-páginas-e-sites-web/001-Personalize-a-página-onde-você-conversa.md?context=tutorial&mode=preview), seu assistente edita uma cópia que pertence a você. Depois de mudar para um novo sandbox, você continua vendo sua cópia, e não o original mais recente. Isso também é proposital. Substituir sua cópia apagaria seu design e as seções adicionadas, então nunca fazemos isso. Em vez disso, colocamos o original mais recente em `/home/agent/home-ui-default/`. Sua versão pode não acompanhar as novidades, mas sempre que quiser mesclar novos recursos da nossa página inicial oficial, basta pedir ao seu assistente:
 
-> Compare minha página inicial com o original mais recente em `/home/agent/home-ui-default/`. Diga-me quais novos recursos valem a pena adicionar e depois adicione os que eu escolher. Mantenha meu design e as seções que adicionei.
+> Compare minha página inicial com o original mais recente em `/home/agent/home-ui-default/`. Me diga quais novos recursos valem a pena adicionar e depois adicione os que eu escolher. Mantenha meu design e as seções que adicionei.
 
 Se preferir descartar sua versão e voltar para a página inicial oficial, envie isto em vez disso. Depois disso, todo novo sandbox mostrará a versão oficial mais recente:
 
