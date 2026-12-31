@@ -21,3 +21,7 @@ Tu sandbox incluye un navegador web en tiempo real que compartes con tu asistent
 **Cambia, abre o cierra pestañas**: haz clic en **+** (2) para abrir una nueva pestaña, haz clic en el título de una pestaña para cambiar a ella (desplaza la barra si hay muchas abiertas) o haz clic en **×** en una pestaña para cerrarla.
 
 **Intervén cuando haga falta**: la vista en tiempo real acepta tus clics y pulsaciones de teclado directamente. Cuando un sitio pida un código de verificación, un CAPTCHA o una confirmación de inicio de sesión, deja que el asistente haga una pausa, completa ese paso en la pestaña compartida y dile que continúe.
+
+**Pantalla completa, pegar y teclado táctil**: debajo de la vista en tiempo real, haz clic en **Pantalla completa** para llenar la página con la pestaña activa (haz clic en **Salir de pantalla completa** (✕) en la esquina superior derecha para volver al panel sin reconectar la transmisión), en **Pegar en el navegador** para enviar tu portapapeles a un campo seleccionado, o en **Mostrar teclado** *(solo en dispositivos táctiles)* para escribir en teléfonos y tabletas.
+
+**Controla la vista desde el chat o por voz**: también puedes pedirle a tu asistente que abra, ponga a pantalla completa o cierre el panel del navegador por texto o en una [llamada de voz](../001-Inicio-rápido/003-Abre-tu-página-de-inicio.md?context=tutorial&mode=preview).

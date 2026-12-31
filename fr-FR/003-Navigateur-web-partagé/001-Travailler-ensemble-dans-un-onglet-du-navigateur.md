@@ -21,3 +21,7 @@ Votre sandbox inclut un navigateur web en temps réel que vous partagez avec vot
 **Changer, ouvrir ou fermer des onglets** : cliquez sur **+** (2) pour ouvrir un nouvel onglet, cliquez sur le titre d'un onglet pour basculer (faites défiler la barre d'onglets s'il y en a beaucoup) ou cliquez sur **×** sur un onglet pour le fermer.
 
 **Intervenir quand c'est nécessaire** : l'affichage en temps réel prend directement en charge vos clics et votre saisie au clavier. Dès qu'un site demande un code de vérification, un CAPTCHA ou une confirmation de connexion, laissez votre assistant faire une pause, terminez cette étape dans l'onglet partagé, puis dites-lui de continuer.
+
+**Plein écran, collage et clavier tactile** : sous l'affichage en temps réel, cliquez sur **Plein écran** pour remplir la page avec l'onglet actif (cliquez sur **Quitter le plein écran** (✕) en haut à droite pour revenir au panneau sans reconnecter le flux), sur **Coller dans le navigateur** pour envoyer votre presse-papiers dans un champ sélectionné, ou sur **Afficher le clavier** *(appareils tactiles uniquement)* pour saisir du texte sur téléphone et tablette.
+
+**Contrôler l'affichage par texte ou à la voix** : vous pouvez aussi demander à votre assistant d'ouvrir, de passer en plein écran ou de fermer le panneau du navigateur par texte ou lors d'un [appel vocal](../001-Démarrage-rapide/003-Ouvrir-votre-page-d-accueil.md?context=tutorial&mode=preview).

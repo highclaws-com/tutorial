@@ -30,6 +30,12 @@ If an assistant uses an [OpenAI Codex (OAuth)](../007-Connect-AI-Models/002-Conn
 
 ![Home Page during a voice call with End voice highlighted](images/home-voice-call.webp)
 
+Your assistant can also open, fullscreen, and close the [shared browser](../003-Shared-Web-Browser/001-Work-Together-in-a-Browser-Tab.md?context=tutorial&mode=preview) without ending the call. For example, after you start and allow the voice call, try saying:
+
+> Find an ambient music video, play it in the browser, and make it fullscreen.
+
+The assistant opens the video and expands the browser to fill the page, leaving only the two hands-on steps your browser requires: allowing the voice call and tapping unmute. You can keep talking to switch videos, exit fullscreen, or close the browser.
+
 ## Find and organize conversations
 
 ![Completed Home Page reply with New chat highlighted](images/home-new-chat-button.webp)

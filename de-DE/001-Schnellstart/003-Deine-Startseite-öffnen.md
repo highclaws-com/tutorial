@@ -30,6 +30,12 @@ Wenn ein Assistent ein Modell von [OpenAI Codex (OAuth)](../007-KI-Modelle-verbi
 
 ![Startseite während eines Sprachchats mit hervorgehobener Schaltfläche „Sprachchat beenden“ (End voice)](images/home-voice-call.webp)
 
+Dein Assistent kann den [gemeinsamen Browser](../003-Gemeinsamer-Webbrowser/001-Gemeinsam-in-einem-Browser-Tab-arbeiten.md?context=tutorial&mode=preview) auch öffnen, im Vollbild anzeigen und wieder schließen, ohne das Gespräch zu beenden. Nachdem du den Sprachchat gestartet und freigegeben hast, sage zum Beispiel:
+
+> Suche ein Ambient-Musikvideo, spiele es im Browser ab und schalte ihn in den Vollbildmodus.
+
+Der Assistent öffnet das Video und erweitert den Browser auf die gesamte Seite. Es bleiben nur die zwei Handgriffe, die dein Browser verlangt: den Sprachchat erlauben und den Ton einschalten. Du kannst einfach weiterreden, um das Video zu wechseln, das Vollbild zu beenden oder den Browser zu schließen.
+
 ## Gespräche finden und organisieren
 
 ![Fertige Antwort auf der Startseite mit hervorgehobener Schaltfläche „Neuer Chat“ (New chat)](images/home-new-chat-button.webp)

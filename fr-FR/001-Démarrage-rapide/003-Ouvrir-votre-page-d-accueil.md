@@ -30,6 +30,12 @@ Si un assistant utilise un modèle [OpenAI Codex (OAuth)](../007-Connecter-des-m
 
 ![Page d'accueil pendant une conversation vocale avec le bouton Terminer la voix (End voice) mis en évidence](images/home-voice-call.webp)
 
+Votre assistant peut aussi ouvrir le [navigateur partagé](../003-Navigateur-web-partagé/001-Travailler-ensemble-dans-un-onglet-du-navigateur.md?context=tutorial&mode=preview), le passer en plein écran et le fermer sans couper l'appel. Par exemple, après avoir lancé et autorisé l'appel vocal, essayez de dire :
+
+> Trouve une vidéo de musique d'ambiance, lance-la dans le navigateur et passe-le en plein écran.
+
+L'assistant ouvre la vidéo et agrandit le navigateur pour remplir la page, ne laissant que les deux actions manuelles exigées par votre navigateur : autoriser l'appel vocal et réactiver le son. Vous pouvez continuer à parler pour changer de vidéo, quitter le plein écran ou fermer le navigateur.
+
 ## Retrouver et organiser vos conversations
 
 ![Réponse terminée sur la page d'accueil avec le bouton Nouvelle discussion (New chat) mis en évidence](images/home-new-chat-button.webp)

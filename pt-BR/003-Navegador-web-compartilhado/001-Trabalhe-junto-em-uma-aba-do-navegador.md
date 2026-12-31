@@ -21,3 +21,7 @@ Seu sandbox inclui um navegador web em tempo real compartilhado entre você e se
 **Alterne, abra ou feche abas**: clique em **+** (2) para abrir uma nova aba, clique no título de uma aba para alternar (role a barra de abas se houver muitas abertas) ou clique em **×** em uma aba para fechá-la.
 
 **Assuma quando precisar**: a visualização em tempo real aceita seus cliques e digitação diretamente. Sempre que um site pedir código de verificação, CAPTCHA ou confirmação de login, deixe o assistente pausar, conclua essa etapa na aba compartilhada e avise para ele continuar.
+
+**Tela cheia, colar e teclado sensível ao toque**: abaixo da visualização em tempo real, clique em **Tela cheia** para preencher a página com a aba ativa (clique em **Sair da tela cheia** (✕) no canto superior direito para voltar ao painel sem reconectar a transmissão), em **Colar no navegador** para enviar sua área de transferência a um campo selecionado ou em **Mostrar teclado** *(somente dispositivos com tela sensível ao toque)* para digitar em celulares e tablets.
+
+**Controle a visualização pelo chat ou por voz**: você também pode pedir ao assistente para abrir, colocar em tela cheia ou fechar o painel do navegador por texto ou em uma [chamada de voz](../001-Início-rápido/003-Abra-sua-página-inicial.md?context=tutorial&mode=preview).

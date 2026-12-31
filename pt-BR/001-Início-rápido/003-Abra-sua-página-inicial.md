@@ -30,6 +30,12 @@ Se um assistente usa um modelo do [OpenAI Codex (OAuth)](../007-Conectar-modelos
 
 ![Página inicial durante uma conversa por voz com o botão Encerrar voz (End voice) destacado](images/home-voice-call.webp)
 
+Seu assistente também pode abrir, colocar em tela cheia e fechar o [navegador compartilhado](../003-Navegador-web-compartilhado/001-Trabalhe-junto-em-uma-aba-do-navegador.md?context=tutorial&mode=preview) sem encerrar a chamada. Por exemplo, depois de iniciar e permitir a chamada de voz, experimente dizer:
+
+> Encontre um vídeo de música ambiente, reproduza no navegador e coloque em tela cheia.
+
+O assistente abre o vídeo e expande o navegador para preencher a página, deixando apenas as duas ações manuais que seu navegador exige: permitir a chamada de voz e tocar para ativar o som. Você pode continuar falando para trocar de vídeo, sair da tela cheia ou fechar o navegador.
+
 ## Encontre e organize suas conversas
 
 ![Resposta concluída na página inicial com o botão Novo chat (New chat) destacado](images/home-new-chat-button.webp)
